@@ -48,7 +48,7 @@ The three problems selected during MS2-O1 were:
 
 ### Complete Interviews
 
-- [Full audio Screen Time Interview 1](https://drive.google.com/file/d/1IVAoUFp2uilVvFYSp0LSqyacsvjy-IKX/view?usp=sharing)
+- [Full audio Screen Time Interview 1- Valentina Jiménez](https://drive.google.com/file/d/1IVAoUFp2uilVvFYSp0LSqyacsvjy-IKX/view?usp=sharing)
 - [Full audio Screen Time Interview 2]( )
 
 
@@ -56,21 +56,24 @@ The three problems selected during MS2-O1 were:
 
 Four relevant situations were identified from the interview.
 
-#### Situations 1–2
+#### Situations from interview 1
+
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 | The user checks and uses their phone frequently throughout the day, especially when they are bored or have nothing else to do. | They keep the phone close at hand and use apps such as Instagram, YouTube, Spotify, Chrome, and messaging tools. Their use increases during periods of inactivity or boredom. | The phone serves both as a work and communication tool and as an easy source of entertainment when the user has free time. Boredom appears to trigger unintentional screen use. | A university student who uses their phone for work, communication, news, music, and entertainment. |
+| 2 | The user checks their screen-time statistics and realizes they spend around six hours per day on their phone. | They recognize that the amount of time may be problematic, but describe feeling somewhat resigned about it and believe that phone use is difficult to avoid in everyday life. | The user may feel that excessive phone use is unavoidable because smartphones are necessary for communication, work, and social interaction. This creates awareness of the problem without a strong sense of control over it. | The same university student, who is aware of their high screen time but feels that phone use is necessary for many daily activities. |
+| 3 | The user tries to reduce their screen time by deleting frequently used applications and setting usage limits. | These strategies work temporarily, but they are difficult to maintain because the user is accustomed to using the apps and many of them are also part of their social life. | The user wants to reduce screen time, but habits and the social importance of these applications make sustained behavior change difficult. Their need to stay connected competes with their desire to use the phone less. | A student who has actively attempted to reduce screen time but struggles to maintain the change because of established habits and social needs. |
+| 4 | The user reaches an app time limit but extends or bypasses the restriction instead of stopping. | When the limit appears, they simply add more time. They say that current tools are too easy to override and would prefer a system that blocks access more strictly for a predetermined period. | The user believes stronger restrictions would help because self-imposed limits are easy to ignore in the moment. Their motivation for reducing screen time is related to feeling calmer and reducing the anxiety and lack of concentration they associate with excessive phone use. | A student who wants more effective external support to control distracting phone use and reduce feelings of anxiety and distraction. |
+
+#### Interview 2
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
 | 1 | [What is the user doing?] | [How are they doing it? What behaviors, emotions or interactions can be observed?] | [Why might they be behaving this way? What need or motivation may explain it?] | [Who is involved? Brief description of the person.] |
 | 2 | [What is the user doing?] | [How are they doing it?] | [Why might they be behaving this way?] | [Who is involved?] |
-
-#### Situations 3–4
-
-| Situation | What? | How? | Why? | Who? |
-|---|---|---|---|---|
 | 3 | [What is the user doing?] | [How are they doing it?] | [Why might they be behaving this way?] | [Who is involved?] |
 | 4 | [What is the user doing?] | [How are they doing it?] | [Why might they be behaving this way?] | [Who is involved?] |
 
----
 
 ## 2.2 Parking
 
