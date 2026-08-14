@@ -17,22 +17,36 @@ The three problems selected during MS2-O1 were:
 
 ### Interview Structure
 
-**Interviewee:** [Brief description of the interviewee]  
-**Interviewer:** [Team member]  
-**Date:** [Date]
+**Interview Hypothesis**: University students who want to reduce their screen time have difficulty doing so consistently because current usage-control tools do not provide enough motivation, engagement, or awareness of their digital habits.
+
 
 | # | Question | Purpose |
 |---|---|---|
-| 1 | [Question] | Get to know the interviewee and understand their context. |
-| 2 | [Question] | Understand their current screen-time habits. |
-| 3 | [Question] | Identify problems related to excessive screen time. |
-| 4 | [Question] | Understand how the problem affects their daily life. |
-| 5 | [Question] | Identify strategies they have already tried. |
-| 6 | [Question] | Understand why existing solutions have or have not worked. |
+| 1 | How do you normally use your phone during a university day? | To understand the interviewee's general phone usage habits and daily context. |
+| 2 | At what moments of the day do you feel you use your phone the most? | To identify situations or moments in which phone use is more frequent. |
+| 3 | Which applications do you use most frequently? What do you use them for? | To identify the applications that contribute the most to screen time and understand whether their use is academic, social, or recreational. |
+| 4 | Have you ever checked how much screen time you have per day? What did you think when you saw it? | To understand the interviewee's awareness and perception of their current screen time. |
+| 5 | How do you feel about the amount of time you spend on your phone? | To determine whether the interviewee perceives their screen time as excessive or problematic. |
+| 6 | Are there moments when you feel that you use your phone for longer than you would like? Tell me about the last time this happened. | To understand real situations in which the interviewee loses control of their phone usage and identify possible triggers. |
+| 7 | What consequences, if any, have you noticed from spending too much time on your phone? | To identify the impact of screen time on areas such as productivity, studying, sleep, concentration, or social interactions. |
+| 8 | Are there moments when you would like to use your phone less? Which ones? | To identify specific contexts in which reducing screen time would be valuable to the interviewee. |
+| 9 | Have you ever tried to reduce your screen time? Tell me what you did. | To understand previous attempts and strategies used to manage screen time. |
+| 10 | What made you want to reduce it? | To identify the motivations that lead the interviewee to change their behavior. |
+| 11 | How well did that strategy work? | To evaluate the effectiveness of strategies the interviewee has already tried. |
+| 12 | What made it difficult to maintain that strategy? | To identify barriers that prevent long-term behavior change. |
+| 13 | Did you eventually stop using that strategy? Why? | To understand why screen-time reduction strategies may be abandoned over time. |
+| 14 | Have you ever used any tool to control your screen time? | To identify whether the interviewee has experience with existing screen-time management solutions. |
+| 15 | What did you like and dislike about those tools? | To identify strengths and weaknesses of existing solutions. |
+| 16 | What do you normally do when an application tells you that you have reached your screen-time limit? | To understand whether current screen-time restrictions actually influence behavior or are easily ignored. |
+| 17 | What would need to happen for you to actually respect that limit? | To identify possible motivational mechanisms that could make screen-time limits more effective. |
+| 18 | What usually motivates you to maintain a habit? | To understand the types of motivation that help the interviewee sustain behavioral changes. |
+| 19 | What would motivate you the most to reduce your screen time? | To identify motivational mechanisms that could potentially be incorporated into the solution. |
+| 20 | Do you think seeing the consequences of your screen-time habits in a more visible way would affect your behavior? Why? | To explore whether visual feedback could influence screen-time decisions without introducing the proposed solution yet. |
+| 21 | What do you think would make you lose interest in a screen-time management application after a few days? | To identify possible causes of abandonment and understand what could affect long-term engagement. |
+
+
 
 ### Interview Evidence
-
-Include evidence showing that the interview was conducted by the corresponding team member.
 
 ![Interview evidence](LINK_TO_IMAGE)
 
