@@ -152,12 +152,32 @@ Situation | What? | How? | Why? | Who?
 
 | # | Question | Purpose |
 |---|---|---|
-| 1 | [Question] | Get to know the interviewee and their relationship with music. |
-| 2 | [Question] | Understand how they currently listen to or discover music. |
-| 3 | [Question] | Identify problems in their current experience. |
-| 4 | [Question] | Understand when and why these problems occur. |
-| 5 | [Question] | Identify alternatives or tools they currently use. |
-| 6 | [Question] | Understand unmet needs related to music. |
+| 1 | How would you describe your relationship with music, and what place does it have in your everyday life? | To understand the interviewee's relationship with music and the role it plays in their daily life and emotional well-being. |
+| 2 | Tell me about the last time you listened to music outside your home. Where were you and what were you doing? | To understand when, where, and in what contexts the interviewee listens to music in public spaces. |
+| 3 | Do you think music helps you concentrate? Tell me about when it does or does not. | To understand how music affects the interviewee's productivity and concentration in different situations. |
+| 4 | What type of music do you usually listen to? | To understand the interviewee's musical preferences and whether they tend to listen to popular or less mainstream music. |
+| 5 | Tell me about the last time you discovered a new artist. When was it and how did you discover them? | To understand the interviewee's real-life process for discovering new music. |
+| 6 | What usually makes you want to listen to a new artist or song? | To identify the factors that motivate the interviewee to explore unfamiliar music. |
+| 7 | When you discover a song you really like, what do you normally do with it? | To understand what actions the interviewee takes after discovering new music, such as saving, sharing, or recommending it. |
+| 8 | Tell me about the last time you discovered a song or artist through another person. How did it happen? | To understand how social interactions currently contribute to music discovery. |
+| 9 | How do you usually share or recommend music to other people? | To identify current behaviors and tools used to share musical interests. |
+| 10 | Have you ever heard a song in a public place, such as university or public transportation, and wanted to know what it was? What did you do? | To determine whether the interviewee experiences the proposed problem and identify the solution they currently use. |
+| 11 | Were you able to find the song? How? | To understand whether current tools effectively solve the problem. |
+| 12 | How often do situations like this happen to you? | To estimate the frequency of the problem and determine whether it is relevant to the interviewee. |
+| 13 | Have you ever been curious about what another person nearby is listening to? Tell me about it. | To validate the assumption that people are curious about the music strangers around them are listening to. |
+| 14 | What did you do when you felt that curiosity? | To understand the interviewee's current behavior and identify barriers to discovering another person's music. |
+| 15 | What would make you feel comfortable or uncomfortable asking a stranger what they are listening to? | To identify social barriers such as embarrassment, discomfort, or privacy concerns. |
+| 16 | What would you think if you could know what people around you were listening to, even if you did not know them? | To explore the interviewee's reaction to the core concept and identify potential value in discovering music through nearby people. |
+| 17 | In what situation could you imagine using something like this? | To identify realistic contexts in which the proposed concept could be useful. |
+| 18 | What concerns would you have about sharing or seeing someone's music based on physical proximity? | To identify possible privacy, safety, or social concerns related to the concept. |
+| 19 | What would make you want to use a tool for discovering music socially? | To identify the motivations and features that could encourage adoption. |
+| 20 | What could make you stop using a tool like this after using it for a while? | To identify possible barriers to continued use and potential causes of abandonment. |
+| 21 | Tell me about a recent situation in your everyday life that made you feel stressed, frustrated, or caused you to lose time. | To identify other problems or frustrations that the interviewee experiences outside the specific music-related problem. |
+| 22 | How did you solve or deal with that situation? | To understand the interviewee's current coping strategies and identify limitations in existing solutions. |
+| 23 | If you could make one thing in your everyday life easier or more efficient, what would it be? | To identify other potential problems and opportunities for technological solutions. |
+| 24 | What problem would you most like to have a solution for, and why? | To identify and prioritize the problem that the interviewee considers most relevant or impactful. |
+| 25 | Is there anything else about music, university life, or your daily routine that you think could be improved? | To give the interviewee an open opportunity to mention problems or needs that were not addressed by the previous questions. |
+
 
 ### Interview Evidence
 
