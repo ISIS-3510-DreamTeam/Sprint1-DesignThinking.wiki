@@ -148,9 +148,7 @@ Situation | What? | How? | Why? | Who?
 
 ### Interview Structure
 
-**Interviewee:** [Brief description of the interviewee]  
-**Interviewer:** [Team member]  
-**Date:** [Date]
+**Interview Hypothesis**: University students use music as part of their daily lives and are interested in discovering and sharing music with others. However, current music discovery tools focus mainly on algorithms or existing social connections, making it difficult to discover music spontaneously through people nearby.
 
 | # | Question | Purpose |
 |---|---|---|
