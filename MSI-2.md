@@ -319,6 +319,10 @@ The ideas focused on helping users become more aware of their phone usage and en
 
 The ideas generated during the brainstorming session were later used as the basis for evaluating and selecting the solutions to develop in the following stages of the Design Thinking process.
 
+Evidence:
+![Brainstorming](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Brainstorming/Brainstorming_page-0001.jpg) 
+
+
 
 
 
