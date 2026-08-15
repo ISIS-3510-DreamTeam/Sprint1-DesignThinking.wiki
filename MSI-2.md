@@ -329,4 +329,4 @@ Evidence:
 
 The following video presents the first proposed solution and its low-fidelity prototype (blueprint).
 
-[Watch the Prototype Video](VIDEO_LINK)
+[Watch the Prototype Video](https://drive.google.com/file/d/1fd-SKeJFh9-cMnSV6HKUE--A95WNEbXA/view?usp=sharing)
