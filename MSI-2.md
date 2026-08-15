@@ -49,7 +49,7 @@ The three problems selected during MS2-O1 were:
 ### Complete Interviews
 
 - [Full audio Screen Time Interview 1- Valentina Jiménez](https://drive.google.com/file/d/1IVAoUFp2uilVvFYSp0LSqyacsvjy-IKX/view?usp=sharing)
-- [Full audio Screen Time Interview 2]( )
+- [Full audio Screen Time Interview 2 - Sara Gonzá]( [text](url))
 
 
 ### What–How–Why
@@ -65,14 +65,17 @@ Four relevant situations were identified from the interview.
 | 3 | The user tries to reduce their screen time by deleting frequently used applications and setting usage limits. | These strategies work temporarily, but they are difficult to maintain because the user is accustomed to using the apps and many of them are also part of their social life. | The user wants to reduce screen time, but habits and the social importance of these applications make sustained behavior change difficult. Their need to stay connected competes with their desire to use the phone less. | A student who has actively attempted to reduce screen time but struggles to maintain the change because of established habits and social needs. |
 | 4 | The user reaches an app time limit but extends or bypasses the restriction instead of stopping. | When the limit appears, they simply add more time. They say that current tools are too easy to override and would prefer a system that blocks access more strictly for a predetermined period. | The user believes stronger restrictions would help because self-imposed limits are easy to ignore in the moment. Their motivation for reducing screen time is related to feeling calmer and reducing the anxiety and lack of concentration they associate with excessive phone use. | A student who wants more effective external support to control distracting phone use and reduce feelings of anxiety and distraction. |
 
-#### Interview 2
+#### Situations from interview 2
 
-| Situation | What? | How? | Why? | Who? |
-|---|---|---|---|---|
-| 1 | [What is the user doing?] | [How are they doing it? What behaviors, emotions or interactions can be observed?] | [Why might they be behaving this way? What need or motivation may explain it?] | [Who is involved? Brief description of the person.] |
-| 2 | [What is the user doing?] | [How are they doing it?] | [Why might they be behaving this way?] | [Who is involved?] |
-| 3 | [What is the user doing?] | [How are they doing it?] | [Why might they be behaving this way?] | [Who is involved?] |
-| 4 | [What is the user doing?] | [How are they doing it?] | [Why might they be behaving this way?] | [Who is involved?] |
+
+
+Situation | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | Using his phone during class when he loses focus | He checks notifications, chats with friends on WhatsApp, and watches Reels/TikToks during gaps between lessons | Boredom or disengagement with class content — he notes that the more motivating the class, the more he concentrates and the less he reaches for his phone | Santiago, a university student, during lecture time
+2 | Heavy phone use when alone with unstructured time | He scrolls through TikTok and Instagram to "burn time" between classes or once he's home and the day is over | He uses his phone to fill empty time and cope with boredom or the lack of a defined activity | Santiago, alone, in transition periods between activities
+3 | Trying to limit his screen time using his iPhone's built-in Screen Time feature | He set up the app-limit/passcode function, but since he knows the password himself, he can override it whenever he wants | The tool only works as a weak reminder, not a real constraint, because he retains control to bypass it — suggesting he needs an external or stricter form of accountability to actually change behavior | Santiago, alone, self-regulating (unsuccessfully) via a built-in phone feature
+4 | Naturally spending less time on his phone | This happens when he's sharing a meal with friends, having lunch with more people, or going on dates with his girlfriend | In-person social connection and quality time replace the need to fill time with the phone — social presence outcompetes the phone's pull | Santiago, together with friends or his girlfriend, in social settings
+
 
 
 ## 2.2 Parking
