@@ -181,15 +181,9 @@ Situation | What? | How? | Why? | Who?
 Interviewee: Laura Martínez, biomedical engineering student
 Interviewer: Laura Muñoz Date: August 14th, 2026
 
-
-### Interview Evidence
-
-![Interview evidence](LINK_TO_IMAGE)
-
 ### Complete Interview
 
-- [Full transcript – Music Interview](TRANSCRIPT_LINK)
-- [Full audio – Music Interview](AUDIO_LINK)
+[text](url)
 
 ### What–How–Why
 
