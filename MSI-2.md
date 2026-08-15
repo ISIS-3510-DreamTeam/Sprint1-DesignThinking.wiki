@@ -76,6 +76,9 @@ Situation | What? | How? | Why? | Who?
 3 | Trying to limit his screen time using his iPhone's built-in Screen Time feature | He set up the app-limit/passcode function, but since he knows the password himself, he can override it whenever he wants | The tool only works as a weak reminder, not a real constraint, because he retains control to bypass it, suggesting he needs an external or stricter form of accountability to actually change behavior | Santiago, alone, self-regulating (unsuccessfully) via a built-in phone feature
 4 | Naturally spending less time on his phone | This happens when he's sharing a meal with friends, having lunch with more people, or going on dates with his girlfriend | In-person social connection and quality time replace the need to fill time with the phone, thus meaning that social presence outcompetes the phone's pull | Santiago, together with friends or his girlfriend, in social settings
 
+**Interviewee:** Santiago Tinjacá, a Master's student in systems and computer engineering
+**Interviewer:** Sara Catalina González
+**Date:** August 14th, 2026
 
 
 ## 2.2 Parking
