@@ -117,6 +117,7 @@ Situation | What? | How? | Why? | Who?
 | 28 | Si existiera un sistema de este tipo, ¿qué tendría que ofrecer para que realmente cambiaras la manera en que actualmente manejas el parqueadero? | To identify the conditions and features necessary for the proposed solution to meaningfully change the interviewee's current behavior. |
 | 29 | ¿Hay algo más sobre tu experiencia con el parqueadero de la universidad que consideres importante y que no hayamos hablado? | To give the interviewee an opportunity to introduce problems, needs, or experiences that were not anticipated by the interview questions. |
 | 30 | Si pudieras cambiar una sola cosa de la experiencia de estacionar en la universidad, ¿qué cambiarías? | To identify the interviewee's highest-priority improvement and validate whether it aligns with the hypothesized problem. |
+| 31 | Si existiera una aplicación que te brinde información sobre el estado de los parqueaderos ¿Qué tipo de monetización te parecería aceptable? | To identify the interviewee's preferred monetization model and understand potential barriers to adopting the application. |
 
 **Interviewee:** Maria Margarita Ruiz Rivera - Physics & Art student who pays a subscription to secure a parking spot daily
 **Interviewer:** Juan Felipe Camelo
