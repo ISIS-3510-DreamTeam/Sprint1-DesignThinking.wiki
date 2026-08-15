@@ -54,7 +54,7 @@ The four problems selected during MS2-O1 were:
 - [Full audio Screen Time Interview 1- Valentina Jiménez](https://drive.google.com/file/d/1IVAoUFp2uilVvFYSp0LSqyacsvjy-IKX/view?usp=sharing)
 
 
-- [Full audio Screen Time Interview 2 - Sara González](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/ScreenTime_Interview1.m4a)
+- [Full audio Screen Time Interview 2 - Sara González](https://drive.google.com/file/d/1YD42-MA4h_42MSYsivvb2th-XY9CgpXc/view?usp=sharing)
 ### What–How–Why
 
 Four relevant situations were identified from the interview.
@@ -87,6 +87,8 @@ Situation | What? | How? | Why? | Who?
 ## 2.2 Parking
 
 ### Interview Structure
+
+**Interview Hypothesis**: Students and other potential users of the Los Andes parking lot experience significant uncertainty and frustration because they don't know whether parking spaces are available, how long the queue is, or how long they will have to wait. Real-time information and/or reservations could reduce this problem.
 
 | # | Question | Purpose |
 |---|---|---|
@@ -128,7 +130,9 @@ Situation | What? | How? | Why? | Who?
 
 ### Complete Interview
 
-[Link to interview #1 mp4](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/Parking_Interview1.mp4)
+- [Full audio Screen Time Interview 1 - Hernán Ramírez](https://drive.google.com/file/d/1iu65ZkH_7-sKdZE5T4S297QxJ6vv2ta_/view?usp=sharing)
+
+- [Full audio Screen Time Interview 2 - Juan Felipe Camelo](https://drive.google.com/file/d/1RZyElCZYfKkCWKua4mc4jPZbow3jdYJF/view?usp=sharing)
 
 ### What–How–Why
 
@@ -186,7 +190,10 @@ Interviewee: Laura Martínez, biomedical engineering student
 Interviewer: Laura Muñoz Date: August 14th, 2026
 
 ### Complete Interview
-- [Music Discovery Interview](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/MusicInterview.mp4)
+
+- [Full audio Screen Time Interview 1 - Laura Muñoz](https://drive.google.com/file/d/1m8lwXYFef4EfF4DpX1-YZCPFjf669H_E/view?usp=sharing)
+
+- [Full audio Screen Time Interview 2 - Pablo Ramírez](https://drive.google.com/file/d/1NI8WLJDTu_cMMomBP6oB0O_yPg-Mv1rQ/view?usp=sharing)
 
 ### What–How–Why
 
@@ -202,45 +209,11 @@ Four relevant situations were identified from the interview.
 | 4 | The user would like to find a more effective way to deal with moments of stress or frustration. | She currently relies on personal strategies, such as changing environments and taking time to work calmly, but feels that existing applications or strategies are not effective enough. | The user perceives a need for a more effective way to manage stress and frustration in everyday life. | A university student looking for practical strategies to manage stress and frustration more effectively. |
 ---
 
-## 2.4 [Fourth Problem]
+## 2.4 Marketplace
 
 ### Interview Structure
 
-**Interviewee:** [Brief description]  
-**Interviewer:** [Team member]  
-**Date:** [Date]
-
-| # | Question | Purpose |
-|---|---|---|
-| 1 | [Question] | [Purpose] |
-| 2 | [Question] | [Purpose] |
-| 3 | [Question] | [Purpose] |
-| 4 | [Question] | [Purpose] |
-
-### Interview Evidence
-
-![Interview evidence](LINK_TO_IMAGE)
-
-### Complete Interview
-
-- [Full transcript – Interview](TRANSCRIPT_LINK)
-- [Full audio – Interview](AUDIO_LINK)
-
-### What–How–Why
-
-#### Situations 1–2
-
-| Situation | What? | How? | Why? | Who? |
-|---|---|---|---|---|
-| 1 | [What?] | [How?] | [Why?] | [Who?] |
-| 2 | [What?] | [How?] | [Why?] | [Who?] |
-
-#### Situations 3–4
-
-| Situation | What? | How? | Why? | Who? |
-|---|---|---|---|---|
-| 3 | [What?] | [How?] | [Why?] | [Who?] |
-| 4 | [What?] | [How?] | [Why?] | [Who?] |
+No interviews were conducted for this problem.
 
 ---
 
