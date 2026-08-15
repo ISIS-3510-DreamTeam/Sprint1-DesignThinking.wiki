@@ -193,20 +193,16 @@ Interviewer: Laura Muñoz Date: August 14th, 2026
 
 ### What–How–Why
 
-#### Situations 1–2
+Four relevant situations were identified from the interview.
+
+#### Situations from Interview 1
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 | [What?] | [How?] | [Why?] | [Who?] |
-| 2 | [What?] | [How?] | [Why?] | [Who?] |
-
-#### Situations 3–4
-
-| Situation | What? | How? | Why? | Who? |
-|---|---|---|---|---|
-| 3 | [What?] | [How?] | [Why?] | [Who?] |
-| 4 | [What?] | [How?] | [Why?] | [Who?] |
-
+| 1 | The user considers music an important part of their everyday life and uses it as a way to channel emotions and for leisure. | She listens to music throughout her daily routine, including while working or being at university. | Music helps the user regulate emotions, enjoy her free time, and accompany different daily activities. | A university student who considers music an important part of her emotional and recreational routine. |
+| 2 | The user is highly curious about what music other people around her are listening to. | When she notices someone listening to music, she may wonder what song or type of music that person is listening to, especially because her own music taste is not very mainstream. | The user finds it interesting and entertaining to discover unexpected musical preferences in other people. | A university student who enjoys discovering and sharing less mainstream music. |
+| 3 | The user experiences frustration when technological tools or academic tasks do not work as expected, affecting her productivity. | During an Excel assignment, she encountered difficulties with the tool and had to move to another space and work alone and calmly until she completed the task. | The situation generated stress and frustration because it interrupted her productivity and required additional time and effort. | A university student who experiences stress and frustration while completing academic tasks. |
+| 4 | The user would like to find a more effective way to deal with moments of stress or frustration. | She currently relies on personal strategies, such as changing environments and taking time to work calmly, but feels that existing applications or strategies are not effective enough. | The user perceives a need for a more effective way to manage stress and frustration in everyday life. | A university student looking for practical strategies to manage stress and frustration more effectively. |
 ---
 
 ## 2.4 [Fourth Problem]
