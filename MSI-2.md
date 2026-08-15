@@ -180,8 +180,7 @@ Interviewee: Laura Martínez, biomedical engineering student
 Interviewer: Laura Muñoz Date: August 14th, 2026
 
 ### Complete Interview
-
--[Link to Interview 1](url)](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/MusicInterview.mp4)
+- [Music Discovery Interview](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/MusicInterview.mp4)
 
 ### What–How–Why
 
