@@ -181,7 +181,7 @@ Interviewer: Laura Muñoz Date: August 14th, 2026
 
 ### Complete Interview
 
--[[text](url)](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/MusicInterview.mp4)
+-[Link to Interview 1](url)](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/MusicInterview.mp4)
 
 ### What–How–Why
 
