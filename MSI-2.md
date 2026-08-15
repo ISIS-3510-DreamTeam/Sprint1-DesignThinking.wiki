@@ -144,7 +144,7 @@ Situation | What? | How? | Why? | Who?
 
 #### Summary for interview 1 
 
-
+The interviewee is currently paying a membership fee to always have an available parking spot, thus the problem of not finding a parking spot is essentially nonexistent. The interviewee wouldn’t need an app that tells her where free spots are available and wouldn’t pay a premium to reserve a spot beforehand unless it was cheaper than paying her current membership. Her main pain points are being stuck in traffic due to other cars queuing up waiting for spots to open at other parking lots, to avoid this she usually travels to campus with a lot of time to spare.
 
 #### Summar for interview 2
 
