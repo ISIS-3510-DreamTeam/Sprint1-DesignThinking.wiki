@@ -119,9 +119,18 @@ Situation | What? | How? | Why? | Who?
 | 30 | Si pudieras cambiar una sola cosa de la experiencia de estacionar en la universidad, ¿qué cambiarías? | To identify the interviewee's highest-priority improvement and validate whether it aligns with the hypothesized problem. |
 | 31 | Si existiera una aplicación que te brinde información sobre el estado de los parqueaderos ¿Qué tipo de monetización te parecería aceptable? | To identify the interviewee's preferred monetization model and understand potential barriers to adopting the application. |
 
+**Interview 1:**
 **Interviewee:** Maria Margarita Ruiz Rivera - Physics & Art student who pays a subscription to secure a parking spot daily
 **Interviewer:** Juan Felipe Camelo
 **Date:** 13/08/2026
+
+**Interview 2:**
+**Interviewee:** Maria Paula Orduz Pinilla - A physics student who chooses not to park on SD due to availability.
+**Interviewer:** Hernán Ramírez Rodríguez
+
+**Date:** 14/08/2026
+
+
 
 ### Complete Interview
 
