@@ -126,15 +126,15 @@ Four relevant situations were identified from the interview.
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 | [What?] | [How?] | [Why?] | [Who?] |
-| 2 | [What?] | [How?] | [Why?] | [Who?] |
+| 1 | A student has a class early in the morning, but when they arrive, they are unable to find a parking lot that has available spaces | They look stressed and, in a hurry, since they are running out of time before time starts | A lot of other students had the same idea; a lot of students arrived early and now there are very few available parking spots available | Average student who has both a car and lives far enough away to encouraging using their car to get to university |
+| 2 | A professor has paid a semester fee to get a secured parking spot everyday close to the university and is currently in a long queue waiting to enter | He looks annoyed since he paid a premium to avoid this kind of inconvenience | A lot of students don't know this parking spot is membership only and as such queue up despite not being able to enter; The professor went to university at peak traffic time, expecting there to be no queue | Middle aged man. Required to go by car due to reduced mobility. Looks angry, tired and annoyed |
 
 #### Situations 3–4
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 3 | [What?] | [How?] | [Why?] | [Who?] |
-| 4 | [What?] | [How?] | [Why?] | [Who?] |
+| 3 | A student just arrived at a parking lot; she was let in, parked where she was asked to and was later informed that she needed to leave her key behind. Not being comfortable with the situation, she has to unpark and find another parking spot | She looks stressed and annoyed since she was only informed, she had to leave her key behind after already having parked | Most parking lots are full; She was let in without knowing she had to leave her key behind; She is borrowing her mom's car and doesn't want to have leave her key behind; She is going to arrive late for having to change parking spots | She is a first semester student who doesn't know when or where she is required to leave her key at the parking spot, she looks tired and annoyed from having to drive to university and for having to park elsewhere |
+| 4 | A student is trying to leave the university campus early but can't since there is a huge traffic jam due to students queuing up to enter the SD building parking spot | They look annoyed and impatient since they wanted to leave early but due to people lining up to enter the parking lot, they are unable to leave quickly | A lot of students are trying to park, but most parking lots are occupied; A lot of students don't know a lot of parking spots close to the university campus and as such prefer waiting in line than looking for another parking spot that might also be full; since there is no space for cars to queue up they queue up on the street generating trafic jams | Mid-twenties, last semester student who went to university for only one class early in the morning. They are annoyed and impatient since they are unable to leave university campus despite already being done with classes |
 
 ---
 
