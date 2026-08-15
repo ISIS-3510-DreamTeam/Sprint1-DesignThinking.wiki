@@ -129,9 +129,9 @@ Situation | What? | How? | Why? | Who?
 **Interviewer:** Juan Felipe Camelo
 **Date:** 13/08/2026
 
-**Interview 2: **   
-**Interviewee:** Maria Paula Orduz Pinilla - Physics student who chooses not to park on SD due to availability.
-**Interviewer:** Hernán Ramírez Rodríguez 
+**Interview 2: **     
+**Interviewee:** Maria Paula Orduz Pinilla - Physics student who chooses not to park on SD due to availability.   
+**Interviewer:** Hernán Ramírez Rodríguez     
 **Date:** 14/08/2026
 
 ### Complete Interviews
