@@ -144,7 +144,7 @@ Situation | What? | How? | Why? | Who?
 
 ---
 
-## 2.3 Music
+## 2.3 Music Discovery
 
 ### Interview Structure
 
