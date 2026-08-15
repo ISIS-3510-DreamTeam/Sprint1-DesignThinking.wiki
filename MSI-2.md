@@ -140,6 +140,14 @@ Situation | What? | How? | Why? | Who?
 
 - [Full audio Screen Time Interview 2 - Hernán Ramírez](https://drive.google.com/file/d/1iu65ZkH_7-sKdZE5T4S297QxJ6vv2ta_/view?usp=sharing)
 
+### Summary of the interviews
+
+#### Summary for interview 1 
+
+
+
+#### Summar for interview 2
+
 
 ### What–How–Why
 
@@ -156,6 +164,7 @@ Situation | What? | How? | Why? | Who?
 #### Situations from interview 2
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
+
 
 
 ---
