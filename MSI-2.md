@@ -148,6 +148,8 @@ The interviewee is currently paying a membership fee to always have an available
 
 #### Summar for interview 2
 
+The interviewee usually drives to Universidad de los Andes and parks near Calle 22 because it tends to have available spaces albeit having to leave their car keys sometimes. Because of this she considers the SD parking lot more convenient, and also it is cheaper, however, uncertainty about availability after 8 a.m. makes her avoid relying on it. When parking is unavailable, she prefers to use a more expensive alternative such as CityU, rather than waiting in line. She considers real time information about available spaces and waiting lines highly useful, particularly when deciding if going to her usual parking lot or not. Additionally, she does not support reservations and would prefer a free platform supported by advertisements.
+
 
 ### What–How–Why
 
