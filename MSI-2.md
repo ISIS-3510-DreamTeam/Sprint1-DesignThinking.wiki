@@ -7,7 +7,7 @@ The three problems selected during MS2-O1 were:
 
 1. Screen Time
 2. Parking
-3. Music
+3. Music Discovery
 
 ---
 
