@@ -320,6 +320,10 @@ The ideas generated during the brainstorming session were later used as the basi
 Evidence:
 ![Brainstorming](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Brainstorming/Brainstorming_page-0001.jpg) 
 
+### Evidence of teamwork
+<img width="900" alt="TeamWork Evidence" src="https://github.com/user-attachments/assets/587ec535-84cc-4537-905a-d72571cd5c45" />
+
+
 
 # 6. First Solution – Low-Fidelity Prototype
 
