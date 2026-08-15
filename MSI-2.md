@@ -50,6 +50,8 @@ The three problems selected during MS2-O1 were:
 
 - [Full audio Screen Time Interview 1- Valentina Jiménez](https://drive.google.com/file/d/1IVAoUFp2uilVvFYSp0LSqyacsvjy-IKX/view?usp=sharing)
 
+
+- [Full audio Screen Time Interview 2 - Sara González](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/ScreenTime_Interview1.m4a)
 ### What–How–Why
 
 Four relevant situations were identified from the interview.
@@ -256,22 +258,37 @@ Based on the information obtained from the interviews, two journey maps were dev
 
 ## 4.1 Journey Map 1 – [User / Problem]
 
-[JourneyMap_ParkingLots.png](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Journey%20Maps/JourneyMap_ParkingLots.png) 
+![JourneyMap_ScreenTime.png](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Journey%20Maps/JourneyMap_ScreenTime.png) 
 
 
 ### Description
 
-[Briefly explain the user, scenario represented and most important insights.]
+A university student who is aware their phone use is high and is exploring an app that uses a virtual plant/pet metaphor to help manage screen time, with a social layer for comparing progress with friends.
+
+*Key Insights:*
+
+1. The emotional arc moves from Concerned → Motivated → Tempted but aware → Satisfied → More Motivated, showing that the biggest risk of drop-off is in the "Daily use" stage, where temptation is highest and users can easily bypass restrictions.
+2. Awareness alone (screen-time reports) doesn't drive behavior change; it creates concern but not action, so the app needs to convert that awareness into an achievable goal right away.
+3. Soft restrictions (grayscale, plant deterioration, reminders) are more sustainable than hard blocks, since users resent and route around strict limits.
+4. Long-term retention depends on the social/competitive layer because without friends, streaks, or shared progress, motivation tends to fade once the novelty wears off.
+
 
 ---
 
 ## 4.2 Journey Map 2 – [User / Problem]
 
-![Journey Map 2](JOURNEY_MAP_2_LINK)
+
+![JourneyMap_ParkingLots.png](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Journey%20Maps/JourneyMap_ParkingLots.png) 
 
 ### Description
 
-[Briefly explain the user, scenario represented and most important insights.]
+A university student (likely a driver) deciding whether to drive to campus, navigating the uncertainty of parking availability, and reflecting afterward on whether it was worth it.
+
+*Key Insights:*
+1. The core pain point is a total lack of real-time information, since users don't know availability, queue length, or wait time until they're already committed to driving and searching.
+2. The emotional low point is "Frustrated/stressed" during the searching/queueing stage, driven by uncertainty rather than the parking itself.
+3. A single bad experience has lasting impact, because it can make users avoid the lot entirely or over-compensate by arriving unnecessarily early next time, which shows how strongly the "Leaving/Future Decision" stage is shaped by the immediately prior stage.
+4. The clearest opportunity is real-time, continuously updated availability (before and during the trip), plus differentiating spaces by vehicle type, which would remove most of the friction and turn "Uncertain/Frustrated" into "Expectant/Relieved" earlier in the journey.
 
 ---
 
