@@ -49,8 +49,6 @@ The three problems selected during MS2-O1 were:
 ### Complete Interviews
 
 - [Full audio Screen Time Interview 1- Valentina Jiménez](https://drive.google.com/file/d/1IVAoUFp2uilVvFYSp0LSqyacsvjy-IKX/view?usp=sharing)
-- [Full audio Screen Time Interview 2 - Sara Gonzá]( [text](url))
-
 
 ### What–How–Why
 
@@ -183,7 +181,7 @@ Interviewer: Laura Muñoz Date: August 14th, 2026
 
 ### Complete Interview
 
-[text](url)
+-[[text](url)](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Interviews/MusicInterview.mp4)
 
 ### What–How–Why
 
