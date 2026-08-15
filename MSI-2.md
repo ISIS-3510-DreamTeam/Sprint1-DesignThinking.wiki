@@ -256,7 +256,7 @@ Based on the information obtained from the interviews, two journey maps were dev
 
 ## 4.1 Journey Map 1 – [User / Problem]
 
-![Journey Map 1](./Journey%Maps/J[JourneyMap_ParkingLots.png](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Journey%20Maps/JourneyMap_ParkingLots.png))
+[JourneyMap_ParkingLots.png](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Journey%20Maps/JourneyMap_ParkingLots.png) 
 
 
 ### Description
