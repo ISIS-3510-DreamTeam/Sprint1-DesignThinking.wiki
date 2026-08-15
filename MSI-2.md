@@ -241,14 +241,6 @@ Four relevant situations were identified from the interview.
 | 4 | Upon hearing the app's proposal, the interviewee reacts with immediate interest, mentions concrete scenarios where he would use it (public transport, airports, trips), and then, when asked directly, expresses concerns about what information is shared, with whom, and whether nearby users could identify or contact him. | He moves from spontaneous enthusiasm to a more cautious, analytical stance when explicitly asked about the risks. He doesn't reject the idea, but conditions his interest on being able to control when it's activated and what it exposes. | The initial enthusiasm confirms that curiosity about other people's music (validated in Situation 2) is a real driver of interest in the app. But the later caution, combined with his behavior already observed in Situation 3 (selective privacy), suggests this isn't a new objection but an extension of an existing behavior pattern: he wants to discover and be discovered on his own terms, not automatically or passively. | A potential user genuinely interested in the product, but who will act as an active "gatekeeper" of his own information. Not a passive user who accepts default settings, but someone who will consciously evaluate privacy controls before adopting the app with confidence. |
 ---
 
-## 2.4 Marketplace
-
-### Interview Structure
-
-No interviews were conducted for this problem.
-
----
-
 # 3. Interview Summary
 
 A podcast-style summary was created using the most relevant excerpts from the interviews.
