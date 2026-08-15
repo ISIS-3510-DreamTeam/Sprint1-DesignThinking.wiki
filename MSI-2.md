@@ -3,11 +3,14 @@
 
 # 1. Selected Problems
 
-The three problems selected during MS2-O1 were:
+The four problems selected during MS2-O1 were:
 
-1. Screen Time
-2. Parking
-3. Music Discovery
+| # | Problem | Description |
+|---|---------|--------------|
+| 1 | Parking Lots | It's well known that Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has. One of the biggest problems is not knowing when a parking lot is free, if are they full or what's the approximate time in line for getting a place to park. Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state, statistics about it or even make a reservation, lots of problems related with it could be solved. |
+| 2 | Screen Time | University students often want to cut down on their screen time, but built-in tools like Apple's Screen Time or Android's Digital Wellbeing tend to be passive: they show usage stats or send occasional reminders, yet do little to actually change behavior. Without stronger engagement mechanisms, such as gamification, social accountability, or real-time awareness of habits, students find it easy to ignore limits or dismiss warnings, especially during high-stress periods like exam weeks. As a result, the intention to reduce screen time rarely translates into consistent, lasting behavior change. |
+| 3 | Music Discovery | People often notice strangers around them clearly enjoying music through their headphones but have no way to discover what song is playing without approaching them. Music discovery currently happens mostly through algorithms or friends, not through the spontaneous curiosity sparked by seeing a stranger absorbed in a song in a public space. Existing features like Spotify's public listening status are underused and not tied to physical proximity, so this in-the-moment social signal is lost. A location-based app that links to users' streaming accounts and visualizes nearby listeners (with adjustable privacy tiers, from anonymous sound waves to a full profile) could turn everyday public spaces into a live, ambient music discovery experience. |
+| 4 | Marketplace | In the university communities there is usually a waste of resources, (i.e.) the academic materials required for the courses. Since frequently, these are bought for a class and once the course is over, they are never used again and instead they are kept and forgotten or thrown away. Additionally, it is sometimes hard to find these resources and buying them brand-new can be very expensive and many students are willing to use second-hand materials provided by their peers. |
 
 ---
 
@@ -119,18 +122,9 @@ Situation | What? | How? | Why? | Who?
 | 30 | Si pudieras cambiar una sola cosa de la experiencia de estacionar en la universidad, ¿qué cambiarías? | To identify the interviewee's highest-priority improvement and validate whether it aligns with the hypothesized problem. |
 | 31 | Si existiera una aplicación que te brinde información sobre el estado de los parqueaderos ¿Qué tipo de monetización te parecería aceptable? | To identify the interviewee's preferred monetization model and understand potential barriers to adopting the application. |
 
-**Interview 1:**
 **Interviewee:** Maria Margarita Ruiz Rivera - Physics & Art student who pays a subscription to secure a parking spot daily
 **Interviewer:** Juan Felipe Camelo
 **Date:** 13/08/2026
-
-**Interview 2:**
-**Interviewee:** Maria Paula Orduz Pinilla - A physics student who chooses not to park on SD due to availability.
-**Interviewer:** Hernán Ramírez Rodríguez
-
-**Date:** 14/08/2026
-
-
 
 ### Complete Interview
 
