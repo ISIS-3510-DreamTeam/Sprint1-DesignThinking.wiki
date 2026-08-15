@@ -295,35 +295,32 @@ A university student (likely a driver) deciding whether to drive to campus, navi
 
 # 5. Brainstorming Process
 
-Based on the situations identified through the interviews, the What–How–Why analysis and the journey maps, the team conducted a brainstorming session.
+The brainstorming process was carried out through a team meeting in which we discussed the results obtained from the interviews, situations, and journey maps. Each team member shared the most relevant findings from the interviews they conducted, focusing especially on recurring problems, pain points, and situations that seemed important to the users.
 
-## 5.1 Procedure
+After discussing the different findings, we identified and selected the two problems that we considered the most realistic and relevant to address: Parking and Screen Time. We chose these problems because the interviews showed clear pain points and situations where users experienced difficulties in their everyday lives.
 
-1. [Explain the first step of the brainstorming process.]
-2. [Explain how ideas were generated.]
-3. [Explain how ideas were grouped or discussed.]
-4. [Explain how the final alternatives were selected.]
+Once the problems were selected, we went through the relevant points from the interviews again and used them as starting points for brainstorming. We identified specific needs and pain points and then proposed different ideas that could potentially address them. These ideas included possible app features, recommendations mentioned by interviewees, improvements to existing solutions, and possible monetization strategies.
 
-### Brainstorming Evidence
+The brainstorming was a dynamic and collaborative process. Whenever a team member came up with an idea, they could explain it to the rest of the team or add it directly to the shared digital board. Other members could then build on the idea, suggest changes, combine it with another idea, or propose a different approach to the same problem.
 
-![Brainstorming process](BRAINSTORMING_IMAGE_LINK)
+This allowed us to generate multiple possible solutions while keeping the ideas connected to the problems and needs identified during the interviews rather than creating solutions based only on assumptions.
 
-## 5.2 Generated Solutions
+## 5.1 Solutions Generated
 
-| Solution | Description | Insight / Problem Addressed |
-|---|---|---|
-| Solution 1 | [Description] | [Related interview/journey insight] |
-| Solution 2 | [Description] | [Related interview/journey insight] |
-| Solution 3 | [Description] | [Related interview/journey insight] |
-| Solution 4 | [Description] | [Related interview/journey insight] |
+Based on the brainstorming process, we generated several possible solutions for the two selected problems.
 
-## 5.3 Selected Solution
+#### Parking
 
-**Selected solution:** [Solution name]
+The ideas focused mainly on helping university students find available parking spaces more easily and reducing the time and uncertainty involved in finding a parking spot. We also considered different features that could improve the experience, as well as possible monetization strategies.
 
-[Explain why this solution was selected and how it emerged from the interviews, situations, journey maps and brainstorming process.]
+#### Screen Time
 
----
+The ideas focused on helping users become more aware of their phone usage and encouraging them to reduce unnecessary screen time. We considered features such as stronger usage limits, motivational mechanisms, personalized feedback, and other strategies based on the difficulties identified during the interviews.
+
+The ideas generated during the brainstorming session were later used as the basis for evaluating and selecting the solutions to develop in the following stages of the Design Thinking process.
+
+
+
 
 # 6. First Solution – Low-Fidelity Prototype
 
