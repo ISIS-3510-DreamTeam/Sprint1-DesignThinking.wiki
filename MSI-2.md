@@ -323,31 +323,8 @@ Evidence:
 ![Brainstorming](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Brainstorming/Brainstorming_page-0001.jpg) 
 
 
-
-
-
 # 6. First Solution – Low-Fidelity Prototype
 
 The following video presents the first proposed solution and its low-fidelity prototype (blueprint).
 
 [Watch the Prototype Video](VIDEO_LINK)
-
-## 6.1 Low-Fidelity Prototype
-
-![Low-fidelity prototype](PROTOTYPE_IMAGE_LINK)
-
-## 6.2 Connection with the Design Thinking Process
-
-[Explain how the solution responds to the needs and insights discovered during the interviews and journey maps.]
-
-## 6.3 Team Contributions
-
-| Team Member | Contribution |
-|---|---|
-| Member 1 | [Contribution to prototype/video] |
-| Member 2 | [Contribution to prototype/video] |
-| Member 3 | [Contribution to prototype/video] |
-
-### Evidence of Participation
-
-[Include images, commits, screenshots, documents or other evidence demonstrating participation.]
