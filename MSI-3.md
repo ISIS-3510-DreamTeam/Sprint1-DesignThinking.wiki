@@ -88,6 +88,12 @@
 
 [Description / template answers]
 
+### 3.6 Empathy Map 6
+
+![Empathy Map 6](IMAGE_URL)
+
+[Description / template answers]
+
 ---
 
 ## 4. Personas
