@@ -1,42 +1,140 @@
-# Brainstorming process
+# MS3 – Defining a Solution
 
-1. Describe the newly performed brainstorming process, and all the
-solutions that came from it, including how smart features can be included. Detail
-the procedure followed to derive the mentioned solutions. Once again, the
-solutions should come from the situations, journey maps, and interviews detailed
-on the delivered report. Include evidence (e.g., screenshots) of this task and apply
-the concepts taught in class.
+## 1. Brainstorming Process
 
-# Problem descriptions and the decision
-2. Explain the decision process based on what you have learned to select
-one idea (i.e., converge and divergence strategies). Include the process that you
-used to select the idea for the semester. It must be clear that you used one of the
-techniques taught in class
+### 1.1 Brainstorming Procedure
 
+[Describe the brainstorming process and the technique used.]
 
-# Solution description
+### 1.2 Generated Solutions
 
-Submit the identified personas. Describe each one of them. Use the
-template provided by the course.
-If you have any questions, take advantage of the office hours
-offered by the teaching assistants and professors. Each TA and
-professor is available for two office hours per week to answer
-your questions and clarify any topic.
-Remember the Guidelines on the Usage of Generative AI for
-this course. As stated in the syllabus: “AI may be used for
-brainstorming, outlining, and generating ideas to improve
-your work. However, no AI-generated content may be
-included in the final submission [of any deliverable]”. In the
-case of prototyping and visual design, you may use these
-tools in the level 4 of the AI assessment scale [1]. Teams of 6 will submit at least 3 personas, teams of 5, 4 and 3 will submit at least
-2 personas
+#### Solution 1
+[Description]
 
-Provide a description of the solution for the problem that you have
-selected. You must explain in a general way how it would be solved
-# Empathy maps
+#### Solution 2
+[Description]
 
-3. Submit the empathy maps. Remember that each empathy map should
-correspond to a different prospective user. You should answer each question from
-the template accordingly and relate it to the prospective users. Use the template
-provided by the course
-# Personas
+#### Solution 3
+[Description]
+
+#### Solution 4
+[Description]
+
+### 1.3 Smart Features
+
+[Describe how smart features were considered or incorporated into the proposed solutions.]
+
+### 1.4 Evidence
+
+![Brainstorming Evidence](IMAGE_URL)
+
+[Brief description of the evidence.]
+
+---
+
+## 2. Decision Process
+
+### 2.1 Divergence Process
+
+[Describe the divergence technique and process used.]
+
+### 2.2 Convergence Process
+
+[Describe the convergence technique and process used.]
+
+### 2.3 Selection Criteria
+
+[Describe the criteria used to evaluate the alternatives.]
+
+### 2.4 Selected Idea
+
+[Describe the selected idea and explain why it was chosen.]
+
+### 2.5 Evidence
+
+![Decision Process Evidence](IMAGE_URL)
+
+---
+
+## 3. Empathy Maps
+
+### 3.1 Empathy Map 1
+
+![Empathy Map 1](IMAGE_URL)
+
+[Description / template answers]
+
+### 3.2 Empathy Map 2
+
+![Empathy Map 2](IMAGE_URL)
+
+[Description / template answers]
+
+### 3.3 Empathy Map 3
+
+![Empathy Map 3](IMAGE_URL)
+
+[Description / template answers]
+
+### 3.4 Empathy Map 4
+
+![Empathy Map 4](IMAGE_URL)
+
+[Description / template answers]
+
+### 3.5 Empathy Map 5
+
+![Empathy Map 5](IMAGE_URL)
+
+[Description / template answers]
+
+---
+
+## 4. Personas
+
+### 4.1 Persona 1
+
+![Persona 1](IMAGE_URL)
+
+[Description / template information]
+
+### 4.2 Persona 2
+
+![Persona 2](IMAGE_URL)
+
+[Description / template information]
+
+### 4.3 Persona 3
+
+![Persona 3](IMAGE_URL)
+
+[Description / template information]
+
+---
+
+## 5. Solution Description
+
+### 5.1 Selected Problem
+
+[Describe the selected problem.]
+
+### 5.2 Proposed Solution
+
+[Describe the proposed solution.]
+
+### 5.3 How the Solution Addresses the Problem
+
+[Explain generally how the solution solves the selected problem.]
+
+### 5.4 Main Features
+
+- [Feature 1]
+- [Feature 2]
+- [Feature 3]
+- [Feature 4]
+
+### 5.5 Smart Features
+
+- [Smart Feature 1]
+- [Smart Feature 2]
+- [Smart Feature 3]
