@@ -82,9 +82,10 @@
 
 [Description / template answers]
 
-### 3.5 Empathy Map 5
+### 3.5 Empathy Map 5 - Stress-driven phone user
 
-![Empathy Map 5](IMAGE_URL)
+<img width="1167" height="691" alt="imagen" src="https://github.com/user-attachments/assets/63d4ae7b-8052-43ef-9076-715fe22ec5ed" />
+
 
 [Description / template answers]
 
