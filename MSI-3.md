@@ -78,7 +78,7 @@
 
 ### 3.4 Empathy Map 4
 
-<img alt="imagen" src="https://github.com/user-attachments/files/31286177/Empathy.map.Template_2026-08-21_01-09-20.pdf" />
+[Empathy map Template_2026-08-21_01-09-20.pdf](https://github.com/user-attachments/files/31286265/Empathy.map.Template_2026-08-21_01-09-20.pdf)
 
 [Description / template answers]
 
