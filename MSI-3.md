@@ -79,8 +79,6 @@
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/6bcce5ee-bbbc-4376-ac31-ead3af0a3f9e" />
 
-<img width="6571" height="5428" alt="Empathy map Template_2026-08-21_01-09-20_page-0001" src="https://github.com/user-attachments/assets/6bcce5ee-bbbc-4376-ac31-ead3af0a3f9e" />
-
 
 [Description / template answers]
 
