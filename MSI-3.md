@@ -91,8 +91,7 @@
 
 ### 3.6 Empathy Map 6 - Socially motivated reducer
 
-<img alt="empathy map socially motivated reducer" src="https://github.com/user-attachments/assets/2b63db2a-ba45-40d7-9b19-b5f2cd970232" />
-
+<img width="703" height="976" alt="Empathy Map 6 - Socially motivated reducer" src="https://github.com/user-attachments/assets/24b66d8d-7aa7-40c7-a875-0187049b4ad1" />
 [Description / template answers]
 
 ---
