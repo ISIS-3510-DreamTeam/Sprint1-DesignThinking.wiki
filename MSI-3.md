@@ -72,7 +72,7 @@
 
 ### 3.3 Empathy Map 3 - Distracted student during academic activities
 
-<img width="3025" height="2558" alt="Empathy map Pablo" src="https://github.com/user-attachments/assets/11a03478-24f4-44fb-84ce-00d6eb337912" />
+<img alt="imagen" src="https://github.com/user-attachments/assets/11a03478-24f4-44fb-84ce-00d6eb337912" />
 
 
 ### 3.4 Empathy Map 4
