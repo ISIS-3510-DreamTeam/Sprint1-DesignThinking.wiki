@@ -70,11 +70,10 @@
 
 [Description / template answers]
 
-### 3.3 Empathy Map 3
+### 3.3 Empathy Map 3 - Distracted student during academic activities
 
-![Empathy Map 3](IMAGE_URL)
+<img width="3025" height="2558" alt="Empathy map Pablo" src="https://github.com/user-attachments/assets/11a03478-24f4-44fb-84ce-00d6eb337912" />
 
-[Description / template answers]
 
 ### 3.4 Empathy Map 4
 
