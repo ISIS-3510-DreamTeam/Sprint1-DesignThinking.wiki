@@ -77,6 +77,21 @@ Because boredom and unstructured time were identified as triggers for excessive 
 - Spending time with friends.
 - Activities that must be completed before accessing certain applications.
 
+#### Stronger Restrictions
+
+We also explored solutions that provide stronger external constraints:
+
+- Locking applications behind passkeys.
+- Blocking applications after reaching a limit.
+- Allowing users to choose which applications to restrict.
+- A physical box that locks the phone for a specific period.
+- A no-phone rule before going to bed.
+- Physical restrictions.
+- Replacing a smartphone with a simpler device.
+
+Some of these ideas were intentionally extreme, allowing the team to explore different possibilities and understand how far a restriction-based solution could be taken.
+
+
 ---
 
 ## 2. Decision Process
