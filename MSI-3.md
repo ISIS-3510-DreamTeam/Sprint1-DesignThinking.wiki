@@ -9,22 +9,12 @@ The brainstorming process was conducted in two stages. Both stages were focused 
 #### Stage 1: Initial Idea Generation
 First, we conducted a quick brainstorming activity using a physical whiteboard. The objective of this stage was to generate as many ideas as possible without developing or evaluating them in depth.
 We wrote down relevant words, concepts, possible solutions, and features related to the Screen Time problem. At this stage, ideas were intentionally kept short and spontaneous so that we could explore different possible directions before discussing them in greater detail.
-![First Stage](https://github.com/user-attachments/assets/76ebc3fd-f251-4c7e-a350-e04fc65b5d6e)
-
-#### Stage 2: Collaborative Brainstorming
-The second stage was conducted through a team video call using a shared digital board. In this stage, we reviewed the ideas generated during the first stage and developed them further using the findings from our interviews, situations, and journey maps.
-We applied the "Yes, and.. brainstorming strategy throughout the session. When a team member proposed an idea, the other members were encouraged to build upon it by accepting the initial idea and adding a new element, feature, or possible improvement instead of immediately rejecting or criticizing it. This allowed us to expand simple ideas into more complete solution concepts.
-
-For example, an initial idea such as using existing phone features could be extended with additional mechanisms:"Yes, and..." we could add grayscale mode, turn off social media notifications, add a streak mechanism, or use scores to motivate users. This approach can be seen directly in our brainstorming board, where several ideas were developed by adding new possibilities to an initial proposal.
-
-The process was also non-judgmental and collaborative, the goal was to explore a wide range of alternatives and build upon each other's contributions.
 
 
 ### 1.2 Generated Solutions
 
 #### Solution 1
 [Description]
-
 
 #### Solution 2
 [Description]
@@ -65,7 +55,10 @@ Now, for the convergence part, we decided in 5 main "solutions" to the problem, 
 * Increasing non-technology related activities. 
 * Gamifying the studying process.
 
-With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list a bit. After voting, the solution involving the box and the hammer was ruled out, as it fell somewhat outside the project's scope and could have compromised the integrity of the mobile phone and the user's safety. Then, 
+With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list. After the vote, the box-and-hammer solution was ruled out, as it fell outside the project's scope and could have compromised both the integrity of the mobile phone and the user's safety. Next, with the four remaining solutions, we grouped them into the following four categories through a voting process in which each member placed a reaction emoji on the post-it note with the solution they felt best fit that category, with the following convention:
+
+<img width="300"alt="Screenshot 2026-08-21 at 11 39 04 PM" src="https://github.com/user-attachments/assets/05b7b85f-8600-4ea6-8801-a313219259bb" />
+
 
 ### 2.3 Selection Criteria
 
