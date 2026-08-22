@@ -10,6 +10,7 @@ The brainstorming process was conducted in two stages. Both stages were focused 
 First, we conducted a quick brainstorming activity using a physical whiteboard. The objective of this stage was to generate as many ideas as possible without developing or evaluating them in depth.
 We wrote down relevant words, concepts, possible solutions, and features related to the Screen Time problem. At this stage, ideas were intentionally kept short and spontaneous so that we could explore different possible directions before discussing them in greater detail.
 
+![First Stage](https://github.com/user-attachments/assets/76ebc3fd-f251-4c7e-a350-e04fc65b5d6e)
 
 ### 1.2 Generated Solutions
 
