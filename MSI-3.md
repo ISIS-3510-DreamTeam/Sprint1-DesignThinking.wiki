@@ -230,10 +230,9 @@ Overall, the empathy map shows that the problem is not simply that the student u
 
 ### 3.5 Empathy Map 5 - Stress-driven phone user
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/63d4ae7b-8052-43ef-9076-715fe22ec5ed" />
+<img alt="Empathy map Template_2026-08-22_06-31-40" src="https://github.com/user-attachments/assets/687ab4af-5472-45f6-ae17-3247b998c5f2" />
 
-
-[Description / template answers]
+Sofia is a university student whose relationship with her phone reveals a clear pattern: her excessive phone use is strongly driven by stress. In Thinks, Sofia knows that her phone is necessary in her daily life, but she recognizes that she often turns to it when she feels overwhelmed or has too many responsibilities. She thinks about how much productive time she loses on her phone and wishes she could spend less time scrolling because she has many things to accomplish. In Sees, her environment constantly exposes her to distractions, with notifications from work and studies appearing throughout the day and social media always being easily accessible. She also notices other people around her turning to their phones when they experience stressful situations, reinforcing this behavior. In Feels, Sofia experiences anxiety and frustration when she realizes that her phone is taking time away from her responsibilities and affecting her concentration. At the same time, she feels justified in using her phone because it provides a temporary break from stress and helps her escape difficult situations. Finally, in Does, Sofia uses her phone several times during study sessions, frequently checks notifications, and opens social media when she encounters something difficult or feels overwhelmed. Overall, the empathy map shows that Sofia's main challenge is not simply excessive phone use, but the connection between stress and her tendency to use her phone as an escape or coping mechanism. Therefore, an effective solution should not rely only on restrictions, but should help her recognize these moments of stress, interrupt the habit of reaching for her phone, and provide healthier alternatives for managing stressful situations.
 
 ### 3.6 Empathy Map 6 - Socially motivated reducer
 
