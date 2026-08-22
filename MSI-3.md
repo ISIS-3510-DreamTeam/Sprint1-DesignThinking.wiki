@@ -36,10 +36,9 @@
 
 ### 2.1 Divergence Process
 
-[Describe the divergence technique and process used.]
 For the initial part of exploring solutions for the chosen problem, we used the "yes, and …" technique. This consist on generating more and more ideas based on the initial though of a member to enrich their initial idea instead of cutting it off, no matter how odd or crazy this addition might sound. 
 
-For instance, for the screen time problem we had a first approach with the idea of a box that locks the phone for a certain amount of time. From that point, they emerged some other contributions such as a no-phone rule before bed and a hammer inside the box that breaks the phone if it is grabbed by the user before time. It was a very extreme idea but it helped us to see other points of the problematic and then propose ideas according to our scope in the course. 
+For instance, for the screen time problem we had a first approach with the idea of a box that locks the phone for a certain amount of time. From that point, they emerged some other contributions such as a no-phone rule before bed and a hammer inside the box that breaks the phone if it is grabbed by the user before time. It was a very extreme idea but it helped us to see other points of the problematic and then propose ideas according to our scope in the course. In the previous example, it lead us to a consequence system, specially some sort of challenge in order to unlock apps under the limit, such as Instagram or TikTok. 
 
 ### 2.2 Convergence Process
 
