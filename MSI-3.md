@@ -18,8 +18,10 @@ We applied the "Yes, and..." brainstorming strategy throughout the session. When
 
 For example, an initial idea such as using existing phone features could be extended with additional mechanisms: "Yes, and..." we could add grayscale mode, turn off social media notifications, add a streak mechanism, or use scores to motivate users. This approach can be seen directly in our brainstorming board, where several ideas were developed by adding new possibilities to an initial proposal.
 
+<img src="https://github.com/user-attachments/assets/fd15be62-7a51-4463-87dd-b7c92d115228" width="100%" alt="Brainstorming Session Evidence" />
 
-### 1.2 Generated Solutions
+**[Download Full Brainstorming Document (PDF)](https://github.com/user-attachments/files/31327879/Valentina.Jimenez.Tovar.s.Zoom.Meeting.21_8_2026.7_54_25.p.m._Page.1-.1787368807516.pdf)**
+
 
 #### Solution 1
 [Description]
