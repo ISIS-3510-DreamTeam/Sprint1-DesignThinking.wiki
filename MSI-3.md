@@ -55,7 +55,7 @@ Now, for the convergence part, we decided in 5 main "solutions" to the problem, 
 * Increasing non-technology related activities. 
 * Gamifying the studying process.
 
-With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list a bit. After voting, the solution involving the box and the hammer was ruled out, as it fell somewhat outside the project's scope and could have compromised the integrity of the mobile phone and the user's safety. Then, 
+With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list. After the vote, the box-and-hammer solution was ruled out, as it fell outside the project's scope and could have compromised both the integrity of the mobile phone and the user's safety. Next, with the four remaining solutions, we grouped them into the following four categories through a voting process in which each member placed a reaction emoji on the post-it note with the solution they felt best fit that category.
 
 ### 2.3 Selection Criteria
 
