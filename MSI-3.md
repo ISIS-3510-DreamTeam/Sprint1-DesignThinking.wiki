@@ -179,7 +179,7 @@ Finally, we went for the two ideas that inspired the most a physical prototype o
 
 ### 3.2 Empathy Map 2
 
-![Empathy Map 2](IMAGE_URL)
+<img width="3053" height="3771" alt="Empathy map -  The always-on worker_2026-08-22_06-12-13" src="https://github.com/user-attachments/assets/4884c2be-cd55-421b-8325-ba89fe65445c" />
 
 [Description / template answers]
 
