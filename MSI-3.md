@@ -118,7 +118,8 @@ Overall, the empathy map shows that the problem is not simply that the student u
 
 ### 4.1 Persona 1
 
-![Persona 1](IMAGE_URL)
+<img alt="imagen" src="https://github.com/user-attachments/assets/747526ae-660a-4602-a316-eca974682e42" />
+
 
 [Description / template information]
 
