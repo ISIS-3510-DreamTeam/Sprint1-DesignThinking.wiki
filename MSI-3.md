@@ -1,5 +1,5 @@
 # MS3 – Defining a Solution
-##0. MS2 Corrections
+## 0. MS2 Corrections
 * The Screen Time Journey Map was revised to focus on the user's current situation and experiences, rather than presenting the future experience with the proposed solution.
 * Leading questions were removed from the interview questions to avoid influencing participants' responses.
 * Interview summaries were added to better document and synthesize the findings obtained from the interviews.
