@@ -187,6 +187,16 @@ Finally, we went for the two ideas that inspired the most a physical prototype o
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/11a03478-24f4-44fb-84ce-00d6eb337912" />
 
+The empathy map represents a university student who struggles to stay focused during academic activities such as lectures and homework.   
+In Thinks, the student is aware of the problem and knows what she should be doing, which is putting the phone away, closing distracting tabs, and focusing only on class. She also notices that when the lecture slows down, her mind starts to wander, showing that the distraction is not purely external but also tied to moments of low engagement.
+
+In Sees, her environment normalizes distraction. Classmates also check their phones, notifications appear while she takes notes, and the clock reveals less time remains than she thought. The end-of-week screen time report surprises her, showing that the scale of the problem is only visible in hindsight.
+
+In Feels, she experiences frustration, guilt, and a sense of being overwhelmed. She feels unable to sustain focus, frustrated when she misses something important, and guilty for prioritizing her phone over class. This shows she is not indifferent to the problem, but the constant awareness of it adds an emotional cost.
+
+In Does, the pattern becomes concrete: she checks her phone every 8-10 minutes during class and opens social media several times an hour while doing homework, studying in short 15-minute bursts interrupted by phone checks. When she misses something, she rewatches the lecture segment, adding time to an already fragmented process.
+
+Overall, the map shows that the core problem isn't a lack of awareness, but the difficulty of sustaining attention when the environment constantly offers low-effort alternatives to focus. An effective solution should focus less on making her aware of the problem, since she already is, and more on reducing the friction of staying focused at the exact moments attention is most likely to slip.
 
 ### 3.4 Empathy Map 4 - A university student studying for exams but struggling to balance academic focus with constant phone distractions
 
@@ -224,8 +234,6 @@ In sees, her environment works against her, with her phone always within reach, 
 Emotionally, Kristy swings between two extremes. Boredom makes her open her phone almost without thinking, and she often feels overwhelmed by her workload when she senses she has less time to get things done. The excessive use leaves her anxious and unfocused, and she feels guilty once she realizes how much time she's lost scrolling. But when she's truly present with friends, she feels calm and happy, thus being a proof that real connection is her most effective antidote.                 
 
 Finally, Kristy is already taking action, even if imperfectly. She sets screen time limits but sometimes extends them once she hits the cap. She's deleted a few apps to reduce temptation, and she reaches for her phone especially when bored or alone, or during transitions between classes. Notably, she uses her phone far less during social activities, and she's found that video calls with friends, being motivating each other to finish pending tasks, help her stay on track.                                                          
-
-[Description / template answers]
 
 ---
 
