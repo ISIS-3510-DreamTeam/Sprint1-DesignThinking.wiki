@@ -3,6 +3,8 @@
 * The Screen Time Journey Map was revised to focus on the user's current situation and experiences, rather than presenting the future experience with the proposed solution.
 * Leading questions were removed from the interview questions to avoid influencing participants' responses.
 * Interview summaries were added to better document and synthesize the findings obtained from the interviews.
+* Direct quotes were added to summaries to more cleanly show the interviewee's thoughts.
+* The "what, how, why who" section for parking interview 1 was tweaked to better reflect the content of the interview.
 
 
 ## 1. Brainstorming Process
