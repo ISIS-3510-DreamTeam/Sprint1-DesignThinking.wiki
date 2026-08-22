@@ -291,16 +291,6 @@ Overall, Mateo represents a student whose phone habits are affecting not just hi
 
 ## 5. Solution Description
 
-### 5.1 Selected Problem
-
-[Describe the selected problem.]
-
-### 5.2 Proposed Solution
-
-[Describe the proposed solution.]
-
-### 5.3 How the Solution Addresses the Problem
-
 Screen time is a problem vast in those who are affected by it. As previously stated, solutions like default phone features, external limitations, or changing the phone are unviable options. This was reinforced by the interviews, where users showed awareness of their screen time but had difficulties maintaining strategies to reduce it, especially because existing limitations could be easily bypassed. Additionally, boredom and unstructured time were identified as important triggers for excessive phone use.
 
 Thus, the convergence of gamification and the suggestion of non-technology-related activities on an app might be a better suited approach. Features like using scores, streaks, progress, or having a virtual pet could help to motivate the daily control of screen time. Additionally, social factors like studying with other people or challenges with friends might be useful for social users. Linked to this social aspect, suggesting offline activities based on the user's interests might be helpful, since boredom and unstructured time can lead users to return to their phones. These ideas were part of the main solution directions explored during the brainstorming and convergence process.
@@ -311,14 +301,14 @@ The personas using the app, such as the unaware scroller, the workaholic, or the
 
 The value of the app, in comparison to the ones existing on the market, will come from combining motivation with a stronger sense of intentionality when accessing distracting applications. Existing phone features can provide information or impose limits, but users can easily bypass them. Therefore, instead of only telling users that they have spent too much time on their phone, the app would encourage them to actively make a decision before returning to time-consuming applications. This could be achieved through challenges, personalized goals, gamification, and alternative offline activities. In this way, the solution would not aim to completely eliminate phone use, but rather help users gain greater control over how and when they use it.
 
-### 5.4 Main Features
+### 5.1 Main Features
 
 * **Virtual pet and gamification:** A virtual pet that reflects the user's screen-time habits, together with scores, streaks, progress, and achievements to motivate users to maintain healthier screen-time habits.
 * **Focus mode and Pomodoros:** Focus sessions that help users stay away from time-consuming applications while studying or completing other activities.
 * **Challenges to unlock applications:** Users can select applications that they consider time-consuming and complete a challenge before accessing them, making the decision to use these applications more intentional.
 * **Offline activity recommendations:** The app suggests non-technology-related activities based on the user's interests, helping replace periods of boredom or unstructured time with alternative activities.
 
-### 5.5 Smart Features
+### 5.2 Smart Features
 
 * **Phone usage tracking:** The application tracks individual application usage and identifies which types of applications contribute most to the user's screen time.
 * **Phone-checking detection:** The accelerometer could be used to detect how frequently the user picks up or checks their phone, providing an additional measure of phone-checking behavior beyond total screen time.
