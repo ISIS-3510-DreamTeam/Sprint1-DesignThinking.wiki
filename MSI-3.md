@@ -60,6 +60,14 @@ With those solutions in mind, each team member had the chance to choose their to
 
 <img width="400"  alt="Screenshot 2026-08-21 at 11 40 13 PM" src="https://github.com/user-attachments/assets/9ed84fd2-7639-49e2-a860-74b5d13c32c6" />
 
+We unanimously voted for the same solutions for the same categories, distributed as follows:
+* **The rational choice**: Using default phone features, such as notifications and display color.
+* **The most likely to delight**: Gamifying the studying process.
+* **The darling**: Increasing non-technology related activities. 
+* **The long shot**: Changing the smartphone into a flip phone.
+
+Finally, we went for the two ideas that inspired the most a physical prototype or a digital prototype, thus being _Gamifying the studying process_ and _Increasing non-technology related activities_. 
+
 
 ### 2.3 Selection Criteria
 
