@@ -57,7 +57,8 @@ Now, for the convergence part, we decided in 5 main "solutions" to the problem, 
 
 With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list. After the vote, the box-and-hammer solution was ruled out, as it fell outside the project's scope and could have compromised both the integrity of the mobile phone and the user's safety. Next, with the four remaining solutions, we grouped them into the following four categories through a voting process in which each member placed a reaction emoji on the post-it note with the solution they felt best fit that category, with the following convention:
 
-<img width="300"alt="Screenshot 2026-08-21 at 11 39 04 PM" src="https://github.com/user-attachments/assets/05b7b85f-8600-4ea6-8801-a313219259bb" />
+
+<img width="400"  alt="Screenshot 2026-08-21 at 11 40 13 PM" src="https://github.com/user-attachments/assets/9ed84fd2-7639-49e2-a860-74b5d13c32c6" />
 
 
 ### 2.3 Selection Criteria
