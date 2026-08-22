@@ -173,9 +173,22 @@ Finally, we went for the two ideas that inspired the most a physical prototype o
 
 ### 3.1 Empathy Map 1
 
-![Empathy Map 1](IMAGE_URL)
+<img src="https://github.com/user-attachments/assets/c4abd8fd-5170-49a6-9cd1-307035a43c01" width="100%" alt="Empathy Map - The Unsuccessful Self-Regulator" />
 
-[Description / template answers]
+
+The Empathy Map represents a user who is aware that she spends a significant amount of time on her phone and has already tried different strategies to reduce her screen time. However, she has difficulty maintaining these strategies because her phone is an important part of her daily life and the existing tools are easy to bypass.
+
+In Thinks, the user is aware that her phone usage is higher than she would like. She knows that she should probably spend less time on her phone and recognizes that the current limits are not very effective because they are easy to ignore or bypass. At the same time, she thinks that completely avoiding her phone is not realistic because she needs it for different activities during the day. This creates a conflict between wanting to reduce her screen time and still needing her phone for work, communication, music, entertainment, and other activities. Because of this, she would benefit from a solution that provides more support without completely preventing her from using her phone.
+
+In Sees, the user is constantly exposed to things that encourage her to use her phone. She sees notifications, screen-time reminders, and applications that can easily become distractions. Social media and entertainment applications are especially relevant because they can lead to unplanned or longer periods of use. At the same time, she also sees her phone as a necessary tool for communication and other daily activities, which makes it difficult to simply stop using it. Her environment therefore contains both reasons to use her phone and reasons to try to reduce that use.
+
+In Feels, the user experiences some frustration because she knows she wants to reduce her screen time but does not always manage to do so. She feels distracted by her phone and experiences anxiety related to spending too much time on it. She can also feel somewhat resigned because she considers the phone necessary for many aspects of her daily life. Despite these difficulties, she is still motivated to make a change because she wants to feel calmer, more focused, and more in control of her phone usage.
+
+In Does, the user actively tries different strategies to control her screen time. She checks her screen-time statistics to understand how much she uses her phone, sets limits for specific applications, and has tried deleting applications that she uses frequently. However, when she reaches a limit, she can extend or bypass it, which reduces the effectiveness of these strategies. She continues to use her phone throughout the day for activities such as work, communication, music, news, and entertainment. As a result, she has tried to change her behavior several times but has difficulty maintaining these changes over time.
+
+Overall, the Empathy Map shows that the main challenge is not that the user is unaware of her screen time or unwilling to change. She already recognizes the problem and has made several attempts to control her usage. The main difficulty is maintaining the change while still having access to the functions of the phone that she needs in her everyday life. This suggests an opportunity for a solution that goes beyond simply showing screen-time statistics or setting basic limits, and instead provides motivation, support, and more effective ways to help the user maintain healthier habits.
+
+
 
 ### 3.2 Empathy Map 2
 
