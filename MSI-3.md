@@ -6,6 +6,11 @@
 
 The brainstorming process was conducted in two stages. Both stages were focused on generating possible solutions for the screen time problem based on the findings obtained from the interviews, situations, and journey maps.
 
+#### Stage 1: Initial Idea Generation
+First, we conducted a quick brainstorming activity using a physical whiteboard. The objective of this stage was to generate as many ideas as possible without developing or evaluating them in depth.
+We wrote down relevant words, concepts, possible solutions, and features related to the Screen Time problem. At this stage, ideas were intentionally kept short and spontaneous so that we could explore different possible directions before discussing them in greater detail.
+
+
 ### 1.2 Generated Solutions
 
 #### Solution 1
@@ -50,7 +55,7 @@ Now, for the convergence part, we decided in 5 main "solutions" to the problem, 
 * Increasing non-technology related activities. 
 * Gamifying the studying process.
 
-With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list. After the vote, the box-and-hammer solution was ruled out, as it fell outside the project's scope and could have compromised both the integrity of the mobile phone and the user's safety. Next, with the four remaining solutions, we grouped them into the following four categories through a voting process in which each member placed a reaction emoji on the post-it note with the solution they felt best fit that category.
+With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list a bit. After voting, the solution involving the box and the hammer was ruled out, as it fell somewhat outside the project's scope and could have compromised the integrity of the mobile phone and the user's safety. Then, 
 
 ### 2.3 Selection Criteria
 
