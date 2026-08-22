@@ -254,7 +254,8 @@ Juliana's main pain points are the frequency with which she checks her phone whi
 Overall, Juliana represents a student who recognizes that her phone is interfering with her academic performance but struggles to consistently control its use. Her problem is therefore not a lack of awareness or motivation to study, but the difficulty of balancing a device that is both necessary for her university life and a major source of distraction. This suggests an opportunity for a solution that helps her regulate and control her phone use during study sessions without requiring her to completely disconnect from the digital resources and social connections she values.
 
 ### 4.2 Persona 2
-<img alt="Persona Template-2" src="https://github.com/user-attachments/assets/5e3c0297-d502-4670-896d-ed69fe54c521" />
+
+<img alt="Persona 2" src="https://github.com/user-attachments/assets/4e811e55-bea4-4afe-b9d9-23d01b9362ed" />
 
 
 
