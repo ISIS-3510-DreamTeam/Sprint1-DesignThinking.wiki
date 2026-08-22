@@ -91,6 +91,15 @@ We also explored solutions that provide stronger external constraints:
 
 Some of these ideas were intentionally extreme, allowing the team to explore different possibilities and understand how far a restriction-based solution could be taken.
 
+### Smart Features
+
+The brainstorming also included smart features that could make the solution more adaptive to each user's behavior.
+
+#### Behavioral Detection
+
+One idea was to use the phone's accelerometer to detect how often the user lifts or picks up their phone. This could provide information about phone-checking behavior in addition to total screen time. 
+
+Another proposed feature was to track application usage individually and group applications into categories, such as entertainment, messaging, and games. This could help identify the types of activities that contribute most to the user's screen time.
 
 ---
 
