@@ -217,6 +217,14 @@ Overall, the empathy map shows that the problem is not simply that the student u
 <img alt="Empathy map socially motivated reducer_2026-08-22_01-44-26" src="https://github.com/user-attachments/assets/6b0f2a0b-824d-41d1-a613-4f5acb850189" />
 
 
+Kristy is a university student whose relationship with her phone reveals a clear pattern, that she's not driven by restriction but from connection.In Thinks, Kristy knows her phone is nevessary and can't be fully removed from her life, so she's looking for something external to help motivate her. She's noticed that when she's genuinely engaged in an interesting class, she doesn't feel the urge to check her phone, the same goes when she's with her friends. This has led her yo reflect on everything she could accomplish instead of doomscrolling, and wonder whether her friends struggle with the same pull. 
+
+In sees, her environment works against her, with her phone always within reach, notifications never stop, and platforms like TikTok and Instagram are engineered to keep her from looking away. She also sees the people around her, friends and classmates, checking their phones constantly while others manage to stay productive without that need. Her own screen time report is a recurring, uncomfortable reminder of just how high her usage really is.
+
+Emotionally, Kristy swings between two extremes. Boredom makes her open her phone almost without thinking, and she often feels overwhelmed by her workload when she senses she has less time to get things done. The excessive use leaves her anxious and unfocused, and she feels guilty once she realizes how much time she's lost scrolling. But when she's truly present with friends, she feels calm and happy, thus being a proof that real connection is her most effective antidote.                 
+
+Finally, Kristy is already taking action, even if imperfectly. She sets screen time limits but sometimes extends them once she hits the cap. She's deleted a few apps to reduce temptation, and she reaches for her phone especially when bored or alone, or during transitions between classes. Notably, she uses her phone far less during social activities, and she's found that video calls with friends — motivating each other to finish pending tasks — help her stay on track.                                                          
+
 [Description / template answers]
 
 ---
@@ -238,8 +246,9 @@ Juliana's main pain points are the frequency with which she checks her phone whi
 Overall, Juliana represents a student who recognizes that her phone is interfering with her academic performance but struggles to consistently control its use. Her problem is therefore not a lack of awareness or motivation to study, but the difficulty of balancing a device that is both necessary for her university life and a major source of distraction. This suggests an opportunity for a solution that helps her regulate and control her phone use during study sessions without requiring her to completely disconnect from the digital resources and social connections she values.
 
 ### 4.2 Persona 2
+<img alt="Persona Template-2" src="https://github.com/user-attachments/assets/5e3c0297-d502-4670-896d-ed69fe54c521" />
 
-![Persona 2](IMAGE_URL)
+
 
 [Description / template information]
 
