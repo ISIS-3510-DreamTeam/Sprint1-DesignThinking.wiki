@@ -84,7 +84,7 @@ Now, for the convergence part, we decided in 5 main "solutions" to the problem, 
 <img alt="imagen" src="https://github.com/user-attachments/assets/11a03478-24f4-44fb-84ce-00d6eb337912" />
 
 
-### 3.4 Empathy Map 4
+### 3.4 Empathy Map 4 - A university student studying for exams but struggling to balance academic focus with constant phone distractions
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/6bcce5ee-bbbc-4376-ac31-ead3af0a3f9e" />
 
