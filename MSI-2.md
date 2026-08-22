@@ -265,7 +265,7 @@ Interviewer: Laura Muñoz Date: August 14th, 2026
 ### Summary of the interviews
 
 #### Summary for interview 1 
-
+The interviewee describes music as an important way to channel emotions and shape their leisure time, choosing songs that match how they feel. They often listen to music while working and find that it improves concentration during simple tasks, although it becomes distracting when they need to write or think critically. They enjoy discovering new artists through television shows, identifying unfamiliar songs with Deezer, and sharing less mainstream music with close friends. They also expressed curiosity about what nearby strangers are listening to and found the idea of comparing people’s apparent personalities with their actual music choices entertaining and interesting. Beyond music, they identified transportation to and from university as an everyday difficulty and described frustration with stressful situations that cause them to feel blocked and unproductive. They suggested that an application offering an effective strategy for managing stress could be helpful.
 
 #### Summar for interview 2
 
