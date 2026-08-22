@@ -211,7 +211,7 @@ This user experiences a strong tension between the psychological toll of product
 
 The employee remains seated for extended periods without changing position and frequently postpones breaks until a task is completely done. His digital habits spill over entirely into his personal life, as he checks emails right before sleep and immediately upon waking, and continues using devices through meals and well after the official workday has finished.
 
-Overall, this empathy map shows that the core problem isn't a lack of awareness about the need for rest, but an ingrained fear that taking a break equates to losing productivity and focus. An effective solution should focus less on forcing him to stop working, which would only cause frustration and friction, and more on integrating seamless, low-effort physical recovery moments directly into his workflow, allowing him to sustain his momentum without sacrificing his well-being.
+Overall, this empathy map shows that the core problem isn't a lack of awareness about the need for rest, but an ingrained fear that taking a break equates to losing productivity and focus. An effective solution should focus less on forcing him to stop working, which would only cause frustration and friction, and more on integrating seamless, low effort physical recovery moments directly into his workflow, allowing him to sustain his momentum without sacrificing his wellbeing.
 
 ### 3.3 Empathy Map 3 - Distracted student during academic activities
 
@@ -284,11 +284,18 @@ Overall, Juliana represents a student who recognizes that her phone is interferi
 
 ### 4.2 Persona 2
 
-<img alt="Persona 2" src="https://github.com/user-attachments/assets/4e811e55-bea4-4afe-b9d9-23d01b9362ed" />
+<img alt="Persona final" src="https://github.com/user-attachments/assets/33392f9f-1240-44ab-9948-4ed0cc169f81" />
 
 
+Juan is a highly ambitious, 26 year old professional, juggling a full-time job and an evening master's degree in computer science. Having been deeply immersed in technology for over a decade, his life is defined by a constant stream of tasks that mostly involve working on his laptop. Additionally, he's also very aware of his phone, as it's a tool to communicate with colleagues who may require him to attend to meetings or respond to emails. Overall, Juan is driven by a need to maintain high productivity across both his career and his studies, but he recognizes the need to develop healthier working habits given that they do not force him to sacrifice his output.
 
-[Description / template information]
+His main motivations to achieve a better balance between his working and resting times are to regain control over his responsibilities and to improve some health conditions that have arisen from the lack of limits towards his duties. He expects to be able to have enough time for both his work and his studies, all the while he performs appropriate breaks to prevent burn out related symptoms due to the amount of work he has to deal with. He desires to fulfill this without compromising his productivity and thus preventing the feeling of falling behind. 
+
+The main pain points that Juan has are related to putting his duties above everything else, including his physical, mental and emotional well being. Regarding the first, he has started experiencing some chronic pains such as sore eyes and muscle stiffness due to the lack of intentional rest from prolonged device usage and, perhaps, having a bad posture throughout. Regarding the second, he feels a lose of control over his time, allowing for work to permeate his routine outside of it. And regarding the third, he's under the constant fear of falling behind, diminishing his own self worth.
+
+Overall, this persona highlights a user who needs wellness interventions that work with his ambition, not against it. Traditional, intrusive break alerts will fail because he views them as a threat to his workflow. An effective solution must help him reclaim a sense of control and address his physical discomfort quietly, allowing him to recover without triggering his anxiety about losing productivity.
+
+
 
 ### 4.3 Persona 3
 
