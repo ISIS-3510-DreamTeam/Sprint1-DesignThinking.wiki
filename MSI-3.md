@@ -280,17 +280,25 @@ Overall, Juliana represents a student who recognizes that her phone is interferi
 
 ### 5.3 How the Solution Addresses the Problem
 
-[Explain generally how the solution solves the selected problem.]
+Screen time is a problem vast in those who are affected by it. As previously stated, solutions like default phone features, external limitations, or changing the phone are unviable options. This was reinforced by the interviews, where users showed awareness of their screen time but had difficulties maintaining strategies to reduce it, especially because existing limitations could be easily bypassed. Additionally, boredom and unstructured time were identified as important triggers for excessive phone use.
+
+Thus, the convergence of gamification and the suggestion of non-technology-related activities on an app might be a better suited approach. Features like using scores, streaks, progress, or having a virtual pet could help to motivate the daily control of screen time. Additionally, social factors like studying with other people or challenges with friends might be useful for social users. Linked to this social aspect, suggesting offline activities based on the user's interests might be helpful, since boredom and unstructured time can lead users to return to their phones. These ideas were part of the main solution directions explored during the brainstorming and convergence process.
+
+However, the main task of reducing screen time would still require mechanisms that help users control access to the applications that they consider time-consuming. The app could include focus modes, Pomodoros, and challenges that users must complete before unlocking certain applications. Other smart features, such as using the accelerometer to detect how often a person picks up their phone, tracking individual application usage, automatically activating grayscale mode, or using a passkey to restrict applications, are features the team is willing to explore as part of future iterations. These ideas come from the brainstorming process, where the team explored both motivational mechanisms and stronger restrictions before deciding which directions were most suitable.
+
+The personas using the app, such as the unaware scroller, the workaholic, or the one with quality-of-life repercussions, will have to interact with the app differently. Therefore, the app should adapt its features and strategies according to the needs and behaviors of each type of user, while keeping the main objective of helping them maintain control over when and why they use their phone. This is especially relevant because the research suggests that the problem is not simply excessive phone use, but the difficulty of controlling a device that is also necessary for communication, studying, entertainment, and social connection.
+
+The value of the app, in comparison to the ones existing on the market, will come from combining motivation with a stronger sense of intentionality when accessing distracting applications. Existing phone features can provide information or impose limits, but users can easily bypass them. Therefore, instead of only telling users that they have spent too much time on their phone, the app would encourage them to actively make a decision before returning to time-consuming applications. This could be achieved through challenges, personalized goals, gamification, and alternative offline activities. In this way, the solution would not aim to completely eliminate phone use, but rather help users gain greater control over how and when they use it.
 
 ### 5.4 Main Features
 
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
-- [Feature 4]
+* **Virtual pet and gamification:** A virtual pet that reflects the user's screen-time habits, together with scores, streaks, progress, and achievements to motivate users to maintain healthier screen-time habits.
+* **Focus mode and Pomodoros:** Focus sessions that help users stay away from time-consuming applications while studying or completing other activities.
+* **Challenges to unlock applications:** Users can select applications that they consider time-consuming and complete a challenge before accessing them, making the decision to use these applications more intentional.
+* **Offline activity recommendations:** The app suggests non-technology-related activities based on the user's interests, helping replace periods of boredom or unstructured time with alternative activities.
 
 ### 5.5 Smart Features
 
-- [Smart Feature 1]
-- [Smart Feature 2]
-- [Smart Feature 3]
+* **Phone usage tracking:** The application tracks individual application usage and identifies which types of applications contribute most to the user's screen time.
+* **Phone-checking detection:** The accelerometer could be used to detect how frequently the user picks up or checks their phone, providing an additional measure of phone-checking behavior beyond total screen time.
+* **Adaptive interventions:** The application could automatically activate interventions, such as grayscale mode or other restrictions, based on the user's usage patterns and routine.
