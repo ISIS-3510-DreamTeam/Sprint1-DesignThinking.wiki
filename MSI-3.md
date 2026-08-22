@@ -164,15 +164,34 @@ Finally, we went for the two ideas that inspired the most a physical prototype o
 
 ### 2.3 Selection Criteria
 
-[Describe the criteria used to evaluate the alternatives.]
+To better understand the criteria presented previously, it is important to take into account how each member of the team percieves 
+
+To further evaluate the four remaining solutions we used the four categories established during the convergence process. Each member voted for the solution they considered best fit for each category and the results were unanimous. 
+
+In first place, the Long shot was changing the smartphone into a flip phone. Although this could represent a strong way of reducing access to distracting applications, it would require users to give up many of the functions for which they rely on their smartphones. It was therefore a more radical direction and one that was considerably further from the scope of developing a mobile application.
+
+In second place, the Rational choice was assigned to _using default phone features, such as notifications and display color_. This idea was considered rational because most devices nowadays have these features already available. However, we didn't stick with this because previous research had already shown that existing screen-time strategies can be easily bypassed, this also points to the lack of something that motivates the user to continue using the solution. 
+
+In third place, The Darling was increasing non-technology-related activities. This idea stood out to the team because of its direct connection with some of the situations identified during our research, particularly the use of the phone during boredom or unstructured periods of time. Instead of focusing exclusively on preventing phone use, this direction offered the possibility of addressing what users could do instead. Nonetheless, the main issue is that it strays a bit from the scope of developing a mobile application, but we believe its key to solving the problem.
+
+Finally, The most likely to delight was gamifying the studying process. This category allowed us to identify the idea that could make the process of reducing screen time more engaging rather than simply restrictive. Features such as challenges, progress, scores, or other forms of gamification could make the experience more appealing to users and provide opportunities for different types of interactions. Additionally, the freedom associated with games and challenges allows to integrate some characteristics from other ideas, for instance having challenges that require you to perform some non-technology-related activity. 
+
+All this categories allowed us to consider our ideas from different perspectives, rather than evaluating them only according to whether if they were capable of dealing with the identified problem or not. 
+
 
 ### 2.4 Selected Idea
 
-[Describe the selected idea and explain why it was chosen.]
+After this evaluation, we decided to continue with Gamifying the studying process and Increasing non-technology-related activities. Since the project is focused on the development of a mobile application, we considered the first of these directions to be the most suitable starting point for the final solution. However, we did not want to discard what made the second idea particularly appealing to the team. 
+
+Hence, rather than discarding Increasing non-technology-related activities, we opted to use the aspects that attracted us to both and incorporate them into a single mobile application. The application would use gamification as a mechanism to motivate users while also providing suggestions for non-technology-related activities that could serve as alternatives to phone use. The resulting concept therefore combines these two directions into an application intended to help users gain greater control over their screen time, the specific features and mechanisms developed from this concept are described in Section 5. Solution Description.
+
 
 ### 2.5 Evidence
+<img alt="evidence" src="https://github.com/user-attachments/assets/35dfeb05-9dd4-4c64-9d1b-b7fc762dfc7f" />
 
-![Decision Process Evidence](IMAGE_URL)
+As shown in the image, the selected winner ideas are marked with a trophy, that goes to show that our end-purpose was to take the best of our 2 remaining possible solutions and attempt to combine them in such a way that results appealing to the customers. 
+
+
 
 ---
 
