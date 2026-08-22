@@ -262,6 +262,15 @@ Interviewer: Laura Muñoz Date: August 14th, 2026
 
 - [Full audio Screen Time Interview 2 - Pablo Ramírez](https://drive.google.com/file/d/1NI8WLJDTu_cMMomBP6oB0O_yPg-Mv1rQ/view?usp=sharing)
 
+### Summary of the interviews
+
+#### Summary for interview 1 
+
+
+#### Summar for interview 2
+
+The interviewee describes their music habits as mood-driven and essential for activities like exercising, noting that music provides crucial motivation and focus. While they often wonder what strangers in public are listening to, they view their own music choices as intimate, opting to keep their Apple Music activity private and only selectively sharing songs with close loved ones. When presented with the concept of a proximity-based music discovery app, they expressed strong interest and a willingness to use it in settings like airports or public transport to find new music. However, they emphasized that their adoption of the app would depend heavily on strict privacy controls, specifically the ability to toggle visibility on and off, protect their identity, and prevent unwanted contact from strangers.
+
 ### What–How–Why
 
 Four relevant situations were identified from the interview.
