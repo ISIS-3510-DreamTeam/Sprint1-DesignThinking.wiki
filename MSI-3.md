@@ -223,7 +223,7 @@ In sees, her environment works against her, with her phone always within reach, 
 
 Emotionally, Kristy swings between two extremes. Boredom makes her open her phone almost without thinking, and she often feels overwhelmed by her workload when she senses she has less time to get things done. The excessive use leaves her anxious and unfocused, and she feels guilty once she realizes how much time she's lost scrolling. But when she's truly present with friends, she feels calm and happy, thus being a proof that real connection is her most effective antidote.                 
 
-Finally, Kristy is already taking action, even if imperfectly. She sets screen time limits but sometimes extends them once she hits the cap. She's deleted a few apps to reduce temptation, and she reaches for her phone especially when bored or alone, or during transitions between classes. Notably, she uses her phone far less during social activities, and she's found that video calls with friends — motivating each other to finish pending tasks — help her stay on track.                                                          
+Finally, Kristy is already taking action, even if imperfectly. She sets screen time limits but sometimes extends them once she hits the cap. She's deleted a few apps to reduce temptation, and she reaches for her phone especially when bored or alone, or during transitions between classes. Notably, she uses her phone far less during social activities, and she's found that video calls with friends, being motivating each other to finish pending tasks, help her stay on track.                                                          
 
 [Description / template answers]
 
