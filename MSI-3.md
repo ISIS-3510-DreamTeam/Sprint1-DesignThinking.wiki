@@ -65,6 +65,17 @@ Using the "Yes, and.." strategy, we expanded the idea of simply limiting screen 
 
 These ideas respond to the finding that users may be aware of their screen time but lack sufficient motivation to maintain behavioral changes.
 
+#### Alternative Activities
+
+Because boredom and unstructured time were identified as triggers for excessive phone use, we generated ideas that provide alternatives to phone usage:
+
+- Outdoor activities.
+- Increasing non-technology-related activities.
+- Offline activities based on the user's interests.
+- Pomodoro sessions.
+- Studying activities.
+- Spending time with friends.
+- Activities that must be completed before accessing certain applications.
 
 ---
 
