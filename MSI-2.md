@@ -257,20 +257,24 @@ Based on the information obtained from the interviews, two journey maps were dev
 
 ## 4.1 Journey Map 1 – [User / Problem]
 
-![JourneyMap_ScreenTime.png](https://github.com/ISIS-3510-DreamTeam/Sprint1-DesignThinking/blob/main/Journey%20Maps/JourneyMap_ScreenTime.png) 
+<img alt="moviles-journey-map" src="https://github.com/user-attachments/assets/314341e0-4962-423c-ba18-6afea6fbb941" />
 
 
 ### Description
 
-A university student who is aware their phone use is high and is exploring an app that uses a virtual plant/pet metaphor to help manage screen time, with a social layer for comparing progress with friends.
+A university student who recognizes that they spend more time on their phone than intended and has tried, or considered trying, different ways to reduce their screen time. Although they are aware of the problem, they struggle to turn this awareness into sustained behavioral change because phone use is habitual, entertaining, and difficult to interrupt.
 
-*Key Insights:*
+### Key Insights
 
-1. The emotional arc moves from Concerned → Motivated → Tempted but aware → Satisfied → More Motivated, showing that the biggest risk of drop-off is in the "Daily use" stage, where temptation is highest and users can easily bypass restrictions.
-2. Awareness alone (screen-time reports) doesn't drive behavior change; it creates concern but not action, so the app needs to convert that awareness into an achievable goal right away.
-3. Soft restrictions (grayscale, plant deterioration, reminders) are more sustainable than hard blocks, since users resent and route around strict limits.
-4. Long-term retention depends on the social/competitive layer because without friends, streaks, or shared progress, motivation tends to fade once the novelty wears off.
+1. **Awareness does not necessarily lead to behavior change.** Students may notice their high screen-time statistics and feel concerned, but this awareness alone is often insufficient to motivate sustained action.
 
+2. **Students often intend to reduce their phone use but struggle to maintain it.** They may set limits, silence notifications, put their phone away, or decide to use it less, but these strategies can be difficult to sustain when they encounter tempting or habitual phone use.
+
+3. **The biggest difficulty occurs during everyday phone use.** Notifications, social media, entertainment, and habitual checking can cause students to use their phones for longer than they originally intended, even when they are aware that they should stop.
+
+4. **Repeated unsuccessful attempts can lead to frustration and discouragement.** When students repeatedly exceed their intended screen time, they may feel guilty or frustrated and perceive existing strategies as ineffective, which can make it harder to maintain their motivation.
+
+5. **There is an opportunity to support sustained behavior change rather than simply providing more information.** Students may benefit from interventions that transform awareness into realistic goals and provide motivation at the moment when they are tempted to continue using their phones.
 
 ---
 
