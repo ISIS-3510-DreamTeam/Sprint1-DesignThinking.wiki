@@ -32,29 +32,26 @@ The What–How–Why situations reinforced these findings. One participant frequ
 
 The journey map showed that awareness alone does not necessarily produce behavior change. It also identified the daily-use stage as the point where temptation is highest and where users can easily bypass restrictions.
 
+### Solutions Generated
+
+The brainstorming generated several solution directions, which can be grouped into the following categories.
+
+#### Existing Phone Features
+
+The team explored whether existing smartphone features could be used or extended to address the problem:
+
+- Phone screen-time timers.
+- Grayscale mode.
+- Turning off social media notifications.
+- Lowering screen brightness.
+- Focus Mode.
+- Selecting which applications should be limited.
+- Locking applications behind a password or passkey.
+- Using the phone's default screen-time features.
+
+However, the interview findings showed that default phone features can be easy to ignore or bypass. 
 
 
-#### Solution 1
-[Description]
-
-#### Solution 2
-[Description]
-
-#### Solution 3
-[Description]
-
-#### Solution 4
-[Description]
-
-### 1.3 Smart Features
-
-[Describe how smart features were considered or incorporated into the proposed solutions.]
-
-### 1.4 Evidence
-
-![Brainstorming Evidence](IMAGE_URL)
-
-[Brief description of the evidence.]
 
 ---
 
