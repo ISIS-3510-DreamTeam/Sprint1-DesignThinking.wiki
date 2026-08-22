@@ -51,6 +51,19 @@ The team explored whether existing smartphone features could be used or extended
 
 However, the interview findings showed that default phone features can be easy to ignore or bypass. 
 
+#### Motivation and Gamification
+
+Using the "Yes, and.." strategy, we expanded the idea of simply limiting screen time into more engaging mechanisms:
+
+- Streaks.
+- Scores to motivate users.
+- Gamification of the studying process.
+- Challenges between friends.
+- Activities or challenges required to unlock applications.
+- A virtual pet to motivate users.
+- Progress and achievement mechanisms.
+
+These ideas respond to the finding that users may be aware of their screen time but lack sufficient motivation to maintain behavioral changes.
 
 
 ---
