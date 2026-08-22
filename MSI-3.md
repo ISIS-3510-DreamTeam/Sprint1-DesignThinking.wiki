@@ -129,8 +129,11 @@ Overall, the empathy map shows that the problem is not simply that the student u
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/747526ae-660a-4602-a316-eca974682e42" />
 
-
-[Description / template information]
+Juliana is a 22-year-old undergraduate student who is currently completing her bachelor's degree and preparing for her exams. She is comfortable with technology and relies on her smartphone and laptop for communication, entertainment, and university work. Although she values the convenience of staying connected with her friends and having immediate access to information, her constant access to digital content makes it difficult for her to maintain focus while studying.
+Juliana's primary goals are to successfully prepare for and pass her exams and to develop the ability to study for longer periods without being constantly distracted by her phone. She expects to be able to concentrate while still having access to the digital resources she needs for university. At the same time, she does not want to completely give up her phone because it provides social connection, entertainment, information, and a sense of being up to date with what is happening around her.
+Her main motivations come from wanting to perform well academically while maintaining control over her phone use. She wants to avoid feeling that she is missing something important when she is away from her phone and feels accomplished when she manages to complete productive study sessions. However, this creates a conflict between her academic responsibilities and the immediate rewards provided by her phone.
+Juliana's main pain points are the frequency with which she checks her phone while studying, the amount of study time she loses without realizing it, and her difficulty maintaining strategies intended to reduce her phone usage. She can also become distracted while using her phone for legitimate study related purposes, making it difficult to simply avoid the device altogether. Furthermore, boredom and exhaustion during long study sessions can make the phone even more appealing.
+Overall, Juliana represents a student who recognizes that her phone is interfering with her academic performance but struggles to consistently control its use. Her problem is therefore not a lack of awareness or motivation to study, but the difficulty of balancing a device that is both necessary for her university life and a major source of distraction. This suggests an opportunity for a solution that helps her regulate and control her phone use during study sessions without requiring her to completely disconnect from the digital resources and social connections she values.
 
 ### 4.2 Persona 2
 
