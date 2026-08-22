@@ -12,6 +12,13 @@ We wrote down relevant words, concepts, possible solutions, and features related
 
 ![First Stage](https://github.com/user-attachments/assets/76ebc3fd-f251-4c7e-a350-e04fc65b5d6e)
 
+#### Stage 2: Collaborative Brainstorming
+The second stage was conducted through a team video call using a shared digital board. In this stage, we reviewed the ideas generated during the first stage and developed them further using the findings from our interviews, situations, and journey maps.
+We applied the "Yes, and..." brainstorming strategy throughout the session. When a team member proposed an idea, the other members were encouraged to build upon it by accepting the initial idea and adding a new element, feature, or possible improvement instead of immediately rejecting or criticizing it. This allowed us to expand simple ideas into more complete solution concepts.
+
+For example, an initial idea such as using existing phone features could be extended with additional mechanisms: "Yes, and..." we could add grayscale mode, turn off social media notifications, add a streak mechanism, or use scores to motivate users. This approach can be seen directly in our brainstorming board, where several ideas were developed by adding new possibilities to an initial proposal.
+
+
 ### 1.2 Generated Solutions
 
 #### Solution 1
