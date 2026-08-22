@@ -101,6 +101,14 @@ One idea was to use the phone's accelerometer to detect how often the user lifts
 
 Another proposed feature was to track application usage individually and group applications into categories, such as entertainment, messaging, and games. This could help identify the types of activities that contribute most to the user's screen time.
 
+#### Automatic and Adaptive Interventions
+The team proposed automatically activating certain interventions based on the user's behavior. For example, the system could automatically activate grayscale mode after the phone has been used for a long period of time.
+
+Another idea was to use **automation to enable or disable certain features according to the user's routine**, helping users establish consistent periods of reduced phone usage.
+
+#### Personalized Recommendations
+The application could also provide **offline activity suggestions based on the user's interests**. Instead of simply telling the user to stop using their phone, the system could recommend an alternative activity that is relevant to them.
+
 ---
 
 ## 2. Decision Process
