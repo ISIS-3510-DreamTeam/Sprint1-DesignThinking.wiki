@@ -109,6 +109,18 @@ Another idea was to use automation to enable or disable certain features accordi
 #### Personalized Recommendations
 The application could also provide offline activity suggestions based on the user's interests. Instead of simply telling the user to stop using their phone, the system could recommend an alternative activity that is relevant to them.
 
+#### AI-Based Features
+The brainstorming included the possibility of using AI to verify whether users are completing specific tasks. This could be connected to a system in which users complete activities or challenges before being allowed to unlock certain applications.
+
+#### Emergency and Flexible Mechanisms
+We also considered mechanisms that would prevent the system from becoming excessively restrictive. One idea was to provide emergency tokens that users could use to temporarily skip a restriction when necessary.
+
+### Prototype Directions
+The brainstorming also resulted in ideas that could be explored through different types of prototypes. The board included concepts suitable for digital, physical, and experience prototypes
+
+Prototypes could explore the virtual pet, streaks, challenges, personalized recommendations, smart restrictions, and usage monitoring. We also could explore concepts such as social challenges, routines, and offline activities.
+
+
 ---
 
 ## 2. Decision Process
