@@ -4,7 +4,7 @@
 
 ### 1.1 Brainstorming Procedure
 
-[Describe the brainstorming process and the technique used.]
+The brainstorming process was conducted in two stages. Both stages were focused on generating possible solutions for the screen time problem based on the findings obtained from the interviews, situations, and journey maps.
 
 ### 1.2 Generated Solutions
 
