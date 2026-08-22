@@ -83,6 +83,12 @@ Situation | What? | How? | Why? | Who?
 **Interviewer:** Sara Catalina González
 **Date:** August 14th, 2026
 
+### Summary of the interviews
+
+#### Summary for interview 1 
+
+The interviewee uses their phone throughout the day for work, communication, entertainment, music, and news, particularly Instagram, YouTube, Spotify, and Chrome. They reported approximately six hours of daily screen time and recognized that they sometimes use their phone more than they would like, especially when they are bored or have nothing else to do. They identified distraction and difficulty concentrating as consequences of excessive phone use and described feeling somewhat resigned to their current habits. The interviewee has tried reducing their screen time by deleting frequently used applications and setting schedules, but found it difficult to maintain these strategies because phone use has become a habit and many applications are important for social interaction. They have also used built-in screen-time controls but felt that these restrictions were too easy to bypass. When discussing what could motivate them to reduce their screen time, they emphasized wanting to feel more at ease, explaining that “siento que uso celular da como mucha ansiedad en cierta forma.” Overall, the interview suggests that although the participant is aware of their excessive phone use, awareness alone is not enough to produce sustained behavior change, particularly because of habitual use, boredom, social needs, and the ease of bypassing existing restrictions.
+
 
 ## 2.2 Parking
 
