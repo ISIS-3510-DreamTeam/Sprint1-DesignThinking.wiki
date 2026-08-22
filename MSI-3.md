@@ -263,9 +263,17 @@ Overall, Juliana represents a student who recognizes that her phone is interferi
 
 ### 4.3 Persona 3
 
-![Persona 3](IMAGE_URL)
+<img alt="Persona3" src="https://github.com/user-attachments/assets/28a66517-ae6c-47cb-b00d-e98d83c42e6f" />
 
-[Description / template information]
+Mateo is a 20-year-old second-year engineering student who is comfortable with technology and relies on his smartphone and laptop for both academic work and entertainment. Although he values staying connected and having constant access to content, this same access makes it difficult for him to sustain focus during lectures and study sessions, and increasingly spills over into his sleep and overall wellbeing.
+
+Mateo's primary goals are to improve his academic performance and to feel more rested and in control of his daily habits. He wants to be able to follow his classes without losing track of what's being explained, and he wants to get enough quality sleep to feel alert during the day. At the same time, he doesn't want to give up the immediate stimulation and connection his phone provides, since checking it has become an automatic response to boredom, downtime, or the moments right before falling asleep.
+
+His main motivations come from wanting to keep up with the pace of his classes and avoid the extra hours he ends up spending re-learning material on his own after missing key explanations. He also wants to feel physically and mentally recovered rather than simply making it through the day on insufficient sleep. However, this creates a conflict, in that the same phone that helps him feel entertained and socially connected is also what keeps him up late and pulls his attention away during the hours he intends to study.
+
+Mateo's main pain points extend beyond the classroom. He frequently checks his phone during lectures and while studying, often has to rewatch lecture recordings because he missed parts the first time, and struggles to fall asleep because he keeps scrolling before bed. This lack of quality sleep leaves him anxious and unfocused the next day, which feeds back into his difficulty concentrating in class. As a result, his grades have started to drop, and he has trouble sustaining any strategy to limit his phone use for more than a few days at a time.
+
+Overall, Mateo represents a student whose phone habits are affecting not just his academic performance but his broader quality of life, through poor sleep, persistent tiredness, and a cycle of stress that reinforces the same distraction it stems from. His problem is not a lack of awareness or desire to change, but the difficulty of breaking a pattern that affects him at multiple levels at once: attention, rest, and academic outcomes. This suggests an opportunity for a solution that addresses not only in-the-moment distraction during study, but also the habits around phone use at night that are undermining his sleep and, in turn, his ability to focus the next day.
 
 ---
 
