@@ -130,6 +130,43 @@ The interviewee uses their phone throughout the day for work, communication, ent
 | 30 | Si pudieras cambiar una sola cosa de la experiencia de estacionar en la universidad, ¿qué cambiarías? | To identify the interviewee's highest-priority improvement and validate whether it aligns with the hypothesized problem. |
 | 31 | Si existiera una aplicación que te brinde información sobre el estado de los parqueaderos ¿Qué tipo de monetización te parecería aceptable? | To identify the interviewee's preferred monetization model and understand potential barriers to adopting the application. |
 
+
+Entrevista revisada:
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | ¿Cómo llegas normalmente a la Universidad de los Andes? | To understand the interviewee's usual transportation habits and establish whether parking is relevant to their university routine. |
+| 2 | ¿Con qué frecuencia vienes en carro a la universidad? | To determine how frequently the interviewee experiences the parking situation and identify regular versus occasional users. |
+| 3 | ¿Dónde estacionas normalmente cuando vienes en carro? | To identify the parking options the interviewee currently uses. |
+| 4 | ¿Por qué prefieres estacionar allí? | To understand the factors that influence the interviewee's choice of parking location, such as convenience, cost, proximity, or availability. |
+| 5 | Cuéntame sobre la última vez que viniste en carro y tuviste que buscar dónde estacionar. | To understand the interviewee's actual recent parking experience and identify the steps, difficulties, and emotions involved. |
+| 6 | ¿Qué tan fácil o difícil es para ti saber qué esperar del parqueadero antes de venir? | To understand how predictable the parking experience is from the interviewee's perspective without assuming that availability is a problem. |
+| 7 | ¿Cómo decides si venir en carro o utilizar otro medio de transporte? | To understand the factors that influence the decision to drive or use alternative transportation. |
+| 8 | ¿Alguna vez has llegado esperando encontrar parqueadero y no has encontrado? Cuéntame sobre esa situación. | To identify concrete experiences of parking unavailability and understand how the interviewee reacts when this happens. |
+| 9 | ¿Qué haces normalmente para decidir cómo y cuándo venir en carro? | To understand how the interviewee currently prepares for their trip and makes decisions related to parking. |
+| 10 | ¿Cómo describirías tu experiencia buscando parqueadero en la universidad? | To allow the interviewee to describe their overall experience and naturally identify positive and negative aspects without presupposing a specific problem. |
+| 11 | ¿Alguna vez el tiempo que tardaste en encontrar parqueadero afectó lo que tenías planeado hacer en la universidad? | To determine whether parking-related experiences have consequences for the interviewee's academic, work, or personal activities. |
+| 12 | ¿Qué tan frecuente ocurre esto? | To understand how often parking-related experiences have a meaningful impact on the interviewee. |
+| 13 | Cuando vienes en carro, ¿cómo describirías el proceso de encontrar dónde estacionar? | To understand the parking process and identify how much time or effort the interviewee typically spends finding a space. |
+| 14 | Cuando sabes que probablemente será difícil estacionar, ¿qué haces? | To understand how the interviewee currently adapts their behavior when they anticipate parking difficulties. |
+| 15 | ¿Haces algo actualmente para facilitar o hacer más predecible el proceso de estacionar? | To identify strategies the interviewee already uses to make the parking process easier or more predictable. |
+| 16 | ¿Utilizas alguna aplicación, página web, grupo de WhatsApp u otro medio para saber si hay parqueadero disponible? | To identify existing information sources and tools used to manage or anticipate the parking situation. |
+| 17 | ¿Has utilizado anteriormente algún sistema que te permita conocer la disponibilidad de un parqueadero antes de llegar? | To determine whether the interviewee has previous experience with parking availability systems and establish a basis for evaluating existing solutions. |
+| 18 | Si has utilizado algún sistema de este tipo, ¿qué tan útil te resultó y qué información te proporcionaba? | To understand the perceived usefulness and functionality of existing parking availability solutions. |
+| 19 | Si has utilizado algún sistema de este tipo, ¿qué le cambiarías? | To identify shortcomings and opportunities for improvement in existing parking solutions. |
+| 20 | Si no tienes información sobre el estado del parqueadero antes de llegar, ¿qué haces normalmente? | To understand how the interviewee currently deals with the situation when they do not know what to expect from the parking facility. |
+| 21 | ¿Qué información, si alguna, crees que podría hacer más fácil tu decisión de venir en carro? | To identify whether additional information could be valuable to the interviewee without suggesting a specific type of information. |
+| 22 | ¿Qué información te gustaría conocer antes de llegar al parqueadero? | To identify which types of information users consider most valuable when making parking-related decisions. |
+| 23 | Si pudieras conocer alguna información sobre el estado del parqueadero antes de llegar, ¿qué te gustaría saber? | To identify the specific information the interviewee considers useful without suggesting predefined features. |
+| 24 | ¿Qué harías con esa información? | To understand how the interviewee would use parking information and whether it could influence their decisions or behavior. |
+| 25 | ¿Qué opinas de la idea de reservar un espacio antes de llegar? | To explore the interviewee's reaction to parking reservations while allowing them to express positive, negative, or neutral opinions. |
+| 26 | ¿En qué situaciones, si alguna, utilizarías una reserva? | To identify the circumstances in which a parking reservation could provide value to the interviewee. |
+| 27 | ¿Hay alguna razón por la que no utilizarías un sistema de información o reserva de parqueadero? | To identify barriers, concerns, or reasons that could prevent adoption of a potential solution. |
+| 28 | ¿Qué características tendría que tener un sistema así para que consideraras utilizarlo? | To identify the conditions and features that could make a potential solution relevant enough for the interviewee to consider using it. |
+| 29 | ¿Hay algo más sobre tu experiencia con el parqueadero de la universidad que consideres importante y que no hayamos hablado? | To give the interviewee an opportunity to introduce problems, needs, or experiences that were not anticipated by the interview questions. |
+| 30 | Si pudieras cambiar una sola cosa de la experiencia de estacionar en la universidad, ¿qué cambiarías? | To identify the interviewee's highest-priority improvement and determine which aspect of the parking experience they value most. |
+| 31 | Si existiera una aplicación que brindara información sobre el estado de los parqueaderos, ¿pagarías por utilizarla? ¿Por qué? | To explore the interviewee's willingness to pay and understand their perception of the value of a potential parking information service. |
+
 **Interview 1: **   
 **Interviewee:** Maria Margarita Ruiz Rivera - Physics & Art student who pays a subscription to secure a parking spot daily
 **Interviewer:** Juan Felipe Camelo
