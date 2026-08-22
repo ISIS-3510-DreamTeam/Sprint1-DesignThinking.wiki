@@ -42,14 +42,15 @@ For instance, for the screen time problem we had a first approach with the idea 
 
 ### 2.2 Convergence Process
 
-[Describe the convergence technique and process used.]
+
 Now, for the convergence part, we decided in 5 main "solutions" to the problem, and we grouped the other "yes and…" post-its into what seemed as features of the main six instead of solutions of their own. The initial 5 solutions to the screen time problem were:
 * Changing the smartphone into a flip phone.
 * Having a box that locks the phone for a certain amount of time. 
 * Using default phone features, such as notifications and display color.
 * Increasing non-technology related activities. 
-* Gamifying the study 
+* Gamifying the studying process.
 
+With those solutions in mind, each team member had the chance to choose their top 3 to narrow down the list a bit. After voting, the solution involving the box and the hammer was ruled out, as it fell somewhat outside the project's scope and could have compromised the integrity of the mobile phone and the user's safety. Then, 
 
 ### 2.3 Selection Criteria
 
