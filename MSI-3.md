@@ -164,8 +164,6 @@ Finally, we went for the two ideas that inspired the most a physical prototype o
 
 ### 2.3 Selection Criteria
 
-To better understand the criteria presented previously, it is important to take into account how each member of the team percieves 
-
 To further evaluate the four remaining solutions we used the four categories established during the convergence process. Each member voted for the solution they considered best fit for each category and the results were unanimous. 
 
 In first place, the Long shot was changing the smartphone into a flip phone. Although this could represent a strong way of reducing access to distracting applications, it would require users to give up many of the functions for which they rely on their smartphones. It was therefore a more radical direction and one that was considerably further from the scope of developing a mobile application.
