@@ -104,10 +104,10 @@ Another proposed feature was to track application usage individually and group a
 #### Automatic and Adaptive Interventions
 The team proposed automatically activating certain interventions based on the user's behavior. For example, the system could automatically activate grayscale mode after the phone has been used for a long period of time.
 
-Another idea was to use **automation to enable or disable certain features according to the user's routine**, helping users establish consistent periods of reduced phone usage.
+Another idea was to use automation to enable or disable certain features according to the user's routine, helping users establish consistent periods of reduced phone usage.
 
 #### Personalized Recommendations
-The application could also provide **offline activity suggestions based on the user's interests**. Instead of simply telling the user to stop using their phone, the system could recommend an alternative activity that is relevant to them.
+The application could also provide offline activity suggestions based on the user's interests. Instead of simply telling the user to stop using their phone, the system could recommend an alternative activity that is relevant to them.
 
 ---
 
