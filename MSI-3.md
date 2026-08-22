@@ -23,6 +23,17 @@ For example, an initial idea such as using existing phone features could be exte
 **[Download Full Brainstorming Document (PDF)](https://github.com/user-attachments/files/31327879/Valentina.Jimenez.Tovar.s.Zoom.Meeting.21_8_2026.7_54_25.p.m._Page.1-.1787368807516.pdf)**
 
 
+### Connection to Research Findings
+The ideas generated during the brainstorming were based on the evidence collected during the previous Design Thinking activities.
+
+The interviews showed that users were aware of their high screen time but had difficulty maintaining strategies to reduce it. They had already tried features such as application limits, but these could be easily bypassed. The interviews also identified boredom and unstructured time as important triggers for excessive phone use.
+
+The What–How–Why situations reinforced these findings. One participant frequently used the phone during periods of boredom, while another used social media to fill empty time between activities. Both participants had attempted to use screen-time controls, but these did not provide enough motivation or constraint.
+
+The journey map showed that awareness alone does not necessarily produce behavior change. It also identified the daily-use stage as the point where temptation is highest and where users can easily bypass restrictions.
+
+
+
 #### Solution 1
 [Description]
 
