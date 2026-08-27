@@ -1,1 +1,81 @@
-## MS 4
+# MS4 – Integrating Analytics
+
+## 0. MS3 Corrections
+* [Correction 1: Describe changes or improvements made based on MS3 feedback]
+* [Correction 2: Describe changes or improvements made based on MS3 feedback]
+* [Correction 3: Describe changes or improvements made based on MS3 feedback]
+
+---
+
+## 1. Problem and Proposed Solution Description
+
+### 1.1 Selected Problem Description
+[Write a short, concise description of the chosen problem based on prior research, interviews, and user pain points.]
+
+### 1.2 Proposed Solution Description
+[Write a short, concise description of the proposed product/solution, highlighting its core mechanisms, approach, and intended impact.]
+
+---
+
+## 2. Analytics Persona
+
+<img alt="Analytics Persona" src="[LINK_TO_PERSONA_IMAGE]" width="100%" />
+
+
+
+---
+
+## 3. Problems-Alternative-Solutions (PAS) Hypotheses
+
+| # | Problems (P) | Alternatives (A) | Solutions (S) |
+|---|---|---|---|
+| **1** | She already knows her screen time is high and has actively tried built-in tools such as app timers, screen-time reports, and application limits. | he sets app timers and screen-time limits through her phone's built-in tools, but when she hits the limit she overrides it in a single tap or ignores the warning entirely. She has also tried deleting distracting apps outright, only to reinstall them later, and she checks screen-time reports, but only after the time is already lost. | A system that inserts a real decision point before granting extra time, rather than a single dismissible prompt. <br>• **Challenge Gate:** Require completing a short task (a quiz, a breathing exercise, a brief physical activity) before unlocking a flagged app once the limit is reached. <br>• **Escalating Friction:** Increase the difficulty or length of the challenge each additional time the same limit is bypassed within a day. |
+| **2** | She reaches for her phone specifically during boredom or unstructured time (between classes, during breaks, before bed) not because she consciously chooses entertainment over rest, but because nothing else is readily available to fill that gap. | She defaults to picking up her phone whenever she has idle time, since it is the lowest-effort option within reach. She has occasionally tried planning offline activities on her own, but without any reminder or support system these attempts rarely last more than a few days, and she otherwise relies on willpower alone, with no external prompt at the moment boredom actually occurs. | A recommendation system that offers something to do instead of the phone, right at the moment idle time appears. <br>• **Offline Break Suggestion:** Once she reaches her daily limit for a flagged app, offer a short, personalized offline activity as an alternative before letting her continue. <br>• **Interest Profile:** Let her select her interests upfront so suggestions actually match what she enjoys instead of generic filler activities. <br>• **Activity Streaks:** Track consecutive times she chooses a suggested offline activity over her phone, reinforcing the alternative the same way a habit streak would. |
+| **3** | She needs a way to stop feeling like her phone is vibrating or receiving notifications when it actually isn't | She checks her phone repeatedly to make sure she hasn't received anything. Sometimes she turns notifications off or puts her phone away, but she still feels the urge to check. | • A system that helps users recognize and manage phantom notification sensations, providing reassurance when there are no new notifications and helping them gradually reduce compulsive checking.<br>• **Check Counter:** Track how many times users check their phone without receiving a notification.<br>• **Delayed Notifications:** Group notifications together and deliver them at specific times. |
+| **4** | She needs a way to disconnect from social media without feeling like she is missing something important. | She keeps checking social media throughout the day, even when she doesn't have anything specific to look for. She sometimes leaves notifications on or checks apps before going to sleep because she doesn't want to miss anything. | • A tool that summarizes important social updates after a period of disconnection, allowing users to stay informed without constantly checking their apps.<br>• **FOMO Journal:** Ask users what they thought they were missing and compare it with what actually happened. |
+| **5** | She needs a way to reduce her screen time without immediately reinstalling the apps she deleted. | She deletes social media apps when she realizes she is spending too much time on them, but after a few hours or days she feels the need to use them again and reinstall them. | • A gradual disconnection system that helps users manage the urge to reinstall an app by providing alternative activities, tracking their progress, and creating a temporary barrier before reinstalling.<br>• **Reinstallation Cooldown:** Make users wait a certain amount of time before reinstalling an app. |
+| **6** | She needs a way to stay focused during study sessions without losing access to important communication. | She puts her phone away, turns on Do Not Disturb, silences notifications, or checks her phone between study periods to make sure she hasn't missed anything important. | A focused communication mode that filters non-urgent notifications while allowing important contacts or messages to reach her.<br>• **Priority Contacts:** Allow notifications from selected people during study sessions.<br>• **Focus Summary:** Show non-urgent notifications in a summary after the session. |
+| **7** | She needs a way to stay motivated to reduce her screen time over the long term. | She sets screen-time limits, checks her daily screen-time reports, deletes apps, or tries to manually reduce the amount of time she spends on her phone. | A long-term progress system that helps her build sustainable screen-time habits instead of relying only on daily limits.<br>• **Progress Streaks:** Track consecutive days meeting personalized screen-time goals.<br>• **Weekly Goals:** Set gradual goals based on her previous usage and adjust them over time. |
+| **8** | She feels sad after uninstalling apps because she loses her dopamine dose | She reinstalls the apps, replaces them with another app, watches videos, listens to music, or looks for another quick source of entertainment. | A transition system that provides rewarding alternatives when she removes an app, helping her replace the habit instead of simply taking it away.<br>• **Replacement Activities:** Suggest short activities based on her interests and available time.<br>• **Reward System:** Give progress points or achievements for choosing offline or intentional activities instead of reinstalling the app. |
+| **9** | She needs a way to use her phone for studying without being exposed to distracting content along the way. | She searches for academic information on her phone but encounters social media, entertainment, recommendations, or unrelated content.<br><br>She uses a laptop instead, uses printed or previously downloaded material, or creates a separate academic environment on her phone. | A distraction free academic mode that allows access to academic resources while hiding or removing non-academic content.<br>• **Study Only Mode:** Temporarily restrict the phone to selected academic apps, websites, files, and tools.<br>• **Clean Search:** Open academic searches in an interface that removes distracting recommendations, feeds, and unrelated content.<br>• **Academic Whitelist:** Let the student select the specific resources they need before beginning a study session. |
+| **10** | She needs a way to quickly regain focus after becoming distracted by her phone instead of losing a large portion of her study session. | She tries to return to studying on her own, restarts her study timer, takes a break, or simply tells herself to focus again. However, after switching to stimulating content, returning to a demanding academic task can be difficult. | A focus recovery system that helps the student transition back into studying immediately after a distraction.<br>• After leaving a distracting activity, immediately show the student the task they were working on and their next planned action.<br>• Save the exact study activity the student was doing before the distraction and reopen it when they return.<br>• Quizzes the student on what they were doing before leaving. |
+| **11** |  |  |
+| **12** |  |  |
+
+---
+
+## 4. Context Canvas
+
+<img alt="Context Canvas" src="[LINK_TO_CONTEXT_CANVAS_IMAGE]" width="100%" />
+
+
+---
+
+## 5. Business Questions
+
+### 5.1 Type 1: Descriptive Analytics (1 Question)
+* **BQ1:** [Formulate 1 descriptive business question: What happened?]
+
+### 5.2 Type 2: Diagnostic Analytics (4 Questions)
+* **BQ2:** [Formulate diagnostic question 1: Why did it happen?]
+* **BQ3:** [Formulate diagnostic question 2: Why did it happen?]
+* **BQ4:** [Formulate diagnostic question 3: Why did it happen?]
+* **BQ5:** [Formulate diagnostic question 4: Why did it happen?]
+
+### 5.3 Type 3: Predictive Analytics (3 Questions)
+* **BQ6:** [Formulate predictive question 1: What will happen / what is the likelihood?]
+* **BQ7:** [Formulate predictive question 2: What will happen / what is the likelihood?]
+* **BQ8:** [Formulate predictive question 3: What will happen / what is the likelihood?]
+
+### 5.4 Type 4: Prescriptive Analytics (1 Question)
+* **BQ9:** [Formulate 1 prescriptive business question: What should we do / what is the optimal decision?]
+
+### 5.5 Type *: Exploratory / Pattern Discovery (1 Question)
+* **BQ10:** [Formulate 1 exploratory question: What hidden patterns, relationships, or clusters exist in the data?]
+
+---
+
+## 6. Value-Data (VD) Map
+
+<img alt="Value-Data Map" src="[LINK_TO_VD_MAP_IMAGE]" width="100%" />
+
