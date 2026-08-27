@@ -62,24 +62,29 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 ## 5. Business Questions
 
 ### 5.1 Type 1: Descriptive Analytics (1 Question)
-* **BQ1:** [Formulate 1 descriptive business question: What happened?]
+* **BQ1:** How much battery or device resources does continuous accelerometer monitoring consume to detect "Check Counter" over a 24-hour period?
 
 ### 5.2 Type 2: Diagnostic Analytics (4 Questions)
-* **BQ2:** [Formulate diagnostic question 1: Why did it happen?]
-* **BQ3:** [Formulate diagnostic question 2: Why did it happen?]
-* **BQ4:** [Formulate diagnostic question 3: Why did it happen?]
-* **BQ5:** [Formulate diagnostic question 4: Why did it happen?]
+* **BQ2:** For the user with an active streak of days meeting their screen goal, what is the current status of their virtual pet (level, health, mood)?
+
+* **BQ3:** For the user during a period of inactivity detected by the accelerometer, what suggested offline activity did they open or mark as completed?
+
+* **BQ4:** For the user who completed a challenge and unlocked a flagged app, how much time did they spend using that app before closing it on their own?
+
+* **BQ5:** For the user who exited a Pomodoro session early, what app did they open immediately after exiting?
 
 ### 5.3 Type 3: Feature analysis (3 Questions)
 * **BQ6:** What is the unlock challenge completion rate (challenge completed vs. challenge abandoned) by type of locked app (social media, games, entertainment)?
+
 * **BQ7:** What proportion of users who activated "Check Counter" detection by accelerometer reduced the number of times they picked up their phone in a week, compared to those who did not activate it?
+
 * **BQ8:** What is the average duration of Focus Mode/Pomodoro sessions completed without interruption, and how does it vary between users with and without an active virtual pet?
 
 ### 5.4 Type 4: Benefits from data (1 Question)
 * **BQ9:** Which categories of suggested offline activities (sports, reading, socializing, art) have the highest acceptance rate, data that could be offered in aggregate form to brands or local businesses related to those categories?
 
 ### 5.5 Type *: Exploratory / Pattern Discovery (1 Question)
-* **BQ10:** [Formulate 1 exploratory question: What hidden patterns, relationships, or clusters exist in the data?]
+* **BQ10:** Does the accelerometer-based "Check Counter" detection register more false positives on certain device models, and does this affect the decision to keep this feature active by default across all devices?
 
 ---
 
