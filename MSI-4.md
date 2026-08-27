@@ -62,7 +62,7 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 ## 5. Business Questions
 
 ### 5.1 Type 1: Descriptive Analytics (1 Question)
-* **BQ1:** How much battery or device resources does continuous accelerometer monitoring consume to detect "Check Counter" over a 24-hour period?
+* **BQ1:** How much active time (in ms) per hour does the accelerometer monitoring record for the check counter, and does this vary depending on the configured sensitivity?
 
 ### 5.2 Type 2: Diagnostic Analytics (4 Questions)
 * **BQ2:** For the user with an active streak of days meeting their screen goal, what is the current status of their virtual pet (level, health, mood)?
