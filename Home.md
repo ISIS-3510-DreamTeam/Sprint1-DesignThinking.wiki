@@ -4,3 +4,4 @@ Welcome to the Sprint1-DesignThinking wiki!
 
 - [[MSI 2]]
 - [[MSI 3]]
+- [[MSI 4]]
