@@ -19,9 +19,17 @@
 
 ## 2. Analytics Persona
 
-<img alt="Analytics Persona" src="[LINK_TO_PERSONA_IMAGE]" width="100%" />
+<img alt="Analytics Persona" src="https://github.com/user-attachments/assets/03ae0ea4-8d1a-48a0-b5fe-bf7cbf693ee8" />
 
+Camila is a 27-year-old data analyst on the product team who is comfortable working with analytics tools and relies on usage dashboards, logs, and reports rather than the app itself to understand how students behave. Unlike a prospective user, she doesn't experience the app's screen-time features firsthand. Instead, her relationship with the product is entirely data-driven, filtered through metrics like session frequency, feature engagement, and drop-off points.
 
+Camila's primary goals are to understand how students actually use the app's focus and accountability features in practice and to identify which mechanisms genuinely drive behavior change versus which are underused or ignored. She wants access to reliable, well-structured data that lets her segment users by behavior pattern, distinguishing, for example, students who consistently engage with limits from those who frequently override them. At the same time, she knows that raw usage numbers don't always tell the full story, which pushes her to look for context beyond the dashboards.
+
+Her main motivations come from wanting product decisions to be grounded in evidence rather than assumptions, and from the satisfaction of seeing a data insight translate into a concrete product improvement. She is particularly focused on catching shifts in usage patterns early, since spotting behavioral changes as they emerge lets the team intervene with design changes before those users disengage entirely. However, this creates a challenge, in that behavioral data can show what users are doing without explaining why, which means she often has to combine quantitative findings with qualitative research to get a complete picture.
+
+Camila's main pain points stem from the limitations of the data itself rather than from using the app. Usage logs are sometimes incomplete or inconsistent across app versions, making trends harder to trust. It's often difficult to tell whether a feature is being ignored because it doesn't work or simply because users never discovered it. She also faces pressure to deliver insights quickly, sometimes before enough data has accumulated to draw statistically meaningful conclusions, and struggles to tell whether an observed improvement reflects lasting behavior change or just a short-term novelty effect that fades over the semester. On top of that, she finds it hard to separate meaningful trends from noise, since changes in usage could stem from external factors like holidays, exam periods, or app outages rather than the product itself.
+
+Overall, Camila represents the internal, data-facing side of the product. Someone whose job is not to change her own habits, but to understand how well the app is changing habits for its actual users. Her problem is not a lack of technical skill or curiosity, but the difficulty of turning imperfect, partial usage data into confident, actionable recommendations for the team. This suggests an opportunity for the product to be designed with better instrumentation from the start, so that the events and signals Camila needs to evaluate engagement are captured reliably rather than reconstructed after the fact.
 
 ---
 
