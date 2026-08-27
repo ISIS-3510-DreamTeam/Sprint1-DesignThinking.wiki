@@ -70,13 +70,13 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 * **BQ4:** [Formulate diagnostic question 3: Why did it happen?]
 * **BQ5:** [Formulate diagnostic question 4: Why did it happen?]
 
-### 5.3 Type 3: Predictive Analytics (3 Questions)
-* **BQ6:** [Formulate predictive question 1: What will happen / what is the likelihood?]
-* **BQ7:** [Formulate predictive question 2: What will happen / what is the likelihood?]
-* **BQ8:** [Formulate predictive question 3: What will happen / what is the likelihood?]
+### 5.3 Type 3: Feature analysis (3 Questions)
+* **BQ6:** What is the unlock challenge completion rate (challenge completed vs. challenge abandoned) by type of locked app (social media, games, entertainment)?
+* **BQ7:** What proportion of users who activated "Check Counter" detection by accelerometer reduced the number of times they picked up their phone in a week, compared to those who did not activate it?
+* **BQ8:** What is the average duration of Focus Mode/Pomodoro sessions completed without interruption, and how does it vary between users with and without an active virtual pet?
 
-### 5.4 Type 4: Prescriptive Analytics (1 Question)
-* **BQ9:** [Formulate 1 prescriptive business question: What should we do / what is the optimal decision?]
+### 5.4 Type 4: Benefits from data (1 Question)
+* **BQ9:** Which categories of suggested offline activities (sports, reading, socializing, art) have the highest acceptance rate, data that could be offered in aggregate form to brands or local businesses related to those categories?
 
 ### 5.5 Type *: Exploratory / Pattern Discovery (1 Question)
 * **BQ10:** [Formulate 1 exploratory question: What hidden patterns, relationships, or clusters exist in the data?]
