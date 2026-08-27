@@ -69,14 +69,14 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 
 * **BQ3:** For the user during a period of inactivity detected by the accelerometer, what suggested offline activity did they open or mark as completed?
 
-* **BQ4:** For the user who completed a challenge and unlocked a flagged app, how much time did they spend using that app before closing it on their own?
+* **BQ4:** For the user who has unlocked the same flagged app more than once today, how many times have they done so, so the app can adjust the difficulty of the next challenge for them specifically?
 
-* **BQ5:** For the user who exited a Pomodoro session early, what app did they open immediately after exiting?
+* **BQ5:** For the user who exited a Pomodoro session early, how much time was left on their session, so the app can offer to resume it later that day?
 
 ### 5.3 Type 3: Feature analysis (3 Questions)
 * **BQ6:** What is the unlock challenge completion rate (challenge completed vs. challenge abandoned) by type of locked app (social media, games, entertainment)?
 
-* **BQ7:** What proportion of users who activated "Check Counter" detection by accelerometer reduced the number of times they picked up their phone in a week, compared to those who did not activate it?
+* **BQ7:** Among users who activated "Check Counter," how does their weekly pickup count change from the week before activation to the weeks after?
 
 * **BQ8:** What is the average duration of Focus Mode/Pomodoro sessions completed without interruption, and how does it vary between users with and without an active virtual pet?
 
@@ -84,7 +84,7 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 * **BQ9:** Which categories of suggested offline activities (sports, reading, socializing, art) have the highest acceptance rate, data that could be offered in aggregate form to brands or local businesses related to those categories?
 
 ### 5.5 Type *: Exploratory / Pattern Discovery (1 Question)
-* **BQ10:** Does the accelerometer-based "Check Counter" detection register more false positives on certain device models, and does this affect the decision to keep this feature active by default across all devices?
+* **BQ10:** Do users who accept offline activity suggestions maintain longer streaks of meeting their screen-time goals, and could this pattern both guide which activities to prioritize suggesting and support future partnerships with wellness brands around those activity categories?
 
 ---
 
