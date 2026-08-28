@@ -1,9 +1,7 @@
 # MS4 – Integrating Analytics
 
 ## 0. MS3 Corrections
-* [Correction 1: Describe changes or improvements made based on MS3 feedback]
-* [Correction 2: Describe changes or improvements made based on MS3 feedback]
-* [Correction 3: Describe changes or improvements made based on MS3 feedback]
+* Does not apply
 
 ---
 
