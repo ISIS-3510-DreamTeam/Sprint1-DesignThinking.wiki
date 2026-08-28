@@ -57,38 +57,48 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 
 [ContextCanvasFin.pdf](https://github.com/user-attachments/files/31576190/ContextCanvasFin.pdf)
 
-The Context Canvas describes the context, requirements, and constraints of the proposed application. The solution is designed for students who spend more than five hours per day on their phones and aims to reduce excessive screen time by 20%. It considers different user personas and their specific situations, such as distractions from social interactions, difficulties maintaining focus, excessive scrolling, and the need for personalized alternatives during unstructured time. The application combines screen time monitoring, personalized goals, gamification, focus sessions, challenges, and offline activity recommendations to encourage more intentional phone use.
-
-The canvas also defines the application's interactions with other mobile services, the information stored and queried from the device, and the backend services required to support its functionality. These include authentication, screen-time data, goals and progress, gamification, challenges, recommendations, focus sessions, and notifications. Finally, it identifies important constraints related to privacy, permissions, device capabilities, battery consumption, connectivity, accessibility, data synchronization, and platform limitations, which must be considered throughout the development of the application.
-
 ---
-
 ## 5. Business Questions
 
-### 5.1 Type 1: Descriptive Analytics (1 Question)
-* **BQ1:** How much active time (in ms) per hour does the accelerometer monitoring record for the check counter, and does this vary depending on the configured sensitivity?
+### 5.1 Type 1 - App's Telemetry
 
-### 5.2 Type 2: Diagnostic Analytics (4 Questions)
-* **BQ2:** For the user with an active streak of days meeting their screen goal, what is the current status of their virtual pet (level, health, mood)?
+- **BQ1:** What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected?
+  - **Justification:** This is related to device-specific statistics and helps the development team understand the compatibility and availability of the Check Counter feature across the user base.
 
-* **BQ3:** For the user during a period of inactivity detected by the accelerometer, what suggested offline activity did they open or mark as completed?
+### 5.2 Type 2 - Direct User Experience Improvement
 
-* **BQ4:** For the user who has unlocked the same flagged app more than once today, how many times have they done so, so the app can adjust the difficulty of the next challenge for them specifically?
+- **BQ2:** How much does users' weekly screen time decrease after using the app's interventions?
+  - **Justification:** This directly measures whether the app helps users achieve its primary goal of reducing excessive screen time.
 
-* **BQ5:** For the user who exited a Pomodoro session early, how much time was left on their session, so the app can offer to resume it later that day?
+- **BQ3:** How much does Focus Mode help users maintain uninterrupted study or work sessions?
+  - **Justification:** This measures the direct benefit of the focus feature by evaluating whether users are able to remain focused for longer periods.
 
-### 5.3 Type 3: Feature analysis (3 Questions)
-* **BQ6:** What is the unlock challenge completion rate (challenge completed vs. challenge abandoned) by type of locked app (social media, games, entertainment)?
+- **BQ4:** How much does using Pomodoro sessions help users complete their intended study or work periods?
+  - **Justification:** This evaluates the benefit users obtain from the Pomodoro feature in terms of completing planned activities.
 
-* **BQ7:**  Do users who have had "Check Counter" active for more than 4 weeks show a lower weekly pickup count than users who activated it less than 1 week ago?
+- **BQ5:** How much do personalized offline activity recommendations reduce screen use during periods of boredom or unstructured time?
+  - **Justification:** This measures whether the recommendation feature provides users with an effective alternative to using their phones when they have free or unstructured time.
 
-* **BQ8:** What is the average duration of Focus Mode/Pomodoro sessions completed without interruption, and how does it vary between users with and without an active virtual pet?
+### 5.3 Type 3 - Features Analysis
 
-### 5.4 Type 4: Benefits from data (1 Question)
-* **BQ9:** Which categories of suggested offline activities (sports, reading, socializing, art) have the highest acceptance rate, data that could be offered in aggregate form to brands or local businesses related to those categories?
+- **BQ6:** Do users who have used Check Counter for more than four weeks show a greater reduction in weekly phone pickups than users who have used it for less than one week?
+  - **Justification:** This question helps determine whether the Check Counter feature should be maintained, modified, or further developed by comparing user behavior before and after extended use.
 
-### 5.5 Type *: Exploratory / Pattern Discovery (1 Question)
-* **BQ10:** Do users who accept offline activity suggestions maintain longer streaks of meeting their screen-time goals, and could this pattern both guide which activities to prioritize suggesting and support future partnerships with wellness brands around those activity categories?
+- **BQ7:** Do users with an active virtual pet complete longer uninterrupted Focus Mode/Pomodoro sessions than users without an active virtual pet?
+  - **Justification:** This question evaluates whether the virtual pet contributes to the intended behavior change. The results can help the business decide whether the gamification feature should be maintained or modified.
+
+- **BQ8:** How does unlock-challenge difficulty affect the rate at which users successfully access flagged applications?
+  - **Justification:** This question helps determine the appropriate difficulty level for the Challenge Gate feature and whether its current implementation should be adjusted to better achieve the desired behavior.
+
+### 5.4 Type 4 - Benefits from Data
+
+- **BQ9:** Which categories of suggested offline activities have the highest acceptance rate, and could aggregated insights support partnerships with businesses in those categories?
+  - **Justification:** This question explores how the business could take advantage of aggregated activity-preference data by identifying categories that could be relevant to potential third-party partners.
+
+### 5.5 Type* - Cross-Type Analysis
+
+- **BQ10:** Do users who accept offline activity suggestions maintain longer streaks of meeting their screen-time goals than users who do not accept them?
+  - **Justification:** This question combines user behavior, feature usage, and behavioral outcomes. It therefore requires information from more than one of the other question types rather than focusing on a single aspect of the application.
 
 ---
 
