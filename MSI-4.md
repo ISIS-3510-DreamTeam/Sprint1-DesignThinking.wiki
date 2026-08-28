@@ -54,6 +54,9 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 
 ![Context Canvas](https://github.com/user-attachments/assets/b44e9124-46b0-4301-b823-9bdfb6545552)
 
+
+[ContextCanvasFin.pdf](https://github.com/user-attachments/files/31576190/ContextCanvasFin.pdf)
+
 ---
 
 ## 5. Business Questions
