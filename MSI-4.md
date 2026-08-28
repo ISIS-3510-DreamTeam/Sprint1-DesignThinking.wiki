@@ -86,7 +86,7 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 
 ---
 
-## 6. Value-Data (VD) Map
+## 6. Visualization-Data (VD) Map
 
 <img alt="moviles-vd-map drawio" src="https://github.com/user-attachments/assets/5ee5390c-3c50-4539-932d-22524aa3eddf" />
 
