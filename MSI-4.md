@@ -58,8 +58,8 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 [ContextCanvasFin.pdf](https://github.com/user-attachments/files/31576190/ContextCanvasFin.pdf)
 
 The Context Canvas describes the context, requirements, and constraints of the proposed application. The solution is designed for students who spend more than five hours per day on their phones and aims to reduce excessive screen time by 20%. It considers different user personas and their specific situations, such as distractions from social interactions, difficulties maintaining focus, excessive scrolling, and the need for personalized alternatives during unstructured time. The application combines screen time monitoring, personalized goals, gamification, focus sessions, challenges, and offline activity recommendations to encourage more intentional phone use.
-
 The canvas also defines the application's interactions with other mobile services, the information stored and queried from the device, and the backend services required to support its functionality. These include authentication, screen-time data, goals and progress, gamification, challenges, recommendations, focus sessions, and notifications. Finally, it identifies important constraints related to privacy, permissions, device capabilities, battery consumption, connectivity, accessibility, data synchronization, and platform limitations, which must be considered throughout the development of the application.
+
 ---
 
 ## 5. Business Questions
