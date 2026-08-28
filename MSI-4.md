@@ -76,7 +76,7 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 ### 5.3 Type 3: Feature analysis (3 Questions)
 * **BQ6:** What is the unlock challenge completion rate (challenge completed vs. challenge abandoned) by type of locked app (social media, games, entertainment)?
 
-* **BQ7:** Among users who activated "Check Counter," how does their weekly pickup count change from the week before activation to the weeks after?
+* **BQ7:**  Do users who have had "Check Counter" active for more than 4 weeks show a lower weekly pickup count than users who activated it less than 1 week ago?
 
 * **BQ8:** What is the average duration of Focus Mode/Pomodoro sessions completed without interruption, and how does it vary between users with and without an active virtual pet?
 
@@ -90,5 +90,5 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 
 ## 6. Value-Data (VD) Map
 
-<img alt="Value-Data Map" src="[LINK_TO_VD_MAP_IMAGE]" width="100%" />
+<img alt="moviles-vd-map drawio" src="https://github.com/user-attachments/assets/5ee5390c-3c50-4539-932d-22524aa3eddf" />
 
