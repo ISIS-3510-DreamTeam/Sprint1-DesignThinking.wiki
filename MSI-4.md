@@ -52,8 +52,7 @@ Overall, Camila represents the internal, data-facing side of the product. Someon
 
 ## 4. Context Canvas
 
-<img width="2862" height="1273" alt="ContextCanvas drawio (1)" src="https://github.com/user-attachments/assets/b44e9124-46b0-4301-b823-9bdfb6545552" />
-
+![Context Canvas](https://github.com/user-attachments/assets/b44e9124-46b0-4301-b823-9bdfb6545552)
 
 ---
 
