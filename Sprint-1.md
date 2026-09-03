@@ -12,7 +12,11 @@ Interviews also identified boredom and unstructured time as important triggers f
 The project focuses on students who experience more than five hours of daily screen time, with the goal of helping them achieve a 20% reduction in their screen time through more intentional phone-use habits.
  
 ### 1.2 Proposed Solution Description
-We propose an adaptive mobile application that helps university students develop greater control over their screen time by combining gamification, personalized goals, intentional access to distracting applications, focus sessions, and offline activity recommendations. Users can track their application usage, complete challenges before accessing selected distracting apps, participate in Pomodoro or focus sessions, and receive personalized offline activities based on their interests. Through features such as a virtual pet, points, streaks, and achievements, the solution aims to provide motivation while helping users replace unstructured screen use with more intentional behaviors.
+We propose an adaptive application that helps university students develop greater control over their screen time by combining gamification, personalized goals, challenges before accessing distracting applications, focus modes, and offline activity recommendations.
+
+The application allows users to track their screen-time habits, identify applications they consider distracting, and complete short challenges before accessing those applications. Users can also participate in Focus Mode and Pomodoro sessions and receive personalized offline activity recommendations based on their interests and available time.
+
+To encourage users to maintain these behaviors over time, the application incorporates a virtual pet, points, streaks, achievements, and progress tracking. Rather than completely preventing phone use, the solution aims to make users more intentional about when and why they access distracting applications, while providing alternatives when boredom or unstructured time would otherwise lead to excessive phone use.
  
 ### 1.3 Revenue Model
 ⚠️ **PENDIENTE**
