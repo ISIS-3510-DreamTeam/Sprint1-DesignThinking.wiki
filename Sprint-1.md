@@ -5,7 +5,11 @@
 ## 1. Problem and Proposed Solution Description
  
 ### 1.1 Selected Problem Description
-University students often spend excessive amounts of time on their phones, particularly on distracting applications. Although they are aware of their screen-time habits and may use existing tools such as app limits or blocking features, these strategies are often easy to bypass and difficult to maintain over time. Interviews also identified boredom and unstructured time as important triggers for excessive phone use, making it difficult for students to consistently reduce their screen time while still needing their phones for studying, communication, and entertainment.
+University students often spend excessive amounts of time on their phones, particularly on distracting applications such as social media and entertainment platforms. Although many students are aware of their screen-time habits, existing solutions such as app limits, blocking features, and self-imposed restrictions are often easy to bypass and difficult to maintain over time.
+
+Interviews also identified boredom and unstructured time as important triggers for excessive phone use. At the same time, students cannot simply stop using their phones because they rely on them for studying, communication, organization, and entertainment. Therefore, the problem is not phone use itself, but the difficulty of maintaining intentional control over when and why the phone is used.
+
+The project focuses on students who experience more than five hours of daily screen time, with the goal of helping them achieve a 20% reduction in their screen time through more intentional phone-use habits.
  
 ### 1.2 Proposed Solution Description
 We propose an adaptive mobile application that helps university students develop greater control over their screen time by combining gamification, personalized goals, intentional access to distracting applications, focus sessions, and offline activity recommendations. Users can track their application usage, complete challenges before accessing selected distracting apps, participate in Pomodoro or focus sessions, and receive personalized offline activities based on their interests. Through features such as a virtual pet, points, streaks, and achievements, the solution aims to provide motivation while helping users replace unstructured screen use with more intentional behaviors.
