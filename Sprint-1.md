@@ -238,7 +238,9 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 ⚠️ **PENDIENTE**
  
-⚠️ Under construction ⚠️ Hernan
+
+I, as a student and user of the BreakLoop app, given that I have saved the Pomodoro methodology as my preferred study method, want to be able to select a study session with a specific duration and start it directly from the main screen, so I can structure my study time into focused periods and better manage the time I spend on my tasks.(Select “Study Session” from the app’s main screen, choose the desired Pomodoro duration, and start the session.)
+
 - I, as a student and user of the BreakLoop app, given that I saved a preference for Pomodoro Methodology, want to be able to select a study session with an specific duration, so I can better manage the time I spend on my tasks. (Select a Pomodoro Session from the app's main screen)   
 
 
