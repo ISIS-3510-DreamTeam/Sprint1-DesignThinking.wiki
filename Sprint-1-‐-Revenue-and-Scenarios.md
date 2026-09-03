@@ -1,8 +1,9 @@
-# Name & Logo
+# 0. Name & Logo
 
-# Revenue Model
+# 1. Revenue Model
 
-# Functional Scenarios 
+# 2. Scenarios
+## 2.1 Functional Scenarios 
 
 - I, as a student and user of the BreakLoop app, given that I saved a preference for Pomodoro Methodology, want to be able to select a study session with an specific duration, so I can better manage the time I spend on my tasks. (Select a Pomodoro Session from the app's main screen)
 
@@ -10,7 +11,7 @@
 
  
 
-# Quality Scenarios
+## 2.2 Quality Scenarios
 
 | Scenario name | Q1 - Name | 
 | -------- | -------- | 
@@ -94,4 +95,4 @@
 | System Reaction    | Data C   | 
 
 
-# Ethics Video
+# 3. Ethics Video
