@@ -5,11 +5,9 @@
 ## 1. Problem and Proposed Solution Description
  
 ### 1.1 Selected Problem Description
-University students often spend excessive amounts of time on their phones, particularly on distracting applications such as social media and entertainment platforms. Although many students are aware of their screen-time habits, existing solutions such as app limits, blocking features, and self-imposed restrictions are often easy to bypass and difficult to maintain over time.
+University students often spend excessive amounts of time on their phones, particularly on distracting applications such as social media and entertainment platforms. Although students are generally aware of their screen-time habits, existing solutions such as app limits, blocking features, and self-imposed restrictions can be easily bypassed and are often difficult to maintain over time. Interviews also identified boredom and unstructured time as important triggers for excessive phone use. At the same time, students still need their phones for studying, communication, organization, and entertainment, meaning that completely avoiding smartphone use is not a realistic solution.
 
-Interviews also identified boredom and unstructured time as important triggers for excessive phone use. At the same time, students cannot simply stop using their phones because they rely on them for studying, communication, organization, and entertainment. Therefore, the problem is not phone use itself, but the difficulty of maintaining intentional control over when and why the phone is used.
-
-The project focuses on students who experience more than five hours of daily screen time, with the goal of helping them achieve a 20% reduction in their screen time through more intentional phone-use habits.
+Therefore, the problem is not simply the amount of time students spend on their phones, but their difficulty maintaining intentional control over when and why they use them. The project focuses on university students who experience more than five hours of daily screen time and aims to help them reduce this usage by 20% as a project target. This target will provide a measurable benchmark for evaluating whether the proposed solution can help users develop more intentional and sustainable phone-use habits.
  
 ### 1.2 Proposed Solution Description
 We propose an adaptive application that helps university students develop greater control over their screen time by combining gamification, personalized goals, challenges before accessing distracting applications, focus modes, and offline activity recommendations.
