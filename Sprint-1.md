@@ -15,7 +15,9 @@ The proporsal is an adaptive mobile application that helps university students g
 Rather than completely restricting smartphone use, the application focuses on helping users make more intentional decisions about when and why they use their phones. When boredom or unstructured time may lead users to return to distracting applications, the application can suggest offline alternatives based on their interests, available time, and potentially their location or context. These alternatives could include activities such as walking, exercising, reading, or other non-technology-related activities, allowing the application to address not only the behavior of excessive phone use but also some of the situations that trigger it.
  
 ### 1.3 Revenue Model
-⚠️ **PENDIENTE**
+The proposed application would follow a freemium revenue model. The basic version would provide the core functionality necessary to help users manage their screen time, such as basic usage tracking, Focus Mode, Pomodoro sessions, application challenges, and a selection of offline activity recommendations. Users could subscribe to a premium version to unlock additional functionality, such as more advanced personalization, detailed usage analytics, additional challenges and customization options for the virtual pet, and more adaptive recommendations.
+
+A second source of revenue could come from partnerships and agreements with organizations that provide offline activities or services. For example, if the application recommends going for a walk, exercising, visiting a recreational space, or participating in another offline activity, it could prioritize activities offered by partner organizations. These partnerships could provide promotional or commercial opportunities for businesses while giving users relevant alternatives to screen use. Importantly, recommendations would be presented according to the user's interests and context rather than simply functioning as advertisements, allowing partnerships to complement the app's main purpose of encouraging healthier and more intentional use of technology.
  
 ### 1.4 Value Proposition
 ⚠️ **PENDIENTE**
