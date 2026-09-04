@@ -252,7 +252,7 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 (After granting the required permissions, BreakLoop uses available device sensor data to estimate phone-checking behavior. Juliana can access the Check Counter from the main screen and view her daily and weekly phone-checking frequency.)
 
 6. I, as student, given that I spend long periods using my phone for both productive and leisure purposes, want to view how much time I spend on my selected distracting applications, so I can identify which applications contribute most to unnecessary screen time.
-(Juan opens the usage dashboard from the main screen. BreakLoop displays the time spent on his flagged applications during the selected period, allowing him to compare his usage with his personal goals and previous periods
+(The student opens the usage dashboard from the main screen. BreakLoop displays the time spent on his flagged applications during the selected period, allowing him to compare his usage with his personal goals and previous periods)
 
 ---
  
