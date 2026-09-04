@@ -238,19 +238,20 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 ## 8. Functional Scenarios
  
-⚠️ **PENDIENTE**
- 
 
-- I, as a student and user of the BreakLoop app, given that I have saved the Pomodoro methodology as my preferred study method, want to be able to select a study session with a specific duration and start it directly from the main screen, so I can structure my study time into focused periods and better manage the time I spend on my tasks.(Select “Study Session” from the app’s main screen, choose the desired Pomodoro duration, and start the session.)
+1. I, as a student and user of the BreakLoop app, given that I have saved the Pomodoro methodology as my preferred study method, want to be able to select a study session with a specific duration and start it directly from the main screen, so I can structure my study time into focused periods and better manage the time I spend on my tasks.(Select “Study Session” from the app’s main screen, choose the desired Pomodoro duration, and start the session.)
 
    
-- I, as a student and user of the BreakLoop app, given that I'm preparing to sleep, want to be able to schedule a wind-down mode for a specific hour that reduces screen brightness and minimizes unnecessary stimuli such as social media or games notifications, so I can limit my interaction with my phone and establish a healthier bedtime routine. (Set a desired activation time from the app’s main screen. Shortly before the scheduled time, the app sends a small reminder, and at the configured time, Wind-Down Mode automatically activates by reducing screen brightness and minimizing unnecessary notifications and other stimuli.)
+2. I, as a student and user of the BreakLoop app, given that I'm preparing to sleep, want to be able to schedule a wind-down mode for a specific hour that reduces screen brightness and minimizes unnecessary stimuli such as social media or games notifications, so I can limit my interaction with my phone and establish a healthier bedtime routine. (Set a desired activation time from the app’s main screen. Shortly before the scheduled time, the app sends a small reminder, and at the configured time, Wind-Down Mode automatically activates by reducing screen brightness and minimizing unnecessary notifications and other stimuli.)
+
+3. I, as a student and user of the BreakLoop app, given that I have flagged Instagram as one of my distracting applications, want to be able to complete a short challenge (such as a breathing exercise) before the app unlocks once I reach my daily limit, so I can pause and consciously decide whether I actually want to keep using it instead of continuing automatically. (Reach the daily limit for Instagram, tap "Unlock" on the block screen, complete the challenge shown by the app, and gain temporary access to the application.)
+
+4. I, as a student and user of the BreakLoop app, given that I have been consistently meeting my daily screen-time goal, want to see my virtual pet grow and receive a streak reward each day I meet my goal, so I can stay motivated to keep reducing my screen time over the long term. (Open the app's home screen, view the virtual pet's current stage next to the streak counter, and receive a notification whenever a new streak milestone is reached.)
 
 ---
  
 ## 9. Quality Scenarios
  
-⚠️ **PENDIENTE**
 
 | Scenario name | Q1 - Quick Activity Recommendation| 
 | -------- | -------- | 
@@ -265,21 +266,17 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 | System Reaction    | When no internet connection is available, the system should detect the offline state and provide suitable recommendations exclusively from the locally stored activity library, without attempting to retrieve external information such as weather. The system should clearly indicate that the recommendation is offline-based, without displaying an error or preventing the user from receiving a recommendation.| 
 
 
-
-
-
-| Scenario name | Q3 - Name | 
+| Scenario name | Q3 - Challenge Gate Integrity | 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Security, Reliability | 
+| App Status and context | The user has reached the daily limit for a flagged application, and the challenge screen is displayed requiring completion before the app unlocks. | 
+| System Reaction | If the user force-closes BreakLoop or tries to open the flagged application directly through the device's app switcher to skip the challenge, the system should detect, through OS-level usage monitoring, that the flagged app was opened outside the unlock flow and immediately overlay the challenge again, preventing further use of the flagged app until it is completed. |
 
-
-| Scenario name | Q4 - Name | 
+| Scenario name | Q4 - Streak Data Sync | 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Reliability, Availability | 
+| App Status and context | The user has an active streak from meeting consecutive daily screen-time goals, and has just met today's goal. | 
+| System Reaction | If the device loses internet connectivity right after the goal is met and before the update reaches the server, the system should store the streak update locally, display the updated streak to the user immediately regardless of connectivity, and automatically sync it once the connection is restored, without losing the day's progress or breaking the streak. |
 
 
 | Scenario name | Q5 - Name | 
