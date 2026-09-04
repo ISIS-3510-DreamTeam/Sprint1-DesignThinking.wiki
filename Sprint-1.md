@@ -281,10 +281,10 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 
 | Scenario name | Q5 - Grayscale Mode Configuration Change| 
 | -------- | -------- | 
-| *Quality attributes* | Usability, Reliability, GUI Responsiveness |
-| *App status and context* | BreakLoop has an active grayscale intervention configured to reduce visual stimulation when the user reaches a screen-time limit or activates a scheduled focus period. The user is currently using the device with BreakLoop's grayscale mode enabled. |
-| *Changes in the context* | The user manually changes the grayscale setting from the device's accessibility or display settings while BreakLoop's grayscale intervention is still active. |
-| *System reaction* | BreakLoop should detect that the device's display configuration has changed and update the intervention status without causing conflicts with the device settings. The app should clearly reflect the current grayscale status and allow the user to continue using other BreakLoop features without interruption. |
+| Quality attributes | Usability, Reliability, GUI Responsiveness |
+| App status and context | BreakLoop has an active grayscale intervention configured to reduce visual stimulation when the user reaches a screen-time limit or activates a scheduled focus period. The user is currently using the device with BreakLoop's grayscale mode enabled. |
+| Changes in the context | The user manually changes the grayscale setting from the device's accessibility or display settings while BreakLoop's grayscale intervention is still active. |
+| System reaction | BreakLoop should detect that the device's display configuration has changed and update the intervention status without causing conflicts with the device settings. The app should clearly reflect the current grayscale status and allow the user to continue using other BreakLoop features without interruption. |
 
 
 | Scenario name | Q6 - Name | 
