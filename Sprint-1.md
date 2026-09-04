@@ -241,8 +241,8 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 
 - I, as a student and user of the BreakLoop app, given that I have saved the Pomodoro methodology as my preferred study method, want to be able to select a study session with a specific duration and start it directly from the main screen, so I can structure my study time into focused periods and better manage the time I spend on my tasks.(Select “Study Session” from the app’s main screen, choose the desired Pomodoro duration, and start the session.)
 
-⚠️ Under construction ⚠️ Hernan     
-- I, as a student and user of the BreakLoop app, given that I'm going to sleep, want to be able to select a wind-down mode that lowers the phone brightness and reduces excessive stimuli, so I can improve my sleep hygiene. (Select a Wind-Down mode from the app's main screen)
+   
+- I, as a student and user of the BreakLoop app, given that I'm preparing to sleep, want to be able to schedule a wind-down mode for a specific hour that reduces screen brightness and minimizes unnecessary stimuli such as social media or games notifications, so I can limit my interaction with my phone and establish a healthier bedtime routine. (Set a desired activation time from the app’s main screen. Shortly before the scheduled time, the app sends a small reminder, and at the configured time, Wind-Down Mode automatically activates by reducing screen brightness and minimizing unnecessary notifications and other stimuli.)
 
 ---
  
@@ -253,16 +253,14 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 | Scenario name | Q1 - Quick Activity Recommendation| 
 | -------- | -------- | 
 | Quality attributes | Usability, performance    | 
-| App Status and context    | App is open on the activity recommendation screen and selects the get an activity.   | 
-| System Reaction    | The system verifies external conditions such as weather and the user interests to provide a suitable recommendation within 3 seconds and requiring no more than 3 interactions. 
-  | 
+| App Status and context    | The app is open on the activity recommendation screen. The user's interests and preferences are already stored, and the device has an active internet connection.  | 
+| System Reaction    | When the user selects “Get an Activity,” the system considers the user's preferences and, when relevant, external conditions such as weather to generate suitable non-technology activities. The recommendation should be displayed within 3 seconds and require no more than 3 user interactions to select and start an activity. | 
 
 | Scenario name | Q2 - Offline Activity Recommendation| 
 | -------- | -------- | 
 | Quality attributes | Availability, Reliability   | 
-| App Status and context    | The app has a locally stored library of non-technology activities categorized by duration, type, and user preference. The user tries to get an activity recommendation while being offline.  | 
-| System Reaction    | Given that the device has no connection, preventing the app from retrieving external information such as weather conditions, the system should continue providing appropriate offline activities using its locally stored recommendations, without displaying an error or requiring an internet connection, albeit showing that it is an offline recommendation.
-   | 
+| App Status and context    | The app has a locally stored library of non-technology activities categorized by duration, type, and user preferences. The user requests an activity recommendation while the device has no internet connection.  | 
+| System Reaction    | When no internet connection is available, the system should detect the offline state and provide suitable recommendations exclusively from the locally stored activity library, without attempting to retrieve external information such as weather. The system should clearly indicate that the recommendation is offline-based, without displaying an error or preventing the user from receiving a recommendation.| 
 
 
 
