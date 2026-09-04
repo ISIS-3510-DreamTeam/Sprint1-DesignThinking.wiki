@@ -191,7 +191,8 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 - **BQ1:** What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected?
   - **Justification:** This is related to device-specific statistics and helps the development team understand the compatibility and availability of the Check Counter feature across the user base.
-- **BQ2:**
+- **BQ2:** Which device modelds of active users experience abnormal battery consumption while using BreakLoop?
+  - **Justification:** The information helps the development team identify technical issues that may affect the app's stability and prioritize fixes for the devices, operating systems, or features with the highest impact.
 
 ### 6.2 Type 2 - Direct User Experience Improvement
  
@@ -199,8 +200,8 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
   - **Justification:** This directly measures whether the app helps users achieve its primary goal of reducing excessive screen time.
 - **BQ4:** How much does Focus Mode help users maintain uninterrupted study or work sessions?
   - **Justification:** This measures the direct benefit of the focus feature by evaluating whether users are able to remain focused for longer periods.
-- **BQ5:** How much does using Pomodoro sessions help users complete their intended study or work periods?
-  - **Justification:** This evaluates the benefit users obtain from the Pomodoro feature in terms of completing planned activities.
+- **BQ5:** What information about their Pomodoro session completion can users see to track their focus consistency?
+  - **Justification:** The app can display completed sessions, incomplete sessions, and completion history to help users understand their consistency when using the Pomodoro feature.
 - **BQ6:** How much do personalized offline activity recommendations reduce screen use during periods of boredom or unstructured time?
   - **Justification:** This measures whether the recommendation feature provides users with an effective alternative to using their phones when they have free or unstructured time.
 
@@ -212,19 +213,22 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
   - **Justification:** This question evaluates whether the virtual pet contributes to the intended behavior change. The results can help the business decide whether the gamification feature should be maintained or modified.
 - **BQ9:** How does unlock-challenge difficulty affect the rate at which users successfully access flagged applications?
   - **Justification:** This question helps determine the appropriate difficulty level for the Challenge Gate feature and whether its current implementation should be adjusted to better achieve the desired behavior.
-- **BQ10:**
+- **BQ10:** How does the use of personalized offline activity recommendations affect the time users spend on flagged applications?
+  - **Justification:** This question evaluates the effectiveness of the offline activity recommendation feature in supporting the app's goal of reducing excessive use of distracting applications. The results can help the business determine whether the feature should be maintained, modified, or further developed based on its relationship with users' app usage behavior.
 
 ### 6.4 Type 4 - Benefits from Data
- 
-- **BQ11:** Which categories of suggested offline activities have the highest acceptance rate, and could aggregated insights support partnerships with businesses in those categories?
+ - **BQ11:** Which categories of suggested offline activities have the highest acceptance rate, and could aggregated insights support partnerships with businesses in those categories?
   - **Justification:** This question explores how the business could take advantage of aggregated activity-preference data by identifying categories that could be relevant to potential third-party partners.
-- **BQ12:**
+
+- **BQ12:** What aggregated patterns in users' interests and preferred offline activities could provide value to businesses offering products or services related to those activities?
+  - **Justification:** This question seeks information on how aggregated and privacy-preserving user preference data could create additional value for the business. Identifying broader trends in users' preferred activities could support potential partnerships with relevant businesses or organizations.
 
 ### 6.5 Type* - Cross-Type Analysis
  
 - **BQ13:** Do users who accept offline activity suggestions maintain longer streaks of meeting their screen-time goals than users who do not accept them?
   - **Justification:** This question combines user behavior, feature usage, and behavioral outcomes. It therefore requires information from more than one of the other question types rather than focusing on a single aspect of the application.
-- **BQ14:**
+- **BQ14:** Is there a relationship between users' phone-checking frequency, time spent on flagged applications, and their completion of Focus Mode sessions?
+  - **Justification:** This question combines multiple types of user interaction and behavioral data, including phone-checking behavior, application usage, and Focus Mode feature usage. Analyzing these variables together can reveal broader patterns that would not be identified by examining each feature or behavior independently.
 
 ---
  
