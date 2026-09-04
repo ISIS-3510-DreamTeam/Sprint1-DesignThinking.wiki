@@ -192,7 +192,7 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 - **BQ1:** What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected?
   - **Justification:** This is related to device-specific statistics and helps the development team understand the compatibility and availability of the Check Counter feature across the user base.
 - **BQ2:** Which device models experience the highest battery consumption while running BreakLoop?
-  - **Justification:** This is a Type 1 question because it uses app and device telemetry to identify technical performance issues. The information helps the development team detect device-specific battery consumption patterns and prioritize optimizations.
+  - **Justification:** The information helps the development team detect device-specific battery consumption patterns and prioritize optimizations.
 ### 6.2 Type 2 - Direct User Experience Improvement
  
 - **BQ3:** How much does users' weekly screen time decrease after using the app's interventions?
@@ -202,7 +202,7 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 - **BQ5:** What information about their Pomodoro session completion can users see to track their focus consistency?
   - **Justification:** The app can display completed sessions, incomplete sessions, and completion history to help users understand their consistency when using the Pomodoro feature.
 - **BQ6:** How much screen time does the user avoid after accepting a personalized offline activity recommendation?
-  - **Justification:** This is a Type 2 question because the answer provides users with direct information about the potential impact of accepted offline activities on their screen-time habits.
+  - **Justification:** The answer provides users with direct information about the potential impact of accepted offline activities on their screen-time habits.
 
 ### 6.3 Type 3 - Features Analysis
  
@@ -216,8 +216,9 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
   - **Justification:** This question evaluates the effectiveness of the offline activity recommendation feature in supporting the app's goal of reducing excessive use of distracting applications. The results can help the business determine whether the feature should be maintained, modified, or further developed based on its relationship with users' app usage behavior.
 
 ### 6.4 Type 4 - Benefits from Data
- - **BQ11:** Which categories of suggested offline activities have the highest acceptance rate, and could aggregated insights support partnerships with businesses in those categories?
-  - **Justification:** This question explores how the business could take advantage of aggregated activity-preference data by identifying categories that could be relevant to potential third-party partners.
+- **BQ11:** Which categories of suggested offline activities have the highest acceptance rate among users?
+  - **Justification:** This question identifies aggregated user preferences that could provide value beyond the direct operation of the app. Privacy-preserving insights about popular activity categories could be relevant to businesses or organizations offering related products or services.
+
 - **BQ12:** What times and locations are associated with the highest acceptance of different categories of offline activities?
   - **Justification:** Aggregated and privacy-preserving behavioral patterns could provide valuable insights to businesses or organizations offering activities at specific times or locations, creating potential opportunities for partnerships.
 ### 6.5 Type* - Cross-Type Analysis
