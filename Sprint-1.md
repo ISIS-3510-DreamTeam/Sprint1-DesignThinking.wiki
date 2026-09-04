@@ -250,18 +250,22 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 ⚠️ **PENDIENTE**
 
-| Scenario name | Q1 - Name | 
+| Scenario name | Q1 - Quick Activity Recommendation| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Usability, performance    | 
+| App Status and context    | App is open on the activity recommendation screen and selects the get an activity.   | 
+| System Reaction    | The system verifies external conditions such as weather and the user interests to provide a suitable recommendation within 3 seconds and requiring no more than 3 interactions. 
+  | 
+
+| Scenario name | Q2 - Offline Activity Recommendation| 
+| -------- | -------- | 
+| Quality attributes | Availability, Reliability   | 
+| App Status and context    | The app has a locally stored library of non-technology activities categorized by duration, type, and user preference. The user tries to get an activity recommendation while being offline.  | 
+| System Reaction    | Given that the device has no connection, preventing the app from retrieving external information such as weather conditions, the system should continue providing appropriate offline activities using its locally stored recommendations, without displaying an error or requiring an internet connection, albeit showing that it is an offline recommendation.
+   | 
 
 
-| Scenario name | Q2 - Name | 
-| -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+
 
 
 | Scenario name | Q3 - Name | 
