@@ -248,6 +248,12 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 
 4. I, as a student and user of the BreakLoop app, given that I have been consistently meeting my daily screen-time goal, want to see my virtual pet grow and receive a streak reward each day I meet my goal, so I can stay motivated to keep reducing my screen time over the long term. (Open the app's home screen, view the virtual pet's current stage next to the streak counter, and receive a notification whenever a new streak milestone is reached.)
 
+5. I, as a student and user of the BreakLoop app, given that I frequently check my phone while studying without always realizing it, want to see how often I pick up or check my phone during the day, so I can become more aware of my phone-checking habits.
+(After granting the required permissions, BreakLoop uses available device sensor data to estimate phone-checking behavior. Juliana can access the Check Counter from the main screen and view her daily and weekly phone-checking frequency.)
+
+6. I, as student, given that I spend long periods using my phone for both productive and leisure purposes, want to view how much time I spend on my selected distracting applications, so I can identify which applications contribute most to unnecessary screen time.
+(Juan opens the usage dashboard from the main screen. BreakLoop displays the time spent on his flagged applications during the selected period, allowing him to compare his usage with his personal goals and previous periods
+
 ---
  
 ## 9. Quality Scenarios
