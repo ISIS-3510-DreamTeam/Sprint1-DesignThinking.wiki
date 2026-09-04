@@ -191,9 +191,8 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 - **BQ1:** What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected?
   - **Justification:** This is related to device-specific statistics and helps the development team understand the compatibility and availability of the Check Counter feature across the user base.
-- **BQ2:** Which device modelds of active users experience abnormal battery consumption while using BreakLoop?
-  - **Justification:** The information helps the development team identify technical issues that may affect the app's stability and prioritize fixes for the devices, operating systems, or features with the highest impact.
-
+- **BQ2:** Which device models experience the highest battery consumption while running BreakLoop?
+  - **Justification:** This is a Type 1 question because it uses app and device telemetry to identify technical performance issues. The information helps the development team detect device-specific battery consumption patterns and prioritize optimizations.
 ### 6.2 Type 2 - Direct User Experience Improvement
  
 - **BQ3:** How much does users' weekly screen time decrease after using the app's interventions?
@@ -202,8 +201,8 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
   - **Justification:** This measures the direct benefit of the focus feature by evaluating whether users are able to remain focused for longer periods.
 - **BQ5:** What information about their Pomodoro session completion can users see to track their focus consistency?
   - **Justification:** The app can display completed sessions, incomplete sessions, and completion history to help users understand their consistency when using the Pomodoro feature.
-- **BQ6:** How much do personalized offline activity recommendations reduce screen use during periods of boredom or unstructured time?
-  - **Justification:** This measures whether the recommendation feature provides users with an effective alternative to using their phones when they have free or unstructured time.
+- **BQ6:** How much screen time does the user avoid after accepting a personalized offline activity recommendation?
+  - **Justification:** This is a Type 2 question because the answer provides users with direct information about the potential impact of accepted offline activities on their screen-time habits.
 
 ### 6.3 Type 3 - Features Analysis
  
@@ -219,10 +218,8 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 ### 6.4 Type 4 - Benefits from Data
  - **BQ11:** Which categories of suggested offline activities have the highest acceptance rate, and could aggregated insights support partnerships with businesses in those categories?
   - **Justification:** This question explores how the business could take advantage of aggregated activity-preference data by identifying categories that could be relevant to potential third-party partners.
-
-- **BQ12:** What aggregated patterns in users' interests and preferred offline activities could provide value to businesses offering products or services related to those activities?
-  - **Justification:** This question seeks information on how aggregated and privacy-preserving user preference data could create additional value for the business. Identifying broader trends in users' preferred activities could support potential partnerships with relevant businesses or organizations.
-
+- **BQ12:** What times and locations are associated with the highest acceptance of different categories of offline activities?
+  - **Justification:** Aggregated and privacy-preserving behavioral patterns could provide valuable insights to businesses or organizations offering activities at specific times or locations, creating potential opportunities for partnerships.
 ### 6.5 Type* - Cross-Type Analysis
  
 - **BQ13:** Do users who accept offline activity suggestions maintain longer streaks of meeting their screen-time goals than users who do not accept them?
