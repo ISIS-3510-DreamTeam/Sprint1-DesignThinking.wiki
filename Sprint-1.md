@@ -252,7 +252,7 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 
 | Scenario name | Q1 - Quick Activity Recommendation| 
 | -------- | -------- | 
-| Quality attributes | Usability, performance    | 
+| Quality attributes | Usability, Performance    | 
 | App Status and context    | The app is open on the activity recommendation screen. The user's interests and preferences are already stored, and the device has an active internet connection.  | 
 | System Reaction    | When the user selects “Get an Activity,” the system considers the user's preferences and, when relevant, external conditions such as weather to generate suitable non-technology activities. The recommendation should be displayed within 3 seconds and require no more than 3 user interactions to select and start an activity. | 
 
