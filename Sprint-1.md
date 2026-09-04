@@ -287,12 +287,12 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 | System reaction | BreakLoop should detect that the device's display configuration has changed and update the intervention status without causing conflicts with the device settings. The app should clearly reflect the current grayscale status and allow the user to continue using other BreakLoop features without interruption. |
 
 
-| Scenario name | Q6 - Name | 
+| Scenario name | Q6 - Permission Revocation During Usage Tracking| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
-
+| Quality attributes | Resilience, Availability, Usability |
+| App status and context | BreakLoop is actively monitoring the user's screen time and usage of flagged applications using the permissions previously granted by the user. The app is also generating personalized insights based on this information. |
+| Changes in the context | The user revokes the required usage-access permission from the device settings while BreakLoop is running or while the app is in the background. |
+| System reaction | BreakLoop should detect that the required permission is no longer available and stop attempting to collect unavailable usage data. The app should continue providing features that do not depend on this permission and clearly inform the user which functionality is affected, providing a direct option to restore the permission if the user chooses to do so. |
 
 | Scenario name | Q7 - Name | 
 | -------- | -------- | 
