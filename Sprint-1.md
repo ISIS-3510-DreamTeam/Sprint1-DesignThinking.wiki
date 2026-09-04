@@ -279,11 +279,12 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 | System Reaction | If the device loses internet connectivity right after the goal is met and before the update reaches the server, the system should store the streak update locally, display the updated streak to the user immediately regardless of connectivity, and automatically sync it once the connection is restored, without losing the day's progress or breaking the streak. |
 
 
-| Scenario name | Q5 - Name | 
+| Scenario name | Q5 - Grayscale Mode Configuration Change| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| *Quality attributes* | Usability, Reliability, GUI Responsiveness |
+| *App status and context* | BreakLoop has an active grayscale intervention configured to reduce visual stimulation when the user reaches a screen-time limit or activates a scheduled focus period. The user is currently using the device with BreakLoop's grayscale mode enabled. |
+| *Changes in the context* | The user manually changes the grayscale setting from the device's accessibility or display settings while BreakLoop's grayscale intervention is still active. |
+| *System reaction* | BreakLoop should detect that the device's display configuration has changed and update the intervention status without causing conflicts with the device settings. The app should clearly reflect the current grayscale status and allow the user to continue using other BreakLoop features without interruption. |
 
 
 | Scenario name | Q6 - Name | 
