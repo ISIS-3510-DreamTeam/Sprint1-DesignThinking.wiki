@@ -347,5 +347,4 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 ---
  
 ## 14. Ethics Video
- 
-⚠️ **PENDIENTE**
+ [Link al video acá](https://youtu.be/wn2sWgIdEsg)
