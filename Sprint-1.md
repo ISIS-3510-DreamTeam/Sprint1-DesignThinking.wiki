@@ -234,7 +234,9 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 
  
-<img alt="moviles-vd-map drawio (1)" src="https://github.com/user-attachments/assets/b5b1f541-c7ca-4455-8262-20f01c592e81" />
+<img alt="moviles-vd-map-s1 drawio" src="https://github.com/user-attachments/assets/b08ca431-2f13-431d-9e7f-63f9785a8667" />
+
+
 
 ---
  
