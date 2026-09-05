@@ -258,6 +258,15 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 6. I, as student, given that I spend long periods using my phone for both productive and leisure purposes, want to view how much time I spend on my selected distracting applications, so I can identify which applications contribute most to unnecessary screen time.
 (The student opens the usage dashboard from the main screen. BreakLoop displays the time spent on his flagged applications during the selected period, allowing him to compare his usage with his personal goals and previous periods)
 
+
+7. I, as a student and user of the BreakLoop app, given that I have started a Focus Mode session and added specific contacts to my Priority Contacts list, want to continue receiving calls and messages only from those contacts while all other notifications are silenced, so I can stay focused on my work without missing something urgent. (Start a Focus Mode session from the main screen, select or confirm the Priority Contacts list, and receive a summary of all filtered non-urgent notifications once the session ends.)
+
+8. I, as a student and user of the BreakLoop app, given that I have flagged Instagram as a distracting application and enabled the Intent Prompt feature, want to be able to briefly select my reason for opening the app (specific task, checking messages, just browsing) before it opens, so I can become more aware of whether I am using it intentionally or out of habit. (Tap the Instagram icon, view the Intent Prompt overlay, select one of the predefined reasons, and proceed to open the app.)
+
+9. I, as a student and user of the BreakLoop app, given that I feel anxious about missing something important on social media, want to be able to write down what I think I might be missing before disconnecting, and later compare it with what actually happened, so I can realize that most of what I fear missing is not as significant as I imagined. (Open the FOMO Journal from the main screen before starting a focus or offline period, write a short note about what I expect to miss, and receive a comparison summary once the period ends showing what actually occurred.)
+
+10. I, as a student and user of the BreakLoop app, given that I have enabled Delayed Notifications for my non-urgent applications, want incoming notifications to be grouped and delivered at specific scheduled times instead of appearing immediately, so I can reduce the number of times I am tempted to check my phone throughout the day. (Configure the desired delivery times from the notification settings screen, continue using the phone normally, and receive a single grouped notification summary at each scheduled time instead of individual alerts.)
+
 ---
  
 ## 9. Quality Scenarios
@@ -304,17 +313,17 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 | Changes in the context | The user revokes the required usage-access permission from the device settings while BreakLoop is running or while the app is in the background. |
 | System reaction | BreakLoop should detect that the required permission is no longer available and stop attempting to collect unavailable usage data. The app should continue providing features that do not depend on this permission and clearly inform the user which functionality is affected, providing a direct option to restore the permission if the user chooses to do so. |
 
-| Scenario name | Q7 - Name | 
+| Scenario name | Q7 - Interoperability with OS Notification Settings | 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Interoperability, Usability  | 
+| App Status and context    |The user has configured Delayed Notifications within BreakLoop to group non-urgent alerts, while the device's own operating system also manages notification permissions and Do Not Disturb settings independently.  | 
+| System Reaction    | The system should correctly detect and respect OS-level notification settings (e.g., Do Not Disturb, per-app permissions) without conflicting with them, ensure that grouped notifications are still delivered according to BreakLoop's schedule when the OS allows it, and clearly inform the user if an OS-level restriction is preventing a scheduled notification from being delivered.   | 
 
-| Scenario name | Q8 - Name | 
+| Scenario name | Q8 - Recommendation Accuracy Under Limited Data | 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Reliability, Usability   | 
+| App Status and context    | A new user has just created their profile and selected their interests, but has not yet generated enough usage history for the recommendation system to have behavioral data to rely on.  | 
+| System Reaction    |The system should detect the lack of historical data and fall back to generating offline activity recommendations based solely on the user's stated interests and general context (time of day, duration available), rather than failing, returning empty results, or requiring a minimum data threshold before the feature becomes usable.  | 
 
 | Scenario name | Q9 - Name | 
 | -------- | -------- | 
