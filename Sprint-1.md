@@ -267,6 +267,10 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 
 10. I, as a student and user of the BreakLoop app, given that I have enabled Delayed Notifications for my non-urgent applications, want incoming notifications to be grouped and delivered at specific scheduled times instead of appearing immediately, so I can reduce the number of times I am tempted to check my phone throughout the day. (Configure the desired delivery times from the notification settings screen, continue using the phone normally, and receive a single grouped notification summary at each scheduled time instead of individual alerts.)
 
+11. I, as a student and user of the BreakLoop app, given that I have reached my daily screen-time limit and want to spend my free time away from my phone, want to receive personalized suggestions for offline activities, so I can find an alternative activity instead of returning to distracting applications. (Reach the daily screen-time limit, open the "Offline Activities" section, and view suggested activities based on my available time, interests, and previous activity choices.)
+
+12. I, as a student and user of the BreakLoop app, given that I frequently receive notifications while studying, want notifications from distracting applications to be temporarily delayed during my study sessions, so I can avoid being interrupted and maintain my concentration. (Start a study session, allow BreakLoop to activate Delayed Notifications, and receive the accumulated non-essential notifications once the study session ends.)
+
 ---
  
 ## 9. Quality Scenarios
