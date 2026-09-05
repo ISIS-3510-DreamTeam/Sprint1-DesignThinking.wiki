@@ -1,6 +1,11 @@
 # Sprint 1
  
 ---
+
+## 0. Brief disclaimer
+The GitHub account for student Juan Felipe Camelo (jcamelob) was suspended and as such will be using the account margarita1509. This matter was already discussed with Professor Maria Linares, who gave both the authorization to use this account and the instruction to write this clarification.
+
+---
  
 ## 1. Problem and Proposed Solution Description
  
