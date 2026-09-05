@@ -232,8 +232,10 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
  
 ## 7. Visualization-Data (VD) Map
  
-⚠️ **PENDIENTE — falta actualizar.**
+
  
+<img alt="moviles-vd-map drawio (1)" src="https://github.com/user-attachments/assets/b5b1f541-c7ca-4455-8262-20f01c592e81" />
+
 ---
  
 ## 8. Functional Scenarios
