@@ -329,32 +329,32 @@ Finally, Kristy is already taking action, even if imperfectly. She sets screen t
 | App Status and context    | A new user has just created their profile and selected their interests, but has not yet generated enough usage history for the recommendation system to have behavioral data to rely on.  | 
 | System Reaction    |The system should detect the lack of historical data and fall back to generating offline activity recommendations based solely on the user's stated interests and general context (time of day, duration available), rather than failing, returning empty results, or requiring a minimum data threshold before the feature becomes usable.  | 
 
-| Scenario name | Q9 - Name | 
+| Scenario name | Q9 - User Data Privacy| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Security, Privacy   | 
+| App Status and context    | BreakLoop has collected the user's screen-time data, flagged applications, activity preferences, and behavioral information for personalization. The user is using the app normally and has not explicitly requested to share this information with external services.   | 
+| System Reaction    | BreakLoop should store and process personal usage data securely and should not expose the user's screen-time, application usage, or behavioral information to other users or unauthorized services. Any data transmitted to external servers should use secure communication and only contain information necessary for the corresponding feature.   | 
 
 
-| Scenario name | Q10 - Name | 
+| Scenario name | Q10 - Usage Tracking Performance| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Performance, Efficiency   | 
+| App Status and context    | BreakLoop is running in the background and continuously monitoring the user's screen time and usage of flagged applications. The user is actively using the device for other applications.   | 
+| System Reaction    | BreakLoop should collect and process usage information without noticeably affecting the performance of the device or the applications being used. Usage monitoring should have minimal impact on CPU, memory, battery consumption, and application responsiveness while still maintaining sufficiently accurate usage data.   | 
 
 
-| Scenario name | Q11 - Name | 
+| Scenario name | Q11 - Recovery After Unexpected Shutdown| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Reliability, Recoverability   | 
+| App Status and context    | The user is in the middle of a BreakLoop feature such as a Study Session, Challenge Gate, or Wind-Down Mode, and the device unexpectedly shuts down or BreakLoop is terminated by the operating system.   | 
+| System Reaction    | When BreakLoop is launched again, the system should recover the relevant state from before the interruption whenever possible. The system should preserve information such as completed study time, daily screen-time progress, and streak progress, and should not incorrectly reset or duplicate the user's progress.   | 
 
 
-| Scenario name | Q12 - Name | 
+| Scenario name | Q12 - Increased Number of Users| 
 | -------- | -------- | 
-| Quality attributes | Data A   | 
-| App Status and context    | Data C   | 
-| System Reaction    | Data C   | 
+| Quality attributes | Scalability, Performance, Availability | 
+| App Status and context    | A large number of BreakLoop users simultaneously access the application, particularly during common study periods or at the beginning of a new day when daily usage information and streaks are updated.   | 
+| System Reaction    | The system should continue providing core features such as usage tracking, activity recommendations, streak updates, and synchronization without significant degradation in response time or availability. Increased simultaneous usage should not cause data loss, incorrect streak information, or failures when synchronizing user data.   | 
 
  
 ---
