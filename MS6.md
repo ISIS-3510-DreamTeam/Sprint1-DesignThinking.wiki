@@ -3,7 +3,20 @@
  
 ## 1. Value Proposition
  
-*Describe the value proposition of the solution: what makes it different from existing solutions on the market (e.g., default phone screen-time tools, other screen-time apps). Consider what unique combination of features, approach, or experience sets BreakLoop apart.*
+The main value proposition of the application is to help university students reduce excessive screen time without requiring them to completely disconnect from their phones. Unlike traditional screen-time tools that primarily show users how much time they have spent on their devices or impose limits that can be easily bypassed, the proposed solution combines intentional access mechanisms, personalization, gamification, and alternative activities. Challenges before accessing distracting applications encourage users to stop and consciously decide whether they actually want to use the application, while goals, streaks, achievements, and the virtual pet provide motivation to maintain these behaviors over time.
+
+The solution also addresses an important aspect of excessive phone use: what users do instead of using their phones. By providing personalized offline activity recommendations, the application can help users replace periods of boredom or unstructured time with meaningful alternatives. The potential integration with partner organizations can further increase the value of these recommendations by connecting users with real world activities that match their interests. In this way, the application does not simply tell users to "use their phone less," but provides them with motivation, intentionality, and practical alternatives to help them achieve that goal.
+
+| Feature / Approach | Native Screen Time (iOS / Android) | Opal | Forest | One Sec | **BreakLoop** |
+|---|---|---|---|---|---|
+| App limits / blocking | Yes, but limits can be dismissed with a single tap | Yes, with stricter blocking | No (focus timer only) | Adds a short friction delay before opening an app | Yes, but access requires completing a **Challenge Gate** instead of a dismissible prompt |
+| Escalating friction on repeated bypass | No | No | No | Partial (breathing delay each time) | Yes. **Escalating Friction** increases challenge difficulty with repeated bypasses in a day |
+| Motivation / gamification | No | Minimal (streaks) | Yes (grows virtual trees) | No | Yes. Virtual pet, points, streaks, and achievements tied to actual behavior change, not just app opens |
+| Alternative offline activities | No | No | No | No | Yes. Personalized **offline activity recommendations** based on interests, time, and context |
+| Addressing root triggers (boredom, unstructured time) | No | No | No | No | Yes. Recommendations are triggered specifically at moments of idle time, not just after a limit is hit |
+| Focus sessions (Pomodoro / Do Not Disturb) | Partial (Focus Mode) | Yes | Yes | No | Yes. Focus Mode and Pomodoro sessions with **Priority Contacts** to avoid missing urgent messages |
+| Awareness of automatic/habitual checking | Basic usage reports only | No | No | No | Yes. **Intent Prompt** and phone pick-up detection (accelerometer-based Check Counter) |
+| Social / accountability features | No | No | No | No | Yes. Challenges with friends, social study accountability |
  
 ---
  
