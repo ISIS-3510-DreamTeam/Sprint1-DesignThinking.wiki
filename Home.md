@@ -6,4 +6,4 @@ Welcome to the Sprint1-DesignThinking wiki!
 - [[MSI 3]]
 - [[MSI 4]]
 - [[Sprint 1]]
-- [[MSI 6]]
+- [[MS6]]
