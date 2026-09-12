@@ -140,7 +140,7 @@ The following diagram shows a chart showing the possible trees of interactions o
 
 <img alt="navigation drawio" src="https://github.com/user-attachments/assets/8457727c-1238-4a58-9e7d-12ff90d3c636" />
 
-Another important part of navigation is 
+Another important part of navigation is what happens when a user opens a restricted app when in focus mode. Whenever a user opens a restricted app during focus mode, they need to complete a challenge in order to gain access to the restricted app they were trying to open. This should give users enough time to re-evaluate if they really need to use their phone while studying. The following diagram models this interaction and navigation, with different outcomes when a user has indeed completed the challenge.
 
 <img alt="navigation2 drawio" src="https://github.com/user-attachments/assets/b256caf2-fc0f-4445-a040-d9dccc11ea19" />
 
