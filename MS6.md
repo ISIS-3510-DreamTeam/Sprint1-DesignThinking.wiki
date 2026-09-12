@@ -126,7 +126,10 @@ The app is organized through a persistent bottom navigation bar with five main s
  
 ### 2.5 Navigational Patterns
  
-*Describe the navigational patterns used in the app (e.g., bottom tab navigation, modal flows, gestures) and explain why they were chosen in relation to the app's main use cases and target users.*
- 
-![Navigational Patterns](PENDING-IMAGE-LINK)
- 
+
+<img alt="navbar" src="https://github.com/user-attachments/assets/2f23ce36-8b22-4b7d-9673-875ea47edf60" />
+
+<img alt="navigation drawio" src="https://github.com/user-attachments/assets/8457727c-1238-4a58-9e7d-12ff90d3c636" />
+
+<img alt="navigation2 drawio" src="https://github.com/user-attachments/assets/b256caf2-fc0f-4445-a040-d9dccc11ea19" />
+
