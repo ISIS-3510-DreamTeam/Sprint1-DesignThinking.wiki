@@ -30,8 +30,14 @@ The solution also addresses an important aspect of excessive phone use: what use
  
 ### 2.2 Fonts
  
+ 
 *Present the selected typography (primary/secondary fonts, weights, use cases) and explain why these fonts were chosen (legibility, tone, consistency with the brand).*
  
+For BreakLoop, two typefaces were selected to balance the app's playful, pixel-art identity with everyday readability.
+
+#### Primary font: Space Mono.
+
+Used for titles, headers, and key numerical indicators, Space Mono was chosen for its blocky, monospaced letterforms, which emphasizes the pixel-art aesthetic established throughout the rest of the visual design. This reinforces the "game-like" narrative of the app, supporting the virtual pet, streaks, and achievement systems. Also, it helps immerse the user in that experience without distracting from the app's core purpose, that is helping students reduce and be more intentional about their screen time.
 ![Typography](PENDING-IMAGE-LINK)
  
 ### 2.3 Icons and Images
