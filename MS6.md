@@ -21,10 +21,46 @@ The solution also addresses an important aspect of excessive phone use: what use
 ---
  
 ## 2. UI/UX Design
- 
+
 ### 2.1 Colour Palette
- 
-*Present the selected colour palette (swatches/image) and explain the rationale behind it: what each colour represents, why it fits the product's tone (e.g., calm, motivating, non-punitive), and any accessibility considerations (contrast, colour blindness, etc.).*
+
+BreakLoop uses a warm, earthy, and muted color palette built around five core colors: **Snow, Spicy Paprika, Golden Orange, Fern, and Dark Coffee**. Together, these colors create a visual identity that is designed to feel cozy, calm, welcoming, and grounded, supporting the application's goal of encouraging users to slow down and take meaningful breaks from their phones.
+
+
+#### Core Colors
+
+<img width="1600" height="1200" alt="BreakLoop Color Palette" src="https://github.com/user-attachments/assets/9507ecce-5d5b-460f-bdf8-5a05ecaa66c6" />
+
+
+#####  Spicy Paprika — `#C85A32`
+
+A lively, warm red-orange that naturally draws attention without feeling aggressive. Its spicy, earthy character gives the interface energy and personality, making it especially suitable for primary actions, important elements, and brand highlights.
+
+##### Golden Orange — `#E59F3D`
+
+A bright but warm orange that adds playfulness, optimism, and creative energy to the interface. It complements Spicy Paprika while providing a lighter alternative for secondary actions, highlights, and interactive elements.
+
+##### Fern — `#546A42`
+
+A muted, earthy green inspired by natural foliage. Its grounded and tranquil character introduces balance and calm to the warmer colors in the palette, making it particularly useful for elements associated with relaxation, progress, or positive states.
+
+##### Dark Coffee — `#3A2A22`
+
+A deep brown that provides strong contrast while preserving the warmth of the overall palette. Rather than using pure black, Dark Coffee creates a softer and more grounded visual hierarchy, making it suitable for typography, navigation, and other high-contrast elements.
+
+##### Snow — `#FFF8F6`
+
+A very subtle warm off-white with a slight blush undertone. It provides a soft, peaceful foundation for the interface without the starkness of pure white. As the main background color, it allows the warmer accent colors to stand out while maintaining the application's calm atmosphere.
+
+#### Design Rationale
+
+The palette was intentionally chosen to evoke **coziness and tranquility**, as one of our main challenges is to be a tool to help users disconnect rather than a new source of stimuli. Instead of relying on highly saturated colors or strong contrasts, this palette combines warm earth tones with a soft neutral background and a natural green.
+
+This is particularly important for the application's purpose because the interface is not intended to feel like a strict productivity tool that monitors or restricts the user. Preferably, BreakLoop should feel like a welcoming space that encourages users to pause, disconnect, and engage in calmer activities.
+
+The warm **Paprika, Orange, and Snow** combination creates familiarity and comfort, while **Fern** introduces a natural and calming element, and **Dark Coffee** maintains readability and structure without breaking the warm aesthetic. The use of different tints and shades throughout the interface further allows the design to establish visual hierarchy while preserving this overall feeling of comfort, calm, and approachability. Overall, this helps BreakLoop to build a unique identity of welcomeness that outstands for its rich but calm nature.  
+
+
  
 ![Colour Palette](PENDING-IMAGE-LINK)
  ### 2.2 Fonts
