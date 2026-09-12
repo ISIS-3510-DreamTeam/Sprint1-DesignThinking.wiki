@@ -136,8 +136,11 @@ These patterns prioritize quick access and encouraging intentional interactions,
 
 #### Navigation Visuals
 
+The following diagram shows a chart showing the possible trees of interactions our app has. To access any of these main sections a user would need to follow the flow through the diagram, navigating through component until arriving at their desired section. For example, if a user wants to access the current setup for their study sessions they need to: open BreakLoop, navigate to focus, navigate to setup. This diagram shows the main navigation and sections through which a user will be able to use our app.
 
 <img alt="navigation drawio" src="https://github.com/user-attachments/assets/8457727c-1238-4a58-9e7d-12ff90d3c636" />
+
+Another important part of navigation is 
 
 <img alt="navigation2 drawio" src="https://github.com/user-attachments/assets/b256caf2-fc0f-4445-a040-d9dccc11ea19" />
 
