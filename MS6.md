@@ -41,12 +41,13 @@ The solution also addresses an important aspect of excessive phone use: what use
 ![Icons and Images](PENDING-IMAGE-LINK)
  
 ### 2.4 UI Prototype
+<img alt="imagen" src="https://github.com/user-attachments/assets/8f371016-87b7-4435-b93e-4c287714d3f4" />
+
  
 *Present the UI prototype (screens/flows) and a link to the interactive prototype (e.g., Figma).*
+
  
-![UI Prototype](PENDING-IMAGE-LINK)
- 
-[UI Prototype Link](PENDING-LINK)
+[UI Prototype Link](https://stitch.withgoogle.com/preview/14798065886923370683?node-id=a7c02a38224e4da1bfa3edfc14ae4e61)
  
 ### 2.5 Navigational Patterns
  
