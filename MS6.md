@@ -38,6 +38,10 @@ For BreakLoop, two typefaces were selected to balance the app's playful, pixel-a
 #### Primary font: Space Mono.
 
 Used for titles, headers, and key numerical indicators, Space Mono was chosen for its blocky, monospaced letterforms, which emphasizes the pixel-art aesthetic established throughout the rest of the visual design. This reinforces the "game-like" narrative of the app, supporting the virtual pet, streaks, and achievement systems. Also, it helps immerse the user in that experience without distracting from the app's core purpose, that is helping students reduce and be more intentional about their screen time.
+* *Bold*: Is used for screen titles and section headers (e.g., "Home", "Focus Mode", "Stats").
+* *Regular/Medium* : Is used for high-visibility numerical data the app wants to emphasize, such as the streak counter, the Pomodoro timer, and point totals, reinforcing their "game HUD" feel.
+
+
 ![Typography](PENDING-IMAGE-LINK)
  
 ### 2.3 Icons and Images
