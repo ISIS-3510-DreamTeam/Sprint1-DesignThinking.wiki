@@ -54,11 +54,16 @@ For body text and secondary information, Plus Jakarta Sans was selected for its 
 ### 2.3 Icons and Images
 #### 1. App Icon and Logo
 
-#####App Icon:
+**App Icon:**
 <p align="center">
   <img width="400" alt="BreakLoop App Icon" src="https://github.com/user-attachments/assets/6489d3e7-8e29-4091-8ca6-ef1e22706dad" />
 </p>
+**App Logo:**
+<p align="center">
+  <img width="600" alt="BreakLoop Logo" src="https://github.com/user-attachments/assets/d90ba7cc-4c4c-4ea9-8ced-c9c0efe6246f" />
+</p>
 
+<img width="1697" height="927" alt="logo" src="https://github.com/user-attachments/assets/d90ba7cc-4c4c-4ea9-8ced-c9c0efe6246f" />
 
 BreakLoop's app icon and logo follow a pixel-art visual style inspired by cozy and nostalgic video games. The use of pixelated shapes, warm colors, and simple forms creates a friendly and approachable identity that matches the overall purpose of the application. Instead of presenting screen-time management as something restrictive or punitive, the visual identity aims to make the experience feel positive, playful, and inviting.
 
