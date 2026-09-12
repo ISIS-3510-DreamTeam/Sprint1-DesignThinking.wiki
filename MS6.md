@@ -134,9 +134,7 @@ Modal Flows are used for short interactions with the user, usually small menus o
 Full-Screen Focus Flows are used during active focus sessions. Once a session starts, secondary navigation is minimized so users can concentrate on their task without being encouraged to explore other features of the application. At the end of the session, users return to a summary screen where they can see their progress and rewards. These patterns should help the user detach themselves from their phone during the study session.
 These patterns prioritize quick access and encouraging intentional interactions, which are particularly important for university students who may interact with BreakLoop briefly throughout the day. The navigation also reinforces the application's main goal of helping users make more intentional decisions about their phone use rather than simply restricting access.
 
-
-
-<img alt="navbar" src="https://github.com/user-attachments/assets/2f23ce36-8b22-4b7d-9673-875ea47edf60" />
+#Navigation Visuals
 
 
 <img alt="navigation drawio" src="https://github.com/user-attachments/assets/8457727c-1238-4a58-9e7d-12ff90d3c636" />
