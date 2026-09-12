@@ -29,7 +29,8 @@ BreakLoop uses a warm, earthy, and muted color palette built around five core co
 
 #### Core Colors
 
-<img width="1600" height="1200" alt="BreakLoop Color Palette" src="https://github.com/user-attachments/assets/9507ecce-5d5b-460f-bdf8-5a05ecaa66c6" />
+<img width="800" height="600" alt="BreakLoop Colour Palette" src="https://github.com/user-attachments/assets/039210fb-8f99-4b51-abee-4ddb9a307b52" />
+
 
 
 **Spicy Paprika** — `#C85A32 ` 
