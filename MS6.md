@@ -32,7 +32,7 @@ BreakLoop uses a warm, earthy, and muted color palette built around five core co
 <img width="1600" height="1200" alt="BreakLoop Color Palette" src="https://github.com/user-attachments/assets/9507ecce-5d5b-460f-bdf8-5a05ecaa66c6" />
 
 
-#####  Spicy Paprika — `#C85A32`
+**Spicy Paprika — `#C85A32 ` **
 
 A lively, warm red-orange that naturally draws attention without feeling aggressive. Its spicy, earthy character gives the interface energy and personality, making it especially suitable for primary actions, important elements, and brand highlights.
 
