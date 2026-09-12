@@ -29,9 +29,7 @@ BreakLoop uses a warm, earthy, and muted color palette built around five core co
 
 #### Core Colors
 
-<img width="800" height="600" alt="BreakLoop Colour Palette" src="https://github.com/user-attachments/assets/039210fb-8f99-4b51-abee-4ddb9a307b52" />
-
-
+<img width="800" height="600" alt="BreakLoop Colour Palette" src="https://github.com/user-attachments/assets/039210fb-8f99-4b51-abee-4ddb9a307b52" />    
 
 **Spicy Paprika** — `#C85A32 ` 
 
@@ -59,12 +57,11 @@ The palette was intentionally chosen to evoke **coziness and tranquility**, as o
 
 This is particularly important for the application's purpose because the interface is not intended to feel like a strict productivity tool that monitors or restricts the user. Preferably, BreakLoop should feel like a welcoming space that encourages users to pause, disconnect, and engage in calmer activities.
 
-The warm **Paprika, Orange, and Snow** combination creates familiarity and comfort, while **Fern** introduces a natural and calming element, and **Dark Coffee** maintains readability and structure without breaking the warm aesthetic. The use of different tints and shades throughout the interface further allows the design to establish visual hierarchy while preserving this overall feeling of comfort, calm, and approachability. Overall, this helps BreakLoop to build a unique identity of welcomeness that outstands for its rich but calm nature.  
+The warm **Paprika, Orange, and Snow** combination creates familiarity and comfort, while **Fern** introduces a natural and calming element, and **Dark Coffee** maintains readability and structure without breaking the warm aesthetic. The use of different tints and shades throughout the interface further allows the design to establish visual hierarchy while preserving the feeling of comfort, calmness, and approachability; this is also intended to help provide sufficient contrast between interface elements without relying exclusively on color to communicate information, which ensures that important actions, states, and content remain distinguishable for users with different visual needs. Overall, this helps BreakLoop to build a unique identity of welcomeness that outstands for its rich but calm nature.  
 
 
- 
-![Colour Palette](PENDING-IMAGE-LINK)
- ### 2.2 Fonts
+
+### 2.2 Fonts
 
  
 For BreakLoop, two fonts were selected to balance the app's playful, pixel-art identity with everyday readability.
