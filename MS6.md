@@ -32,23 +32,23 @@ BreakLoop uses a warm, earthy, and muted color palette built around five core co
 <img width="1600" height="1200" alt="BreakLoop Color Palette" src="https://github.com/user-attachments/assets/9507ecce-5d5b-460f-bdf8-5a05ecaa66c6" />
 
 
-**Spicy Paprika — `#C85A32 ` **
+**Spicy Paprika** — `#C85A32 ` 
 
 A lively, warm red-orange that naturally draws attention without feeling aggressive. Its spicy, earthy character gives the interface energy and personality, making it especially suitable for primary actions, important elements, and brand highlights.
 
-##### Golden Orange — `#E59F3D`
+**Golden Orange** — `#E59F3D`
 
 A bright but warm orange that adds playfulness, optimism, and creative energy to the interface. It complements Spicy Paprika while providing a lighter alternative for secondary actions, highlights, and interactive elements.
 
-##### Fern — `#546A42`
+**Fern** — `#546A42`
 
 A muted, earthy green inspired by natural foliage. Its grounded and tranquil character introduces balance and calm to the warmer colors in the palette, making it particularly useful for elements associated with relaxation, progress, or positive states.
 
-##### Dark Coffee — `#3A2A22`
+**Dark Coffee** — `#3A2A22`
 
 A deep brown that provides strong contrast while preserving the warmth of the overall palette. Rather than using pure black, Dark Coffee creates a softer and more grounded visual hierarchy, making it suitable for typography, navigation, and other high-contrast elements.
 
-##### Snow — `#FFF8F6`
+**Snow** — `#FFF8F6`
 
 A very subtle warm off-white with a slight blush undertone. It provides a soft, peaceful foundation for the interface without the starkness of pure white. As the main background color, it allows the warmer accent colors to stand out while maintaining the application's calm atmosphere.
 
