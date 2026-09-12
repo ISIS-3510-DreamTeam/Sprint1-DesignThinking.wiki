@@ -52,10 +52,14 @@ For body text and secondary information, Plus Jakarta Sans was selected for its 
 
  
 ### 2.3 Icons and Images
- 
-*Present the icon set and image style used across the app, and explain the rationale (style consistency, tone, accessibility, recognizability).*
- 
-![Icons and Images](PENDING-IMAGE-LINK)
+#### 1. App Icon and Logo
+
+BreakLoop's app icon and logo follow a **pixel-art visual style inspired by cozy and nostalgic video games**. The use of pixelated shapes, warm colors, and simple forms creates a friendly and approachable identity that matches the overall purpose of the application. Instead of presenting screen-time management as something restrictive or punitive, the visual identity aims to make the experience feel positive, playful, and inviting.
+
+The logo and app icon share the same visual language and color palette used throughout the application. Warm brown, orange, cream, and green tones reinforce the cozy atmosphere and create a connection with the Hearth and the virtual environment. The pixel-art treatment also helps differentiate BreakLoop from traditional productivity or screen-time management applications, giving it a more recognizable and memorable identity.
+
+The app icon is designed to remain recognizable even at a small size by focusing on a simple central symbol and avoiding unnecessary details. This allows the icon to work both as the application's launcher icon and as part of the overall brand identity.
+
  
 ### 2.4 UI Prototype
 <img alt="imagen" src="https://github.com/user-attachments/assets/8f371016-87b7-4435-b93e-4c287714d3f4" />
