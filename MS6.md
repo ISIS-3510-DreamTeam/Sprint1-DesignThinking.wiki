@@ -84,6 +84,17 @@ The state of the pet can also represent the user's progress and interaction with
 The pets also support the social component of the application. Users can have a visual representation of their progress when interacting with friends, allowing achievements and development to become part of the social experience. In this way, the pet connects several parts of BreakLoop: focus, progression, personalization, and social motivation.
 
 #### 3. Navigation Icons
+**Navigation Icon Design**
+
+<p align="center">
+  <img width="700" alt="BreakLoop Navigation Icon Design" src="https://github.com/user-attachments/assets/3e64d7b1-1365-443a-9c09-9dcf74312ae2" />
+</p>
+
+** Selected and Inactive States**
+
+<p align="center">
+  <img width="700" alt="BreakLoop Selected and Inactive Navigation States" src="https://github.com/user-attachments/assets/9de2a95b-f327-4134-8b52-f0ff18f09ca4" />
+</p>
 
 BreakLoop uses a set of simplified pixel-art icons for its main navigation. The icons were designed around recognizable visual metaphors so users can quickly understand the purpose of each section. The navigation contains five main areas: Hearth, Focus, Stats, Offline, and Friends, each representing an important part of the BreakLoop experience.
 
@@ -94,6 +105,9 @@ BreakLoop uses a set of simplified pixel-art icons for its main navigation. The 
 - **FRIENDS** — represented by a group of people. This section supports social interaction, challenges, and accountability between users.
 
 The selected navigation item is given greater visual detail and emphasis, while inactive icons remain simpler. For example, when the user is in the Focus section, the hourglass becomes more detailed while the remaining icons maintain a simpler appearance. This creates a clear visual hierarchy and allows users to immediately recognize which section they are currently viewing.
+
+
+
 
 #### 4. Consistency and Accessibility
 
