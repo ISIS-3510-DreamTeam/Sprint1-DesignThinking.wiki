@@ -27,13 +27,10 @@ The solution also addresses an important aspect of excessive phone use: what use
 *Present the selected colour palette (swatches/image) and explain the rationale behind it: what each colour represents, why it fits the product's tone (e.g., calm, motivating, non-punitive), and any accessibility considerations (contrast, colour blindness, etc.).*
  
 ![Colour Palette](PENDING-IMAGE-LINK)
+ ### 2.2 Fonts
+
  
-### 2.2 Fonts
- 
- 
-*Present the selected typography (primary/secondary fonts, weights, use cases) and explain why these fonts were chosen (legibility, tone, consistency with the brand).*
- 
-For BreakLoop, two typefaces were selected to balance the app's playful, pixel-art identity with everyday readability.
+For BreakLoop, two fonts were selected to balance the app's playful, pixel-art identity with everyday readability.
 
 #### Primary font: Space Mono.
 
