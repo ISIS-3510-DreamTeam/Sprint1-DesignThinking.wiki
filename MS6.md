@@ -126,8 +126,18 @@ The app is organized through a persistent bottom navigation bar with five main s
  
 ### 2.5 Navigational Patterns
  
+We have decided to incorporate a number of navigation patterns that should both encourage navigation and improve readability.
+BreakLoop uses a combination of bottom tab navigation, hierarchical navigation, modal flows, and immersive full-screen flows. We selected these patterns to make the main features easily accessible, but also prioritized clarity and helping the user navigate our menus.
+Bottom Tab Navigation is used as the primary navigation pattern. The five main sections are Hearth, Focus, Stats, Offline, and Friends. These sections correspond to the application's main functionalities and are what we believe should be easily accessible, these are: maintaining motivation through the virtual environment, starting focus sessions, monitoring progress, finding alternative offline activities and participating in challenges.
+Hierarchical Navigation is used within individual sections when users need to access more detailed information. For example, users can navigate from Hearth to their virtual pet, achievements, or streak details. This aims to keep our app clean and readable, keeping only the most relevant component visible and accessible.
+Modal Flows are used for short interactions with the user, usually small menus or brief pop-ups. The Challenge functionality is a great example; when users attempt to access a distracting application, they are presented with a challenge before continuing. This creates intentional friction, hopefully discouraging users from opening restricted apps, without requiring users to navigate away from their current context.
+Full-Screen Focus Flows are used during active focus sessions. Once a session starts, secondary navigation is minimized so users can concentrate on their task without being encouraged to explore other features of the application. At the end of the session, users return to a summary screen where they can see their progress and rewards. These patterns should help the user detach themselves from their phone during the study session.
+These patterns prioritize quick access and encouraging intentional interactions, which are particularly important for university students who may interact with BreakLoop briefly throughout the day. The navigation also reinforces the application's main goal of helping users make more intentional decisions about their phone use rather than simply restricting access.
+
+
 
 <img alt="navbar" src="https://github.com/user-attachments/assets/2f23ce36-8b22-4b7d-9673-875ea47edf60" />
+
 
 <img alt="navigation drawio" src="https://github.com/user-attachments/assets/8457727c-1238-4a58-9e7d-12ff90d3c636" />
 
