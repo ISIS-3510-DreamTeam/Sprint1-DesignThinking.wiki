@@ -54,11 +54,20 @@ For body text and secondary information, Plus Jakarta Sans was selected for its 
 ### 2.3 Icons and Images
 #### 1. App Icon and Logo
 
-BreakLoop's app icon and logo follow a **pixel-art visual style inspired by cozy and nostalgic video games**. The use of pixelated shapes, warm colors, and simple forms creates a friendly and approachable identity that matches the overall purpose of the application. Instead of presenting screen-time management as something restrictive or punitive, the visual identity aims to make the experience feel positive, playful, and inviting.
+BreakLoop's app icon and logo follow a pixel-art visual style inspired by cozy and nostalgic video games. The use of pixelated shapes, warm colors, and simple forms creates a friendly and approachable identity that matches the overall purpose of the application. Instead of presenting screen-time management as something restrictive or punitive, the visual identity aims to make the experience feel positive, playful, and inviting.
 
 The logo and app icon share the same visual language and color palette used throughout the application. Warm brown, orange, cream, and green tones reinforce the cozy atmosphere and create a connection with the Hearth and the virtual environment. The pixel-art treatment also helps differentiate BreakLoop from traditional productivity or screen-time management applications, giving it a more recognizable and memorable identity.
 
 The app icon is designed to remain recognizable even at a small size by focusing on a simple central symbol and avoiding unnecessary details. This allows the icon to work both as the application's launcher icon and as part of the overall brand identity.
+
+#### 2. Virtual Mascots
+
+The virtual pets use the same cozy pixel-art style as the rest of the application to maintain visual consistency. Their appearance is intentionally friendly and expressive, helping create a more personal experience and making the application feel less like a conventional productivity tool. The pats act as visual companions throughout the user's focus journey rather than simply functioning as decorative elements.
+
+The state of the pet can also represent the user's progress and interaction with BreakLoop. As users complete focus sessions, maintain streaks, and develop healthier phone use habits, the pet can change and grow alongside their progress. This provides users with a visual representation of their achievements that is easier to understand at a glance than numbers alone.
+
+The pets also support the social component of the application. Users can have a visual representation of their progress when interacting with friends, allowing achievements and development to become part of the social experience. In this way, the pet connects several parts of BreakLoop: focus, progression, personalization, and social motivation.
+
 
  
 ### 2.4 UI Prototype
