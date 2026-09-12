@@ -86,7 +86,7 @@ All icons and illustrations in BreakLoop follow a shared pixel-art visual langua
 
 Accessibility and recognizability were also considered when designing the icon system. The icons use familiar visual metaphors and are accompanied by text labels, so users do not have to rely exclusively on interpreting an image. Additionally, the selected navigation state is communicated through more than color alone: the selected icon becomes more visually detailed and prominent. This helps users identify their current location within the application and makes the navigation system easier to understand for a wider range of users.
 
-The limited color palette also contributes to a consistent visual hierarchy. Dark brown tones are primarily used for outlines and contrast, while warm orange and cream tones provide emphasis and highlight interactive or important elements. Green accents are used mainly for nature-related elements and the virtual environment. This creates a recognizable visual system that can be maintained across the different screens of BreakLoop.
+The limited color palette also contributes to a consistent visual hierarchy. Dark brown tones are primarily used for outlines and contrast, while warm orange and cream tones provide emphasis and highlight interactive or important elements. Finally, green accents are used mainly for progress. This creates a recognizable visual system that can be maintained across the different screens of BreakLoop.
  
 ### 2.4 UI Prototype
 <img alt="imagen" src="https://github.com/user-attachments/assets/8f371016-87b7-4435-b93e-4c287714d3f4" />
