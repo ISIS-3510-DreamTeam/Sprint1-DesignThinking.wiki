@@ -72,6 +72,10 @@ The app icon is designed to remain recognizable even at a small size by focusing
 
 #### 2. Virtual Mascots
 
+<p align="center">
+  <img width="500" alt="BreakLoop Virtual Mascots" src="https://github.com/user-attachments/assets/631e3670-4cf5-4fa9-892f-6d6ac76b525f" />
+</p>
+
 The virtual pets use the same cozy pixel-art style as the rest of the application to maintain visual consistency. Their appearance is intentionally friendly and expressive, helping create a more personal experience and making the application feel less like a conventional productivity tool. The pats act as visual companions throughout the user's focus journey rather than simply functioning as decorative elements.
 
 The state of the pet can also represent the user's progress and interaction with BreakLoop. As users complete focus sessions, maintain streaks, and develop healthier phone use habits, the pet can change and grow alongside their progress. This provides users with a visual representation of their achievements that is easier to understand at a glance than numbers alone.
