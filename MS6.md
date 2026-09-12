@@ -90,7 +90,7 @@ The pets also support the social component of the application. Users can have a 
   <img width="700" alt="BreakLoop Navigation Icon Design" src="https://github.com/user-attachments/assets/3e64d7b1-1365-443a-9c09-9dcf74312ae2" />
 </p>
 
-** Selected and Inactive States**
+**Selected and Inactive States**
 
 <p align="center">
   <img width="700" alt="BreakLoop Selected and Inactive Navigation States" src="https://github.com/user-attachments/assets/9de2a95b-f327-4134-8b52-f0ff18f09ca4" />
