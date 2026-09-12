@@ -44,8 +44,8 @@ The solution also addresses an important aspect of excessive phone use: what use
 <img alt="imagen" src="https://github.com/user-attachments/assets/8f371016-87b7-4435-b93e-4c287714d3f4" />
 
  
-*Present the UI prototype (screens/flows) and a link to the interactive prototype (e.g., Figma).*
-
+*UI prototype (screens)*
+The app is organized through a persistent bottom navigation bar with five main sections—Hearth, Focus, Stats, Offline, and Friends—allowing students to quickly access the core features. The Hearth screen acts as the main dashboard, while Focus provides a dedicated flow for setting and completing focus sessions, Stats visualizes progress and screen-time habits, Offline recommends alternative activities, and Friends introduces social accountability through shared challenges. Across the interface, clear visual hierarchy, consistent buttons and cards, large touch targets, and differentiated active/inactive icons support recognizability, accessibility, and low cognitive load, while the detailed pixel-art elements reinforce the app's motivating game-like experience.
  
 [UI Prototype Link](https://stitch.withgoogle.com/preview/14798065886923370683?node-id=a7c02a38224e4da1bfa3edfc14ae4e61)
  
