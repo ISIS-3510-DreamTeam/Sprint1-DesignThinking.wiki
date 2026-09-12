@@ -41,8 +41,18 @@ Used for titles, headers, and key numerical indicators, Space Mono was chosen fo
 * *Bold*: Is used for screen titles and section headers (e.g., "Home", "Focus Mode", "Stats").
 * *Regular/Medium* : Is used for high-visibility numerical data the app wants to emphasize, such as the streak counter, the Pomodoro timer, and point totals, reinforcing their "game HUD" feel.
 
+<img alt="image" src="https://github.com/user-attachments/assets/450f8c7d-8d67-41b3-a182-8b9bd9a25c1e" />
 
-![Typography](PENDING-IMAGE-LINK)
+
+#### Secondary font: Plus Jakarta Sans.
+
+For body text and secondary information, Plus Jakarta Sans was selected for its clean, geometric shapes. It is easier on the eyes over longer reading sessions than a monospaced font would be, while its clear, well-defined letterforms still align with the minimal, structured feel established by the primary typeface. This makes it well suited for conveying secondary content without breaking away from the brand's visual language.
+
+* *Medium*: Is used for subheadings, button labels, and card titles (e.g., friend names in the social screen, activity names in offline recommendations).
+* *Regular*: Is used for body copy, descriptions, and supporting text, such as challenge instructions, stat breakdowns, and settings labels.
+
+<img alt="image" src="https://github.com/user-attachments/assets/ff031621-b389-4eaf-86c2-2a75b4974ed8" />
+
  
 ### 2.3 Icons and Images
  
