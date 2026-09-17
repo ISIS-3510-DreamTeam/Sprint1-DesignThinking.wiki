@@ -1,19 +1,11 @@
 ## Problem
 
-University students are increasingly aware of the amount of time they spend on their phones, but knowing that they use their devices excessively does not necessarily make it easier to change their habits.
-
-Existing solutions, such as built-in screen-time limits and notification restrictions, can often be bypassed. Additionally, boredom, unstructured time, social interaction, and the fear of missing out can encourage users to return to their phones.
-
-Therefore, the main challenge is not simply reducing phone usage, but helping users make more intentional decisions about when and why they use their devices.
+University students often spend excessive amounts of time on their phones, particularly on distracting applications. Although they are aware of their screen-time habits and may use existing tools such as app limits or blocking features, these strategies are often easy to bypass and difficult to maintain over time. Interviews also identified boredom and unstructured time as important triggers for excessive phone use, making it difficult for students to consistently reduce their screen time while still needing their phones for studying, communication, and entertainment.
 
 ---
 
 ## Solution
-
-BreakLoop is an adaptive digital-wellbeing application that combines **gamification, personalized goals, challenges, focus modes, and offline activity recommendations**.
-
-Instead of only informing users that they have spent too much time on their phones, BreakLoop encourages them to actively make a decision before returning to distracting applications.
-
+We propose an adaptive mobile application that helps university students develop greater control over their screen time by combining gamification, personalized goals, intentional access to distracting applications, focus sessions, and offline activity recommendations. Users can track their application usage, complete challenges before accessing selected distracting apps, participate in Pomodoro or focus sessions, and receive personalized offline activities based on their interests. Through features such as a virtual pet, points, streaks, and achievements, the solution aims to provide motivation while helping users replace unstructured screen use with more intentional behaviors.
 
 ---
 ## Members
