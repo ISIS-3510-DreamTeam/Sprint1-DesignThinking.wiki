@@ -16,7 +16,7 @@ Instead of only informing users that they have spent too much time on their phon
 
 
 ---
-## Integrantes
+## Members
 - **Laura Muñoz**
 - **Sara González**
 - **Hernán Ramírez**
