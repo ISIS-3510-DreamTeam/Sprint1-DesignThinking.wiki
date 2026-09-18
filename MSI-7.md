@@ -49,51 +49,51 @@
 
 #### View 1 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/74d2b8b0-59ec-43b9-963c-5ffe25faaba7" />
 
 #### View 2 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/e658287c-dae5-41a8-9eb6-0dbd0a7782f7" />
 
 #### View 3 - [Name]
 
-[Insert screenshot]
+<img  alt="imagen" src="https://github.com/user-attachments/assets/735ec357-c069-4527-baf5-bdeef61071ea" />
 
 #### View 4 - [Name]
+<img alt="imagen" src="https://github.com/user-attachments/assets/e6f7a92a-c94b-47b7-accc-c1314c339a03" />
 
-[Insert screenshot]
 
 #### View 5 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/786d2bfd-a010-4735-9be8-8ef617168251" />
 
 #### View 6 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/56a92d78-9d24-4bab-813b-9fb1134ec597" />
 
 #### View 7 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/748fbe19-8405-4f6b-affe-d7c4f7a861fc" />
 
 #### View 8 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/61fe3ee4-01b8-4db3-b3b5-b4270e6d755c" />
 
 #### View 9 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/5a750e2a-6be6-42c3-bc44-c023123e38c6" />
 
 #### View 10 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/936217e9-6e81-4f6f-acc0-f8b6930aa376" />
 
 #### View 11 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/41de3f41-26f4-4cfe-98cd-ccf49fbbfe4e" />
 
 #### View 12 - [Name]
 
-[Insert screenshot]
+<img alt="imagen" src="https://github.com/user-attachments/assets/c16aa4b1-ea49-4a8d-babd-10d3b16dd2c8" />
 
 ---
 
