@@ -72,60 +72,61 @@
 ---
 
 ## 2. Prototype
-
 ### 2.1 Prototype Overview
 
-[Brief description of the BreakLoop prototype and its main user flows.]
+The BreakLoop prototype presents the main interactions and features of the application, focusing on helping users reduce excessive screen time through intentional phone use, focus sessions, gamification, personalized progress tracking, offline activities, and social accountability.
+
+The prototype includes 12 views that represent the main navigation paths and interactions available to the user, from the main dashboard to focus sessions, personal progress, offline activities, and social challenges.
 
 ### 2.2 Prototype Views
 
-#### View 1 - [Homepage]
+#### View 1 - Homepage
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/74d2b8b0-59ec-43b9-963c-5ffe25faaba7" />
+<img alt="Homepage" src="https://github.com/user-attachments/assets/74d2b8b0-59ec-43b9-963c-5ffe25faaba7" />
 
-#### View 2 - [Name]
+#### View 2 - Sprout Pet & Cabin
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/e658287c-dae5-41a8-9eb6-0dbd0a7782f7" />
+<img alt="Sprout Pet and Cabin" src="https://github.com/user-attachments/assets/e658287c-dae5-41a8-9eb6-0dbd0a7782f7" />
 
-#### View 3 - [Name]
+#### View 3 - Focus Session Setup
 
-<img  alt="imagen" src="https://github.com/user-attachments/assets/735ec357-c069-4527-baf5-bdeef61071ea" />
+<img alt="Focus Session Setup" src="https://github.com/user-attachments/assets/735ec357-c069-4527-baf5-bdeef61071ea" />
 
-#### View 4 - [Name]
-<img alt="imagen" src="https://github.com/user-attachments/assets/e6f7a92a-c94b-47b7-accc-c1314c339a03" />
+#### View 4 - Active Focus Session
 
+<img alt="Active Focus Session" src="https://github.com/user-attachments/assets/e6f7a92a-c94b-47b7-accc-c1314c339a03" />
 
-#### View 5 - [Name]
+#### View 5 - Focus Session Summary
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/786d2bfd-a010-4735-9be8-8ef617168251" />
+<img alt="Focus Session Summary" src="https://github.com/user-attachments/assets/786d2bfd-a010-4735-9be8-8ef617168251" />
 
-#### View 6 - [Name]
+#### View 6 - Badges & Milestones
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/56a92d78-9d24-4bab-813b-9fb1134ec597" />
+<img alt="Badges and Milestones" src="https://github.com/user-attachments/assets/56a92d78-9d24-4bab-813b-9fb1134ec597" />
 
-#### View 7 - [Name]
+#### View 7 - Progress & Statistics
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/748fbe19-8405-4f6b-affe-d7c4f7a861fc" />
+<img alt="Progress and Statistics" src="https://github.com/user-attachments/assets/748fbe19-8405-4f6b-affe-d7c4f7a861fc" />
 
-#### View 8 - [Name]
+#### View 8 - Detailed Statistics
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/61fe3ee4-01b8-4db3-b3b5-b4270e6d755c" />
+<img alt="Detailed Statistics" src="https://github.com/user-attachments/assets/61fe3ee4-01b8-4db3-b3b5-b4270e6d755c" />
 
-#### View 9 - [Name]
+#### View 9 - Offline Activities
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/5a750e2a-6be6-42c3-bc44-c023123e38c6" />
+<img alt="Offline Activities" src="https://github.com/user-attachments/assets/5a750e2a-6be6-42c3-bc44-c023123e38c6" />
 
-#### View 10 - [Name]
+#### View 10 - Activity Details
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/936217e9-6e81-4f6f-acc0-f8b6930aa376" />
+<img alt="Activity Details" src="https://github.com/user-attachments/assets/936217e9-6e81-4f6f-acc0-f8b6930aa376" />
 
-#### View 11 - [Name]
+#### View 11 - Friends & Goals
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/41de3f41-26f4-4cfe-98cd-ccf49fbbfe4e" />
+<img alt="Friends and Goals" src="https://github.com/user-attachments/assets/41de3f41-26f4-4cfe-98cd-ccf49fbbfe4e" />
 
-#### View 12 - [Name]
+#### View 12 - Group Quest
 
-<img alt="imagen" src="https://github.com/user-attachments/assets/c16aa4b1-ea49-4a8d-babd-10d3b16dd2c8" />
+<img alt="Group Quest" src="https://github.com/user-attachments/assets/c16aa4b1-ea49-4a8d-babd-10d3b16dd2c8" />
 
 ---
 
