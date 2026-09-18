@@ -47,7 +47,7 @@
 
 ### 2.2 Prototype Views
 
-#### View 1 - [Name]
+#### View 1 - [Homepage]
 
 <img alt="imagen" src="https://github.com/user-attachments/assets/74d2b8b0-59ec-43b9-963c-5ffe25faaba7" />
 
