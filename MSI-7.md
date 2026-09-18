@@ -39,20 +39,36 @@
 
 ### 1.2 CAS Features
 
-**How do CAS features help generate value?**
 
-[Describe how the CAS features generate value for BreakLoop and its users.]
+### 1. Context-Aware Offline Activity Recommendations
 
-- **CAS Feature 1:** [Name]
-  - **Data used:** [Data]
-  - **How it works:** [Description]
-  - **Value generated:** [Value]
+- **Context used:** User interests, available time, time of day, and potentially location.
+- **How it works:** BreakLoop considers the user's current context to recommend non-technology-related activities that are appropriate for the moment. For example, the application can suggest a short activity when the user has free time and may be likely to return to a distracting application.
+- **Value generated:** Users receive relevant alternatives to phone use instead of generic recommendations. By adapting suggestions to the user's situation, BreakLoop can help address boredom and unstructured time and make it easier to choose an offline activity.
 
-- **CAS Feature 2:** [Name]
-  - **Data used:** [Data]
-  - **How it works:** [Description]
-  - **Value generated:** [Value]
+### 2. Context-Aware Wind-Down Mode
 
+- **Context used:** Time of day, user's configured bedtime, and current phone usage.
+- **How it works:** BreakLoop activates Wind-Down Mode according to the user's scheduled bedtime. Shortly before the configured time, the application can remind the user and then reduce stimulating interactions by lowering screen brightness and minimizing unnecessary notifications.
+- **Value generated:** The feature adapts to the user's daily routine and helps reduce late-night phone interaction without requiring the user to manually activate the intervention every night.
+
+### 3. Context-Aware Focus Mode
+
+- **Context used:** User's selected activity, scheduled focus period, and distracting applications.
+- **How it works:** When the user starts a study or work session, BreakLoop adapts the phone environment to support concentration by limiting access to selected distracting applications and managing non-priority notifications.
+- **Value generated:** Users can maintain access to information and communication that they need while reducing distractions during periods when sustained attention is important.
+
+### 4. Context-Aware Application Challenges
+
+- **Context used:** Current application being accessed, user's usage limit, and recent attempts to bypass the limit.
+- **How it works:** When a user reaches the configured limit for a flagged application, BreakLoop introduces a challenge before granting access. The intervention can become more demanding when the user repeatedly attempts to bypass the limit within the same day.
+- **Value generated:** The system responds to the user's current behavior instead of applying the same intervention every time. This creates a more intentional decision point before accessing distracting applications.
+
+### 5. Context-Aware Screen-Time Interventions
+
+- **Context used:** Screen-time behavior, application usage patterns, phone-checking behavior, and user routine.
+- **How it works:** BreakLoop analyzes the user's behavior and determines when an intervention may be appropriate. Depending on the detected usage pattern or routine, the application can activate interventions such as grayscale mode or additional restrictions.
+- **Value generated:** Users receive interventions that are adapted to their individual habits and circumstances rather than receiving identical restrictions regardless of their behavior.
 ---
 
 ## 2. Prototype
