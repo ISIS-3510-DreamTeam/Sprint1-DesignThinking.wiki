@@ -1,24 +1,40 @@
 ### 1.1 Smart Features
 
-**How do smart features help generate value?**
+### 1. Phone Usage Tracking
 
-[Describe how BreakLoop's smart features use user/device data to provide personalized interventions, recommendations, or insights.]
+- **Data used:** Individual application usage and screen-time data.
+- **How it works:** BreakLoop tracks the time users spend on individual applications and identifies which applications contribute most to their total screen time.
+- **Value generated:** Users can understand which applications are consuming most of their time and become more aware of their specific usage patterns. This information can also support personalized interventions.
 
-- **Smart Feature 1:** [Name]
-  - **Data used:** [Data]
-  - **How it works:** [Description]
-  - **Value generated:** [Value]
+### 2. Phone-Checking Detection
 
-- **Smart Feature 2:** [Name]
-  - **Data used:** [Data]
-  - **How it works:** [Description]
-  - **Value generated:** [Value]
+- **Data used:** Accelerometer data and phone-checking events.
+- **How it works:** The application uses the device's accelerometer to detect how frequently the user picks up or checks their phone.
+- **Value generated:** Users can identify habitual phone-checking behavior that may not be reflected by total screen-time measurements, helping them become more aware of automatic checking patterns.
 
-- **Smart Feature 3:** [Name]
-  - **Data used:** [Data]
-  - **How it works:** [Description]
-  - **Value generated:** [Value]
+### 3. Adaptive Interventions
 
+- **Data used:** Application usage patterns, screen-time behavior, phone-checking behavior, and user routines.
+- **How it works:** BreakLoop analyzes the user's usage patterns and can adapt interventions according to their behavior, such as activating grayscale mode or applying additional restrictions when excessive or habitual use is detected.
+- **Value generated:** The app provides more personalized support instead of applying the same restriction to every user. This helps users maintain intentional control over their phone use according to their individual needs and behaviors.
+
+### 4. Personalized Offline Activity Recommendations
+
+- **Data used:** User interests, available time, and potentially location or context.
+- **How it works:** When the system identifies situations in which the user may be likely to return to distracting applications, it can suggest non-technology-related activities that match their interests and context.
+- **Value generated:** Users receive concrete alternatives to phone use, helping address boredom and unstructured time rather than simply telling them to reduce screen time.
+
+### 5. Adaptive Challenge Difficulty
+
+- **Data used:** User interactions with unlock challenges and previous challenge outcomes.
+- **How it works:** The difficulty or length of the challenge can increase when the user repeatedly bypasses an application limit within the same day.
+- **Value generated:** The intervention can provide an appropriate level of friction before accessing distracting applications, making access more intentional rather than relying on a single easily dismissed warning.
+
+### 6. Personalized Screen-Time Goals
+
+- **Data used:** Previous screen-time behavior and user-defined goals.
+- **How it works:** The application uses the user's previous usage to establish or adjust gradual screen-time goals.
+- **Value generated:** Users can work toward realistic reductions based on their own behavior instead of relying only on generic limits.
 ---
 
 ### 1.2 CAS Features
