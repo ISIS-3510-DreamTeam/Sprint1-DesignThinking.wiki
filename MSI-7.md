@@ -82,15 +82,43 @@ The prototype includes 12 views that represent the main navigation paths and int
 
 #### View 1 - Homepage
 
-<img alt="Homepage" src="https://github.com/user-attachments/assets/74d2b8b0-59ec-43b9-963c-5ffe25faaba7" />
+<img width="290" height="616" alt="View 1" src="https://github.com/user-attachments/assets/3a37fe45-3da4-42e0-96ed-d8c3927892e3" />
+
+This view serves as the app's main dashboard, giving the user an at-a-glance summary of their daily screen-time progress and quick access to the two most important actions: starting a focus session and checking on their virtual pet.
+
+**Parts:**
+- **Top status bar:** Shield Test shortcut and current streak counter (in days).
+- **Screen-time summary card:** today's screen time, percentage change vs. goal, remaining daily allowance, and a "Hearth Vitality" progress bar reflecting overall habit health.
+- **Cabin/pet preview panel:** illustrated scene of the pet and its environment, current level, elapsed session timer, and a link to full Cabin details.
+- **XP progress bar:** shows progress toward the pet's next evolution stage.
+- **Primary CTA button:** starts a default-length focus sprint directly from the dashboard.
+- **Secondary shortcut cards:** links to "Cabin & Pet" and "Badges" (achievement count).
+
 
 #### View 2 - Sprout Pet & Cabin
 
-<img alt="Sprout Pet and Cabin" src="https://github.com/user-attachments/assets/e658287c-dae5-41a8-9eb6-0dbd0a7782f7" />
+<img width="290" height="616" alt="View 2" src="https://github.com/user-attachments/assets/69b91742-4293-4a1b-89bb-90bae94b89cd" />
+
+This view lets the user check in on their virtual pet, see how their behavior is affecting it, and unlock cosmetic rewards for the pet's environment, reinforcing the gamification loop tied to healthy phone habits.
+
+**Parts:**
+- **Pet display card:** pet illustration, name, a short line explaining what "feeds" the pet (avoided distractions and completed focus sessions), and its current mood state.
+- **Cabin decor unlock list:** items the user can unlock for their cabin, each showing lock/unlock status and, if locked, the XP needed to unlock it.
+- **Primary action button:** lets the user manually interact with the pet to earn XP.
 
 #### View 3 - Focus Session Setup
 
-<img alt="Focus Session Setup" src="https://github.com/user-attachments/assets/735ec357-c069-4527-baf5-bdeef61071ea" />
+<img width="290" height="616" alt="View 3" src="https://github.com/user-attachments/assets/dcaf4310-c026-41be-a8bb-3815ab4d8b72" />
+
+This view lets the user configure and launch a focus session, combining session parameters, an optional intention-setting field, ambience customization, and the app-blocking mechanism into a single setup flow.
+
+**Parts:**
+- **Intro card:** prompts the user to begin configuring a session.
+- **Session length selector:** preset duration options plus a custom option.
+- **Focus goal field (optional):** free-text input for the user to state what they intend to work on.
+- **Soundscape selector:** ambient sound options to accompany the session.
+- **App Shield toggle:** shows that the unlock-challenge mechanism is active for flagged apps, with an on/off switch.
+- **Primary CTA button:** starts the configured focus session.
 
 #### View 4 - Active Focus Session
 
