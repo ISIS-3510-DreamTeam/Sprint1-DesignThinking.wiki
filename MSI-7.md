@@ -122,7 +122,8 @@ This view lets the user configure and launch a focus session, combining session 
 
 #### View 4 - Active Focus Session
 
-<img alt="Active Focus Session" src="https://github.com/user-attachments/assets/e6f7a92a-c94b-47b7-accc-c1314c339a03" />
+
+<img width="290" height="616" alt="View 4" src="https://github.com/user-attachments/assets/889ab389-e429-422c-8aa9-aa20d4181337" />
 
 This view serves as the distraction-free timer for a running focus session, letting the user track the time remaining and end the session early if needed.
 
@@ -139,7 +140,7 @@ No bottom navigation is shown, so the user stays inside the session.
 
 #### View 5 - Focus Session Summary
 
-<img alt="Focus Session Summary" src="https://github.com/user-attachments/assets/786d2bfd-a010-4735-9be8-8ef617168251" />
+<img width="290" height="616" alt="View 5" src="https://github.com/user-attachments/assets/9ce99b1c-d808-44a2-a4ae-3f602c693290" />
 
 This view serves as the post-session summary, confirming that a focus sprint was completed and showing what it earned, with options to return to the dashboard or start another session.
 
@@ -154,7 +155,7 @@ This view serves as the post-session summary, confirming that a focus sprint was
 
 #### View 6 - Badges & Milestones
 
-<img alt="Badges and Milestones" src="https://github.com/user-attachments/assets/56a92d78-9d24-4bab-813b-9fb1134ec597" />
+<img width="290" height="616" alt="View 6" src="https://github.com/user-attachments/assets/c9464948-78b8-4ba9-952d-95f7f3dc7855" />
 
 This view serves as the achievements gallery, letting the user see which badges they have unlocked and which are still in progress.
 
@@ -168,7 +169,7 @@ This view serves as the achievements gallery, letting the user see which badges 
 
 #### View 7 - Progress & Statistics
 
-<img alt="Progress and Statistics" src="https://github.com/user-attachments/assets/748fbe19-8405-4f6b-affe-d7c4f7a861fc" />
+<img width="290" height="616" alt="View 7" src="https://github.com/user-attachments/assets/d45f07d5-82e9-4eca-a960-699067838563" />
 
 This view serves as the app's analytics overview, showing how the user's screen-time habits compare to their baseline and which distracting apps they have reduced, with a link to more detailed statistics.
 
@@ -183,7 +184,7 @@ This view serves as the app's analytics overview, showing how the user's screen-
 
 #### View 8 - Detailed Statistics
 
-<img alt="Detailed Statistics" src="https://github.com/user-attachments/assets/61fe3ee4-01b8-4db3-b3b5-b4270e6d755c" />
+<img width="290" height="616" alt="View 8" src="https://github.com/user-attachments/assets/c5636ff3-d40a-45cd-b804-0a45c0064e3d" />
 
 This view serves as the drill-down for the Stats screen, letting the user see how intentional their phone use is and how often they pick up their device.
 
@@ -198,7 +199,7 @@ Bottom navigation bar: the five main tabs, with Stats highlighted.
 
 #### View 9 - Offline Activities
 
-<img alt="Offline Activities" src="https://github.com/user-attachments/assets/5a750e2a-6be6-42c3-bc44-c023123e38c6" />
+<img width="290" height="616" alt="View 9" src="https://github.com/user-attachments/assets/aba8dcff-9805-456e-a084-4ea3c26bdecb" />
 
 This view serves as the app's library of screen-free alternatives, letting the user browse offline activities by category and pick one to do instead of reaching for the phone.
 
@@ -212,7 +213,7 @@ This view serves as the app's library of screen-free alternatives, letting the u
 
 #### View 10 - Activity Details
 
-<img alt="Activity Details" src="https://github.com/user-attachments/assets/936217e9-6e81-4f6f-acc0-f8b6930aa376" />
+<img width="290" height="616" alt="View 10" src="https://github.com/user-attachments/assets/d67c1022-0d94-4036-82b5-4073be5a365d" />
 
 This view serves as the detail page for a single offline activity, letting the user see what it involves and what it earns, then start and log it.
 
@@ -228,7 +229,7 @@ This view serves as the detail page for a single offline activity, letting the u
 
 #### View 11 - Friends & Goals
 
-<img alt="Friends and Goals" src="https://github.com/user-attachments/assets/41de3f41-26f4-4cfe-98cd-ccf49fbbfe4e" />
+<img width="290" height="616" alt="View 11" src="https://github.com/user-attachments/assets/b9f737e3-8f80-4713-92ae-67e5640bb6cf" />
 
 This view serves as the app's social hub, letting the user see how their friends are doing, encourage them, and follow the shared campus quest, all framed as supportive rather than competitive.
 
@@ -243,7 +244,7 @@ This view serves as the app's social hub, letting the user see how their friends
 
 #### View 12 - Group Quest
 
-<img alt="Group Quest" src="https://github.com/user-attachments/assets/c16aa4b1-ea49-4a8d-babd-10d3b16dd2c8" />
+<img width="290" height="616" alt="View 12" src="https://github.com/user-attachments/assets/15e8a800-9197-42fd-b1af-b2a819215602" />
 
 This view serves as the detail page for the shared cohort challenge, letting the user check the group's progress and send encouragement to the other participants.
 
