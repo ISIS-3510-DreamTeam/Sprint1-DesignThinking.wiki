@@ -123,18 +123,58 @@ This view lets the user configure and launch a focus session, combining session 
 #### View 4 - Active Focus Session
 
 <img alt="Active Focus Session" src="https://github.com/user-attachments/assets/e6f7a92a-c94b-47b7-accc-c1314c339a03" />
+This view serves as the distraction-free timer for a running focus session, letting the user track the time remaining and end the session early if needed.
+
+Parts:
+
+Top bar: screen title ("Focus Sprint") and a "Do Not Disturb" badge indicating notifications are silenced during the session.
+Session card: hourglass illustration labeled "Mindful Focus" as the visual anchor for the session.
+Countdown timer: time remaining in the sprint (mm:ss).
+Target chip: the task the user chose to work on ("Study Economics Reading").
+Progress bar: how much of the sprint has elapsed.
+"End Session Early" button: stops the sprint and logs the Hearth vitality earned so far, as explained by the helper text beneath it.
+No bottom navigation is shown, so the user stays inside the session.
 
 #### View 5 - Focus Session Summary
 
 <img alt="Focus Session Summary" src="https://github.com/user-attachments/assets/786d2bfd-a010-4735-9be8-8ef617168251" />
+This view serves as the post-session summary, confirming that a focus sprint was completed and showing what it earned, with options to return to the dashboard or start another session.
+
+Parts:
+
+Top status bar: Shield Test shortcut and current streak counter.
+Completion banner: "Focus Complete!" message confirming the user stayed focused without loops.
+Results grid: four stat cards showing Focus Duration (with % on target), XP Earned (and the level it was added to), Conscious Streak (days, plus days saved), and Hearth Vitality (gain and new total).
+Primary CTA: "Return to Hearth" sends the user back to the main dashboard.
+Secondary button: "Start Another Session" begins a new sprint.
+Bottom navigation bar: Hearth, Focus, Stats, Offline, and Friends tabs, with Focus highlighted.
 
 #### View 6 - Badges & Milestones
 
 <img alt="Badges and Milestones" src="https://github.com/user-attachments/assets/56a92d78-9d24-4bab-813b-9fb1134ec597" />
+This view serves as the achievements gallery, letting the user see which badges they have unlocked and which are still in progress.
+
+Parts:
+
+Top status bar: Shield Test shortcut, streak counter, and "Achievements" section label.
+Back button: returns to the previous screen.
+Screen title: "Badges & Milestones."
+Badge grid: each card shows an icon, the badge name, its unlock condition, and a status tag. First Pause, 7-Day Fire, and Offline Monk are marked "Unlocked", while Grand Hearth (reach Level 10 Hearth) is greyed out and marked "In Progress."
+Bottom navigation bar: the five main tabs.
 
 #### View 7 - Progress & Statistics
 
 <img alt="Progress and Statistics" src="https://github.com/user-attachments/assets/748fbe19-8405-4f6b-affe-d7c4f7a861fc" />
+This view serves as the app's analytics overview, showing how the user's screen-time habits compare to their baseline and which distracting apps they have reduced, with a link to more detailed statistics.
+
+Parts:
+
+Top status bar: Shield Test shortcut and streak counter.
+Header: "Your Progress" title, a subtitle describing mindful reduction metrics vs. baseline, and a "Deep Stats →" link to detailed analytics.
+Metric cards: four summary cards showing Today's Screen Time (with % change vs. last week), Focus Minutes (with completed sprint count), Current Streak (days under the daily target), and Best Streak Record (days left to beat it).
+Weekly Screen Rhythm: bar chart of daily screen time from Monday to Sunday against the daily goal, with a summary line of the weekly average and number of target breaches.
+Tamed Distraction Loops: list of the specific apps (Instagram, TikTok) with the time saved on each today.
+Bottom navigation bar: the five main tabs, with Stats highlighted.
 
 #### View 8 - Detailed Statistics
 
