@@ -126,14 +126,15 @@ This view lets the user configure and launch a focus session, combining session 
 
 This view serves as the distraction-free timer for a running focus session, letting the user track the time remaining and end the session early if needed.
 
-Parts:
+**Parts:**
 
-Top bar: screen title ("Focus Sprint") and a "Do Not Disturb" badge indicating notifications are silenced during the session.
-Session card: hourglass illustration labeled "Mindful Focus" as the visual anchor for the session.
-Countdown timer: time remaining in the sprint (mm:ss).
-Target chip: the task the user chose to work on ("Study Economics Reading").
-Progress bar: how much of the sprint has elapsed.
-"End Session Early" button: stops the sprint and logs the Hearth vitality earned so far, as explained by the helper text beneath it.
+- **Top bar:** screen title ("Focus Sprint") and a "Do Not Disturb" badge indicating notifications are silenced during the session.
+- **Session card:** hourglass illustration labeled "Mindful Focus" as the visual indicator for the session.
+- **Countdown timer:** time remaining in the session (mm:ss).
+- **Target chip:** the task the user chose to work on ("Study Economics Reading").
+- **Progress bar:** how much of the session has elapsed.
+- **"End Session Early" button:** stops the sprint and logs the Hearth vitality earned so far, as explained by the helper text beneath it.
+
 No bottom navigation is shown, so the user stays inside the session.
 
 #### View 5 - Focus Session Summary
@@ -142,14 +143,14 @@ No bottom navigation is shown, so the user stays inside the session.
 
 This view serves as the post-session summary, confirming that a focus sprint was completed and showing what it earned, with options to return to the dashboard or start another session.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and current streak counter.
-Completion banner: "Focus Complete!" message confirming the user stayed focused without loops.
-Results grid: four stat cards showing Focus Duration (with % on target), XP Earned (and the level it was added to), Conscious Streak (days, plus days saved), and Hearth Vitality (gain and new total).
-Primary CTA: "Return to Hearth" sends the user back to the main dashboard.
-Secondary button: "Start Another Session" begins a new sprint.
-Bottom navigation bar: Hearth, Focus, Stats, Offline, and Friends tabs, with Focus highlighted.
+- **Top status bar:** Shield Test shortcut and current streak counter.
+- **Completion banner:** "Focus Complete!" message confirming the user stayed focused without loops.
+- **Results grid:** four stat cards showing Focus Duration (with % on target), XP Earned (and the level it was added to), Conscious Streak (days, plus days saved), and Hearth Vitality (gain and new total).
+- **Primary CTA:** "Return to Hearth" sends the user back to the main dashboard.
+- **Secondary button:** "Start Another Session" begins a new sprint.
+- **Bottom navigation bar:** Hearth, Focus, Stats, Offline, and Friends tabs, with Focus highlighted.
 
 #### View 6 - Badges & Milestones
 
@@ -157,13 +158,13 @@ Bottom navigation bar: Hearth, Focus, Stats, Offline, and Friends tabs, with Foc
 
 This view serves as the achievements gallery, letting the user see which badges they have unlocked and which are still in progress.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut, streak counter, and "Achievements" section label.
-Back button: returns to the previous screen.
-Screen title: "Badges & Milestones."
-Badge grid: each card shows an icon, the badge name, its unlock condition, and a status tag. First Pause, 7-Day Fire, and Offline Monk are marked "Unlocked", while Grand Hearth (reach Level 10 Hearth) is greyed out and marked "In Progress."
-Bottom navigation bar: the five main tabs.
+- **Top status bar:** Shield Test shortcut, streak counter, and "Achievements" section label.
+- **Back button:** returns to the previous screen.
+- **Screen title:** "Badges & Milestones."
+- **Badge grid:** each card shows an icon, the badge name, its unlock condition, and a status tag. First Pause, 7-Day Fire, and Offline Monk are marked "Unlocked", while Grand Hearth (reach Level 10 Hearth) is greyed out and marked "In Progress."
+- **Bottom navigation bar:** the five main tabs.
 
 #### View 7 - Progress & Statistics
 
@@ -171,14 +172,14 @@ Bottom navigation bar: the five main tabs.
 
 This view serves as the app's analytics overview, showing how the user's screen-time habits compare to their baseline and which distracting apps they have reduced, with a link to more detailed statistics.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and streak counter.
-Header: "Your Progress" title, a subtitle describing mindful reduction metrics vs. baseline, and a "Deep Stats →" link to detailed analytics.
-Metric cards: four summary cards showing Today's Screen Time (with % change vs. last week), Focus Minutes (with completed sprint count), Current Streak (days under the daily target), and Best Streak Record (days left to beat it).
-Weekly Screen Rhythm: bar chart of daily screen time from Monday to Sunday against the daily goal, with a summary line of the weekly average and number of target breaches.
-Tamed Distraction Loops: list of the specific apps (Instagram, TikTok) with the time saved on each today.
-Bottom navigation bar: the five main tabs, with Stats highlighted.
+- **Top status bar:** Shield Test shortcut and streak counter.
+- **Header:** "Your Progress" title, a subtitle describing mindful reduction metrics vs. baseline, and a "Deep Stats →" link to detailed analytics.
+- **Metric cards:** four summary cards showing Today's Screen Time (with % change vs. last week), Focus Minutes (with completed sprint count), Current Streak (days under the daily target), and Best Streak Record (days left to beat it).
+- **Weekly Screen Rhythm:** bar chart of daily screen time from Monday to Sunday against the daily goal, with a summary line of the weekly average and number of target breaches.
+- **Tamed Distraction Loops:** list of the specific apps (Instagram, TikTok) with the time saved on each today.
+- **Bottom navigation bar:** the five main tabs, with Stats highlighted.
 
 #### View 8 - Detailed Statistics
 
@@ -186,13 +187,13 @@ Bottom navigation bar: the five main tabs, with Stats highlighted.
 
 This view serves as the drill-down for the Stats screen, letting the user see how intentional their phone use is and how often they pick up their device.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and streak counter, with a "Deep Stats" section label.
-Back button: returns to the Stats overview.
-Screen title: "Detailed Statistics."
-Mindful Unlock Intentionality card: circular gauge with the percentage of intentional unlocks (84%), plus the share that were impulsive reflex pick-ups (16%).
-Daily Pickup Count card: total pickups today (42), the difference vs. baseline (-18), and the average interval between phone checks (28 minutes).
+- **Top status bar:** Shield Test shortcut and streak counter, with a "Deep Stats" section label.
+- **Back button:** returns to the Stats overview.
+- **Screen title:** "Detailed Statistics."
+- **Mindful Unlock Intentionality card:** circular gauge with the percentage of intentional unlocks (84%), plus the share that were impulsive reflex pick-ups (16%).
+- **Daily Pickup Count card:** total pickups today (42), the difference vs. baseline (-18), and the average interval between phone checks (28 minutes).
 Bottom navigation bar: the five main tabs, with Stats highlighted.
 
 #### View 9 - Offline Activities
@@ -201,13 +202,13 @@ Bottom navigation bar: the five main tabs, with Stats highlighted.
 
 This view serves as the app's library of screen-free alternatives, letting the user browse offline activities by category and pick one to do instead of reaching for the phone.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and streak counter, with an "Offline" section label.
-Header card: "What will you do offline?" prompt with a subtitle about breaking the screen reflex through tangible alternatives.
-Category filter chips: All, Move, Create, Relax, and Socialize, to narrow the list by activity type.
-Activity list: each card shows an icon, title, category and short hint, suggested duration, and XP reward (e.g., "Take a 10 min walk," 10 min, +15 XP). Tapping a card opens its detail view.
-Bottom navigation bar: the five main tabs, with Offline highlighted.
+- **Top status bar:** Shield Test shortcut and streak counter, with an "Offline" section label.
+- **Header card:** "What will you do offline?" prompt with a subtitle about breaking the screen reflex through tangible alternatives.
+- **Category filter chips:** All, Move, Create, Relax, and Socialize, to narrow the list by activity type.
+- **Activity list:** each card shows an icon, title, category and short hint, suggested duration, and XP reward (e.g., "Take a 10 min walk," 10 min, +15 XP). Tapping a card opens its detail view.
+- **Bottom navigation bar:** the five main tabs, with Offline highlighted.
 
 #### View 10 - Activity Details
 
@@ -215,15 +216,15 @@ Bottom navigation bar: the five main tabs, with Offline highlighted.
 
 This view serves as the detail page for a single offline activity, letting the user see what it involves and what it earns, then start and log it.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and streak counter, with an "Activity" section label.
-Back button: returns to the Offline list.
-Screen title: "Activity Detail."
-Activity card: icon, activity name ("Take a 10 min walk"), category tag ("Move"), and a short prompt describing how to do it.
-Info cards: Recommended Time (10 min) and Hearth Reward (+15 XP).
-Primary CTA: "Start & Log Activity" begins the activity and records it for the XP reward.
-Bottom navigation bar: the five main tabs, with Offline highlighted.
+- **Top status bar:** Shield Test shortcut and streak counter, with an "Activity" section label.
+- **Back button:** returns to the Offline list.
+- **Screen title:** "Activity Detail."
+- **Activity card:** icon, activity name ("Take a 10 min walk"), category tag ("Move"), and a short prompt describing how to do it.
+- **Info cards:** Recommended Time (10 min) and Hearth Reward (+15 XP).
+- **Primary CTA:** "Start & Log Activity" begins the activity and records it for the XP reward.
+- **Bottom navigation bar:** the five main tabs, with Offline highlighted.
 
 #### View 11 - Friends & Goals
 
@@ -231,14 +232,14 @@ Bottom navigation bar: the five main tabs, with Offline highlighted.
 
 This view serves as the app's social hub, letting the user see how their friends are doing, encourage them, and follow the shared campus quest, all framed as supportive rather than competitive.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and streak counter.
-Header: "Friends & Cabins" title, a subtitle about supportive, non-punitive accountability, and a "Group Quest →" link to the full quest.
-Active Campus Quest card: quest name ("Campus Hearth: -20% Screen Time Goal"), current day (Day 5/7), number of participating buddies, and a progress bar.
-Buddies Around the Hearth: list of friends, each with an avatar, name, current status (e.g., "Focusing (10m left)"), streak in days, and a "Nudge" button to send encouragement.
-Mindful Hours Shared: leaderboard ranking the user and friends by total mindful hours, labeled "Encouragement, not race."
-Bottom navigation bar: the five main tabs, with Friends highlighted.
+- **Top status bar:** Shield Test shortcut and streak counter.
+- **Header:** "Friends & Cabins" title, a subtitle about supportive, non-punitive accountability, and a "Group Quest →" link to the full quest.
+- **Active Campus Quest card:** quest name ("Campus Hearth: -20% Screen Time Goal"), current day (Day 5/7), number of participating buddies, and a progress bar.
+- **Buddies Around the Hearth:** list of friends, each with an avatar, name, current status (e.g., "Focusing (10m left)"), streak in days, and a "Nudge" button to send encouragement.
+- **Mindful Hours Shared:** leaderboard ranking the user and friends by total mindful hours, labeled "Encouragement, not race."
+- **Bottom navigation bar:** the five main tabs, with Friends highlighted.
 
 #### View 12 - Group Quest
 
@@ -246,13 +247,13 @@ Bottom navigation bar: the five main tabs, with Friends highlighted.
 
 This view serves as the detail page for the shared cohort challenge, letting the user check the group's progress and send encouragement to the other participants.
 
-Parts:
+**Parts:**
 
-Top status bar: Shield Test shortcut and streak counter, with a "Group Quest" section label.
-Back button: returns to the Friends screen.
-Screen title: "Campus Hearth Quest."
-Group Focus Goal card: the challenge ("Keep screen time under 4h daily for 7 days"), an explanation of the reward (a new lantern in the shared study cabin for each successful day), and a Cohort Progress bar with the completion percentage.
-Primary CTA: "Send Warmth & Cheer to Cohort" sends an encouragement to the whole group.
-Bottom navigation bar: the five main tabs, with Friends highlighted.
+- **Top status bar:** Shield Test shortcut and streak counter, with a "Group Quest" section label.
+- **Back button:** returns to the Friends screen.
+- **Screen title:** "Campus Hearth Quest."
+- **Group Focus Goal card:** the challenge ("Keep screen time under 4h daily for 7 days"), an explanation of the reward (a new lantern in the shared study cabin for each successful day), and a Cohort Progress bar with the completion percentage.
+- **Primary CTA:** "Send Warmth & Cheer to Cohort" sends an encouragement to the whole group.
+- **Bottom navigation bar:** the five main tabs, with Friends highlighted.
 
 
