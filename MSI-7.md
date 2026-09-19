@@ -123,6 +123,7 @@ This view lets the user configure and launch a focus session, combining session 
 #### View 4 - Active Focus Session
 
 <img alt="Active Focus Session" src="https://github.com/user-attachments/assets/e6f7a92a-c94b-47b7-accc-c1314c339a03" />
+
 This view serves as the distraction-free timer for a running focus session, letting the user track the time remaining and end the session early if needed.
 
 Parts:
@@ -138,6 +139,7 @@ No bottom navigation is shown, so the user stays inside the session.
 #### View 5 - Focus Session Summary
 
 <img alt="Focus Session Summary" src="https://github.com/user-attachments/assets/786d2bfd-a010-4735-9be8-8ef617168251" />
+
 This view serves as the post-session summary, confirming that a focus sprint was completed and showing what it earned, with options to return to the dashboard or start another session.
 
 Parts:
@@ -152,6 +154,7 @@ Bottom navigation bar: Hearth, Focus, Stats, Offline, and Friends tabs, with Foc
 #### View 6 - Badges & Milestones
 
 <img alt="Badges and Milestones" src="https://github.com/user-attachments/assets/56a92d78-9d24-4bab-813b-9fb1134ec597" />
+
 This view serves as the achievements gallery, letting the user see which badges they have unlocked and which are still in progress.
 
 Parts:
@@ -165,6 +168,7 @@ Bottom navigation bar: the five main tabs.
 #### View 7 - Progress & Statistics
 
 <img alt="Progress and Statistics" src="https://github.com/user-attachments/assets/748fbe19-8405-4f6b-affe-d7c4f7a861fc" />
+
 This view serves as the app's analytics overview, showing how the user's screen-time habits compare to their baseline and which distracting apps they have reduced, with a link to more detailed statistics.
 
 Parts:
@@ -180,21 +184,75 @@ Bottom navigation bar: the five main tabs, with Stats highlighted.
 
 <img alt="Detailed Statistics" src="https://github.com/user-attachments/assets/61fe3ee4-01b8-4db3-b3b5-b4270e6d755c" />
 
+This view serves as the drill-down for the Stats screen, letting the user see how intentional their phone use is and how often they pick up their device.
+
+Parts:
+
+Top status bar: Shield Test shortcut and streak counter, with a "Deep Stats" section label.
+Back button: returns to the Stats overview.
+Screen title: "Detailed Statistics."
+Mindful Unlock Intentionality card: circular gauge with the percentage of intentional unlocks (84%), plus the share that were impulsive reflex pick-ups (16%).
+Daily Pickup Count card: total pickups today (42), the difference vs. baseline (-18), and the average interval between phone checks (28 minutes).
+Bottom navigation bar: the five main tabs, with Stats highlighted.
+
 #### View 9 - Offline Activities
 
 <img alt="Offline Activities" src="https://github.com/user-attachments/assets/5a750e2a-6be6-42c3-bc44-c023123e38c6" />
+
+This view serves as the app's library of screen-free alternatives, letting the user browse offline activities by category and pick one to do instead of reaching for the phone.
+
+Parts:
+
+Top status bar: Shield Test shortcut and streak counter, with an "Offline" section label.
+Header card: "What will you do offline?" prompt with a subtitle about breaking the screen reflex through tangible alternatives.
+Category filter chips: All, Move, Create, Relax, and Socialize, to narrow the list by activity type.
+Activity list: each card shows an icon, title, category and short hint, suggested duration, and XP reward (e.g., "Take a 10 min walk," 10 min, +15 XP). Tapping a card opens its detail view.
+Bottom navigation bar: the five main tabs, with Offline highlighted.
 
 #### View 10 - Activity Details
 
 <img alt="Activity Details" src="https://github.com/user-attachments/assets/936217e9-6e81-4f6f-acc0-f8b6930aa376" />
 
+This view serves as the detail page for a single offline activity, letting the user see what it involves and what it earns, then start and log it.
+
+Parts:
+
+Top status bar: Shield Test shortcut and streak counter, with an "Activity" section label.
+Back button: returns to the Offline list.
+Screen title: "Activity Detail."
+Activity card: icon, activity name ("Take a 10 min walk"), category tag ("Move"), and a short prompt describing how to do it.
+Info cards: Recommended Time (10 min) and Hearth Reward (+15 XP).
+Primary CTA: "Start & Log Activity" begins the activity and records it for the XP reward.
+Bottom navigation bar: the five main tabs, with Offline highlighted.
+
 #### View 11 - Friends & Goals
 
 <img alt="Friends and Goals" src="https://github.com/user-attachments/assets/41de3f41-26f4-4cfe-98cd-ccf49fbbfe4e" />
+
+This view serves as the app's social hub, letting the user see how their friends are doing, encourage them, and follow the shared campus quest, all framed as supportive rather than competitive.
+
+Parts:
+
+Top status bar: Shield Test shortcut and streak counter.
+Header: "Friends & Cabins" title, a subtitle about supportive, non-punitive accountability, and a "Group Quest →" link to the full quest.
+Active Campus Quest card: quest name ("Campus Hearth: -20% Screen Time Goal"), current day (Day 5/7), number of participating buddies, and a progress bar.
+Buddies Around the Hearth: list of friends, each with an avatar, name, current status (e.g., "Focusing (10m left)"), streak in days, and a "Nudge" button to send encouragement.
+Mindful Hours Shared: leaderboard ranking the user and friends by total mindful hours, labeled "Encouragement, not race."
+Bottom navigation bar: the five main tabs, with Friends highlighted.
 
 #### View 12 - Group Quest
 
 <img alt="Group Quest" src="https://github.com/user-attachments/assets/c16aa4b1-ea49-4a8d-babd-10d3b16dd2c8" />
 
+This view serves as the detail page for the shared cohort challenge, letting the user check the group's progress and send encouragement to the other participants.
+
+Parts:
+
+Top status bar: Shield Test shortcut and streak counter, with a "Group Quest" section label.
+Back button: returns to the Friends screen.
+Screen title: "Campus Hearth Quest."
+Group Focus Goal card: the challenge ("Keep screen time under 4h daily for 7 days"), an explanation of the reward (a new lantern in the shared study cabin for each successful day), and a Cohort Progress bar with the completion percentage.
+Primary CTA: "Send Warmth & Cheer to Cohort" sends an encouragement to the whole group.
+Bottom navigation bar: the five main tabs, with Friends highlighted.
 
 
