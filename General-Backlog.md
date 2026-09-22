@@ -1,18 +1,4 @@
-# BreakLoop · General Product Backlog
-
-> **Apps:** Kotlin (Jetpack Compose M3) and Flutter, built by two sub-teams of 3 members each
-> **Backend:** Firebase (Auth, Cloud Firestore, Cloud Messaging, Crashlytics, Analytics, Remote Config) + Open-Meteo weather API
-> **Current sprint:** [Sprint 2 Backlog](Sprint-2-Backlog) · [Sprint 2 report](Sprint-2)
-
-This backlog contains every item needed to take BreakLoop from an empty repository to two complete, releasable apps. It covers:
-
-- the 12 prototype views, plus the screens they imply but do not show (authentication, onboarding, permissions, settings, challenge overlay);
-- the shared backend and analytics pipeline;
-- the architecture and design work;
-- the business questions from Sprint 1;
-- the quality work needed to satisfy the quality scenarios.
-
----
+# BreakLoop General Product Backlog
 
 ## How to read this backlog
 
