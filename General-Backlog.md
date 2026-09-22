@@ -11,7 +11,6 @@
 | **Kotlin / Flutter** | When each app implements the item: **S2** Sprint 2 (current) · **S3** Sprint 3 · **Later** · **—** not planned |
 | **Plan** | Used for shared items (backend, analytics, architecture, BQs), which are built once for both apps. |
 
-> **Flutter planning:** the Flutter column mirrors the Kotlin plan by default. The Flutter team should adjust it to match their own [Sprint 2 Backlog](Sprint-2-Backlog).
 
 ---
 
