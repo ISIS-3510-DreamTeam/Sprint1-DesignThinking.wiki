@@ -8,3 +8,4 @@
 ### Sprint 2
 * [MSI 6](MSI-6)
 * [MSI 7](MSI-7)
+* [Sprint 2](Sprint-2)
