@@ -2,8 +2,37 @@
 
 ## 1. Sprint 2 Overview
 
-Brief description of the objective of Sprint 2 and the main functionalities implemented in BreakLoop.
+[Brief description of the objective of Sprint 2 and the main functionalities implemented in BreakLoop on each platform.]
 
+### 1.1 Backlogs
+
+- **[Product Backlog](Product-Backlog):** all work needed to complete BreakLoop, across all sprints.
+- **[Sprint 2 Backlog](Sprint-2-Backlog):** items committed for this sprint, with owners and acceptance criteria.
+- **[GitHub Project board]([link]):** each backlog item is tracked as an issue under the *Sprint 2* milestone.
+
+### 1.2 Team and Platforms
+
+| Member | Platform |
+|---|---|
+| [Name] | Kotlin |
+| [Name] | Kotlin |
+| [Name] | Kotlin |
+| [Name] | Flutter |
+| [Name] | Flutter |
+| [Name] | Flutter |
+
+### 1.3 Individual Responsibility Matrix
+
+<!-- Each member must appear with exactly one BQ, at least one architectural pattern, one design pattern, and at least one view. -->
+
+| Member | Platform | BQ (§2) | Architectural pattern (§6) | Design pattern (§7) | View(s) (§9) | Functionality (§3) |
+|---|---|---|---|---|---|---|
+| [Name] | Kotlin | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
+| [Name] | Kotlin | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
+| [Name] | Kotlin | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
+| [Name] | Flutter | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
+| [Name] | Flutter | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
+| [Name] | Flutter | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
 
 ---
 
@@ -11,22 +40,24 @@ Brief description of the objective of Sprint 2 and the main functionalities impl
 
 ### 2.1 Implemented Business Questions
 
-| BQ | Type | Business Question | Responsible | Rationale |
-|---|---|---|---|---|
-| BQ1 | Type 1 | [Business Question] | [Name] | [Why this BQ was selected] |
-| BQ2 | Type 2 | [Business Question] | [Name] | [Why this BQ was selected] |
-| BQ3 | Type 3 | [Business Question] | [Name] | [Why this BQ was selected] |
-| BQ4 | Type 4 | [Business Question] | [Name] | [Why this BQ was selected] |
-| BQ5 | Type * | [Business Question] | [Name] | [Why this BQ was selected] |
-| BQ6 | [Type] | [Business Question] | [Name] | [Why this BQ was selected] |
+<!-- Use the Sprint 1 IDs (BQ1–BQ14). Every BQ must come from the Sprint 1 list. One BQ per member. -->
+
+| BQ (Sprint 1 ID) | Type | Business Question | Platform | Responsible | Rationale |
+|---|---|---|---|---|---|
+| [BQ#] | [Type] | [Business Question] | Kotlin | [Name] | [Why this BQ was selected] |
+| [BQ#] | [Type] | [Business Question] | Kotlin | [Name] | [Why this BQ was selected] |
+| [BQ#] | [Type] | [Business Question] | Kotlin | [Name] | [Why this BQ was selected] |
+| [BQ#] | [Type] | [Business Question] | Flutter | [Name] | [Why this BQ was selected] |
+| [BQ#] | [Type] | [Business Question] | Flutter | [Name] | [Why this BQ was selected] |
+| [BQ#] | [Type] | [Business Question] | Flutter | [Name] | [Why this BQ was selected] |
 
 ### 2.2 BQ Changes from Sprint 1
 
-[Describe any changes made to the Business Questions after Sprint 1 feedback.]
+[Describe any wording or scope changes made to the BQs after Sprint 1 feedback. The implemented BQs must still be from the Sprint 1 list.]
 
 | BQ | Change | Reason |
 |---|---|---|
-| [BQ] | [What changed] | [Why it changed] |
+| [BQ#] | [What changed] | [Why it changed] |
 
 ---
 
@@ -34,75 +65,198 @@ Brief description of the objective of Sprint 2 and the main functionalities impl
 
 ### 3.1 Functionalities Overview
 
-| Functionality | Description | Responsible |
-|---|---|---|
-| User Authentication | [Description] | [Name] |
-| Focus Mode | [Description] | [Name] |
-| Pomodoro | [Description] | [Name] |
-| Virtual Pet | [Description] | [Name] |
-| Screen-Time Tracking | [Description] | [Name] |
-| Check Counter | [Description] | [Name] |
-| Offline Activities | [Description] | [Name] |
-| Challenge Gate | [Description] | [Name] |
-| [Functionality] | [Description] | [Name] |
+<!-- Only include functionalities implemented this sprint. -->
+
+#### Kotlin
+
+| Functionality | Requirement covered | Description | Backlog IDs | Responsible |
+|---|---|---|---|---|
+| User Authentication | e. Authentication | [Description] | AUTH-01 – AUTH-05, BE-05 | [Name] |
+| Phone-Checking Detection | a. Sensor | [Description] | TRK-04 – TRK-06, TRK-08, STA-05 | [Name] |
+| Screen-Time Reduction Progress | b. Type 2 BQ | [Description] | TRK-01 – TRK-03, STA-02 – STA-04, STA-07 | [Name] |
+| Context-Aware Offline Activity Recommendations | c. Context-aware | [Description] | OFF-01 – OFF-07, BE-08, BE-10 | [Name] |
+| Personalized Adaptive Screen-Time Goals | d. Smart feature | [Description] | GOAL-01 – GOAL-05, ONB-06, STA-01 | [Name] |
+| Progress Cloud Sync | f. External service / backend | [Description] | BE-06, BE-07, BE-12 | [Name] |
+| [Functionality] | — | [Description] | [IDs] | [Name] |
+
+#### Flutter
+
+| Functionality | Requirement covered | Description | Backlog IDs | Responsible |
+|---|---|---|---|---|
+| [Functionality] | e. Authentication | [Description] | [IDs] | [Name] |
+| [Functionality] | a. Sensor | [Description] | [IDs] | [Name] |
+| [Functionality] | b. Type 2 BQ | [Description] | [IDs] | [Name] |
+| [Functionality] | c. Context-aware | [Description] | [IDs] | [Name] |
+| [Functionality] | d. Smart feature | [Description] | [IDs] | [Name] |
+| [Functionality] | f. External service / backend | [Description] | [IDs] | [Name] |
 
 ### 3.2 Phone Sensor Feature
 
-**Sensor used:** [Accelerometer / other]
+#### Kotlin
 
-**Functionality:** [Name]
+- **Functionality:** [Name]
+- **Sensor used:** [Accelerometer / other]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
-**Description:**
+**Description:** [Explain how the sensor is used and what functionality it supports.]
 
-[Explain how the phone sensor is used by BreakLoop and what functionality it supports.]
+**Justification:** [Explain why this functionality matters for the user, based on the problem, personas, or PAS hypotheses.]
+
+**Evidence:** ![Kotlin sensor feature](IMAGE_URL)
+
+#### Flutter
+
+- **Functionality:** [Name]
+- **Sensor used:** [Sensor]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
+
+**Description:** [Description]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Flutter sensor feature](IMAGE_URL)
 
 ### 3.3 Type 2 Business Question Feature
 
-**Business Question:** [BQ]
+#### Kotlin
 
-**Functionality:** [Name]
+- **Functionality:** [Name]
+- **Business Question:** [BQ# – text]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
-**Description:**
+**Description:** [Explain how the app gives the user information that directly answers the Type 2 BQ.]
 
-[Explain how the application provides information directly to the user to answer the Type 2 BQ.]
+**Justification:** [Justification]
+
+**Evidence:** ![Kotlin Type 2 BQ feature](IMAGE_URL)
+
+#### Flutter
+
+- **Functionality:** [Name]
+- **Business Question:** [BQ# – text]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
+
+**Description:** [Description]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Flutter Type 2 BQ feature](IMAGE_URL)
 
 ### 3.4 Context-Aware Feature
 
-**Feature:** [Name]
+#### Kotlin
 
-**Context considered:** [Time / location / usage / activity / routine / etc.]
+- **Functionality:** [Name]
+- **Context considered:** [Time / location / weather / usage / routine / etc.]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
-**Description:**
+**Description:** [Explain how the app adapts its behavior to the user's current context.]
 
-[Explain how the application adapts its behavior according to the user's current context.]
+**Justification:** [Justification]
+
+**Evidence:** ![Kotlin context-aware feature](IMAGE_URL)
+
+#### Flutter
+
+- **Functionality:** [Name]
+- **Context considered:** [Context]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
+
+**Description:** [Description]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Flutter context-aware feature](IMAGE_URL)
 
 ### 3.5 Smart Feature
 
-**Feature:** [Name]
+#### Kotlin
 
-**Data used:** [Data]
+- **Functionality:** [Name]
+- **Data used:** [Data]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
-**Description:**
+**Description:** [Explain how the feature uses data to adapt its behavior or personalize support.]
 
-[Explain how the feature uses data to adapt its behavior or provide personalized support.]
+**Justification:** [Explain why it counts as a smart feature and why it matters to the user.]
+
+**Evidence:** ![Kotlin smart feature](IMAGE_URL)
+
+#### Flutter
+
+- **Functionality:** [Name]
+- **Data used:** [Data]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
+
+**Description:** [Description]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Flutter smart feature](IMAGE_URL)
 
 ### 3.6 Authentication
 
-**Authentication method:** [Method / service]
+#### Kotlin
 
-**Description:**
+- **Authentication method:** [Method / service]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
-[Explain how users authenticate and access the application.]
+**Description:** [Explain how users sign up, sign in, stay signed in, and sign out.]
 
-### 3.7 External Service
+**Justification:** [Justification]
 
-**External service:** [Service name]
+**Evidence:** ![Kotlin authentication](IMAGE_URL)
 
-**Purpose:** [Purpose]
+#### Flutter
 
-**Description:**
+- **Authentication method:** [Method / service]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
-[Explain how the external service is integrated into BreakLoop.]
+**Description:** [Description]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Flutter authentication](IMAGE_URL)
+
+### 3.7 External Service and Backend Connection
+
+<!-- The requirement asks that at least one functionality other than authentication be connected to the backend. State it explicitly. -->
+
+#### Kotlin
+
+- **External service(s):** [Service name(s)]
+- **Backend-connected functionality (not authentication):** [Name]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
+
+**Description:** [Explain how the external service is integrated and what data is exchanged with the backend.]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Kotlin external service](IMAGE_URL)
+
+#### Flutter
+
+- **External service(s):** [Service name(s)]
+- **Backend-connected functionality (not authentication):** [Name]
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
+
+**Description:** [Description]
+
+**Justification:** [Justification]
+
+**Evidence:** ![Flutter external service](IMAGE_URL)
 
 ---
 
@@ -110,324 +264,417 @@ Brief description of the objective of Sprint 2 and the main functionalities impl
 
 ### 4.1 Analytics Architecture
 
-[Insert Analytics Pipeline Diagram]
+![Analytics Pipeline Diagram](IMAGE_URL)
 
-**Description:**
+- **Responsible:** [Name(s)]
 
-[Describe how data is generated, collected, processed, stored, and analyzed.]
+**Description:** [Describe how data is generated in both apps, then collected, processed, stored, and analyzed.]
+
+**Rationale:** [Explain why the pipeline was designed this way: chosen technologies, batch vs. real-time, where aggregation happens, and privacy decisions.]
 
 ### 4.2 Data Sources
 
-| Data Source | Data Collected | Purpose |
-|---|---|---|
-| Application Usage | [Data] | [Purpose] |
-| Phone Sensor | [Data] | [Purpose] |
-| Focus Sessions | [Data] | [Purpose] |
-| Offline Activities | [Data] | [Purpose] |
-| User Interactions | [Data] | [Purpose] |
+| Data Source | Platform(s) | Data Collected | Purpose (BQ) |
+|---|---|---|---|
+| Application Usage | [Kotlin / Flutter / Both] | [Data] | [Purpose / BQ#] |
+| Phone Sensor | [Platform] | [Data] | [Purpose / BQ#] |
+| Offline Activities | [Platform] | [Data] | [Purpose / BQ#] |
+| User Interactions (events) | [Platform] | [Data] | [Purpose / BQ#] |
+| Device Telemetry | [Platform] | [Data] | [Purpose / BQ#] |
+| [Source] | [Platform] | [Data] | [Purpose / BQ#] |
 
 ### 4.3 Data Processing
 
-[Describe the transformations, calculations, aggregation, or preprocessing applied to the collected data.]
+[Describe the transformations, calculations, aggregations, or preprocessing applied to the collected data, and where each step runs (on device, backend, or warehouse).]
 
 ### 4.4 Analytics Storage
 
-**Technology:** [Database / Data Warehouse / Storage]
+- **Technology:** [Database / data warehouse / storage]
 
-**Description:**
+**Description:** [Explain what data is stored and how it is organized (collections, tables, partitions).]
 
-[Explain what data is stored and how it is organized.]
+**Rationale:** [Explain why this storage was chosen.]
 
 ### 4.5 Business Question Implementation
 
-| BQ | Data Used | Analysis | Result |
-|---|---|---|---|
-| BQ1 | [Data] | [Analysis] | [Result / visualization] |
-| BQ2 | [Data] | [Analysis] | [Result / visualization] |
-| BQ3 | [Data] | [Analysis] | [Result / visualization] |
-| BQ4 | [Data] | [Analysis] | [Result / visualization] |
+<!-- One row per implemented BQ (6 rows). Individual points: each member explains their own row. -->
+
+| BQ | Platform | Responsible | Data Used | Analysis | Result / Visualization |
+|---|---|---|---|---|---|
+| [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
+| [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
+| [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
+| [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
+| [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
+| [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
+
+#### 4.5.1 [BQ#] – [Short title] ([Name])
+
+[Explain in detail how this BQ is answered: events, queries or calculations, and how the result is shown. Repeat this subsection for every BQ.]
 
 ---
 
 ## 5. Architectural Design
 
+<!-- Every diagram: Description + Rationale + Responsible. -->
+
 ### 5.1 Architecture Overview
 
-[Describe the overall architecture selected for BreakLoop.]
+![Architecture Diagram](IMAGE_URL)
 
-[Insert Architecture Diagram]
+- **Responsible:** [Name(s)]
 
-**Rationale:**
+**Description:** [Describe the overall system structure: Kotlin app, Flutter app, backend, database, analytics, external services.]
 
-[Explain why this architecture was selected and how it supports the requirements of the application.]
+**Rationale:** [Explain why this architecture was selected and how it supports the requirements and quality scenarios.]
 
-### 5.2 Components Diagram
+### 5.2 Components Diagrams
 
-[Insert Components Diagram]
+#### 5.2.1 Kotlin App Components
 
-**Description:**
+![Kotlin Components Diagram](IMAGE_URL)
 
-[Explain the main components and how they communicate.]
+- **Responsible:** [Name(s)]
 
-**Rationale:**
+**Description:** [Explain the main components and how they communicate.]
 
-[Explain why the components were organized this way.]
+**Rationale:** [Explain why the components were organized this way.]
+
+#### 5.2.2 Flutter App Components
+
+![Flutter Components Diagram](IMAGE_URL)
+
+- **Responsible:** [Name(s)]
+
+**Description:** [Description]
+
+**Rationale:** [Rationale]
+
+#### 5.2.3 Backend and Analytics Components
+
+![Backend Components Diagram](IMAGE_URL)
+
+- **Responsible:** [Name(s)]
+
+**Description:** [Description]
+
+**Rationale:** [Rationale]
 
 ### 5.3 Deployment Diagram
 
-[Insert Deployment Diagram]
+![Deployment Diagram](IMAGE_URL)
 
-**Description:**
+- **Responsible:** [Name(s)]
 
-[Explain where the application components are deployed and how the mobile application, backend, database, analytics system, and external services communicate.]
+**Description:** [Explain where each component is deployed and how the apps, backend, database, analytics system, and external services communicate (protocols, SDKs).]
 
-**Rationale:**
-
-[Explain the deployment decisions.]
+**Rationale:** [Explain the deployment decisions.]
 
 ### 5.4 Architecture Communication
 
 [Describe the main communication flows between frontend, backend, database, analytics pipeline, sensors, and external services.]
 
+#### 5.4.1 [Flow name, e.g. Sign-in and data restore]
+
+![Sequence Diagram](IMAGE_URL)
+
+- **Responsible:** [Name]
+
+**Description:** [Description]
+
+**Rationale:** [Rationale]
+
+#### 5.4.2 [Flow name, e.g. Usage tracking to analytics]
+
+![Sequence Diagram](IMAGE_URL)
+
+- **Responsible:** [Name]
+
+**Description:** [Description]
+
+**Rationale:** [Rationale]
+
 ---
 
 ## 6. Architectural Patterns
 
-### 6.1 Frontend Architectural Pattern
+<!-- Every member must contribute to implementing one architectural pattern. List all contributors per pattern. -->
 
-**Pattern:** [Pattern name]
+### 6.0 Summary
 
-**Responsible:** [Name]
+| Pattern | Layer | Platform | Contributors |
+|---|---|---|---|
+| [Pattern] | Frontend | Kotlin | [Names] |
+| [Pattern] | Frontend | Flutter | [Names] |
+| [Pattern] | Backend | Shared | [Names] |
+| [Pattern] | Analytics | Shared | [Names] |
 
-**Implementation:**
+### 6.1 Frontend Architectural Pattern – Kotlin
 
-[Explain how the pattern is implemented.]
+- **Pattern:** [Pattern name, e.g. MVVM]
+- **Contributors:** [Names and what each implemented]
 
-**Responsibility:**
+**Implementation:** [Explain how the pattern is implemented (packages, classes).]
 
-[Explain what responsibility this pattern provides in the architecture.]
+**Responsibility:** [Explain the responsibility this pattern has in the architecture.]
 
-**Rationale:**
+**Rationale:** [Explain why this pattern was selected.]
 
-[Explain why this pattern was selected.]
+### 6.2 Frontend Architectural Pattern – Flutter
 
-### 6.2 Backend Architectural Pattern
+- **Pattern:** [Pattern name, e.g. BLoC / Provider / MVVM]
+- **Contributors:** [Names and what each implemented]
 
-**Pattern:** [Pattern name]
+**Implementation:** [Implementation]
 
-**Responsible:** [Name]
+**Responsibility:** [Responsibility]
 
-**Implementation:**
+**Rationale:** [Rationale]
 
-[Explain how the pattern is implemented.]
+### 6.3 Backend Architectural Pattern
 
-**Responsibility:**
+- **Pattern:** [Pattern name]
+- **Contributors:** [Names and what each implemented]
 
-[Explain what responsibility this pattern provides in the architecture.]
+**Implementation:** [Implementation]
 
-**Rationale:**
+**Responsibility:** [Responsibility]
 
-[Explain why this pattern was selected.]
+**Rationale:** [Rationale]
 
-### 6.3 Analytics Architectural Pattern
+### 6.4 Analytics Architectural Pattern
 
-**Pattern:** [Pattern name]
+- **Pattern:** [Pattern name]
+- **Contributors:** [Names and what each implemented]
 
-**Responsible:** [Name]
+**Implementation:** [Implementation]
 
-**Implementation:**
+**Responsibility:** [Responsibility]
 
-[Explain how the pattern is implemented.]
-
-**Responsibility:**
-
-[Explain what responsibility this pattern provides in the architecture.]
-
-**Rationale:**
-
-[Explain why this pattern was selected.]
+**Rationale:** [Rationale]
 
 ---
 
 ## 7. Design Patterns
 
-### 7.1 [Design Pattern 1]
+<!-- One design pattern per member (6 total), each with a code snippet. -->
 
-**Pattern:** [Pattern name]
+### 7.0 Summary
 
-**Responsible:** [Name]
+| Pattern | Platform | Where it is used | Responsible |
+|---|---|---|---|
+| [Pattern] | Kotlin | [Class / module] | [Name] |
+| [Pattern] | Kotlin | [Class / module] | [Name] |
+| [Pattern] | Kotlin | [Class / module] | [Name] |
+| [Pattern] | Flutter | [Class / module] | [Name] |
+| [Pattern] | Flutter | [Class / module] | [Name] |
+| [Pattern] | Flutter | [Class / module] | [Name] |
 
-**Problem addressed:**
+### 7.1 [Design Pattern] – Kotlin
 
-[Describe the problem.]
+- **Pattern:** [Pattern name]
+- **Responsible:** [Name]
 
-**Implementation:**
+**Problem addressed:** [Describe the problem.]
 
-[Explain where and how the pattern is implemented.]
+**Implementation:** [Explain where and how the pattern is implemented.]
 
+```kotlin
+// [Code snippet]
+```
 
-Rationale:
+**Rationale:** [Explain why the pattern was selected.]
 
-[Explain why the pattern was selected.]
+### 7.2 [Design Pattern] – Kotlin
 
-7.2 [Design Pattern]
+- **Pattern:** [Pattern name]
+- **Responsible:** [Name]
 
-Responsible: [Name]
+**Problem addressed:** [Problem]
 
-Problem Addressed:
+**Implementation:** [Implementation]
 
-[Describe the problem.]
+```kotlin
+// [Code snippet]
+```
 
-Implementation:
+**Rationale:** [Rationale]
 
-[Describe how and where the pattern is implemented.]
+### 7.3 [Design Pattern] – Kotlin
 
-[Insert code snippet]
+- **Pattern:** [Pattern name]
+- **Responsible:** [Name]
 
-Rationale:
+**Problem addressed:** [Problem]
 
-[Explain why the pattern was selected.]
+**Implementation:** [Implementation]
 
-7.3 [Design Pattern]
+```kotlin
+// [Code snippet]
+```
 
-Responsible: [Name]
+**Rationale:** [Rationale]
 
-Problem Addressed:
+### 7.4 [Design Pattern] – Flutter
 
-[Describe the problem.]
+- **Pattern:** [Pattern name]
+- **Responsible:** [Name]
 
-Implementation:
+**Problem addressed:** [Problem]
 
-[Describe how and where the pattern is implemented.]
+**Implementation:** [Implementation]
 
-[Insert code snippet]
+```dart
+// [Code snippet]
+```
 
-Rationale:
+**Rationale:** [Rationale]
 
-[Explain why the pattern was selected.]
+### 7.5 [Design Pattern] – Flutter
+
+- **Pattern:** [Pattern name]
+- **Responsible:** [Name]
+
+**Problem addressed:** [Problem]
+
+**Implementation:** [Implementation]
+
+```dart
+// [Code snippet]
+```
+
+**Rationale:** [Rationale]
+
+### 7.6 [Design Pattern] – Flutter
+
+- **Pattern:** [Pattern name]
+- **Responsible:** [Name]
+
+**Problem addressed:** [Problem]
+
+**Implementation:** [Implementation]
+
+```dart
+// [Code snippet]
+```
+
+**Rationale:** [Rationale]
+
+---
 
 ## 8. Architectural Tactics
 
+<!-- Link each tactic to the Sprint 1 quality scenarios (Q1–Q12). -->
+
 ### 8.1 Performance
 
-**Tactic:** [Tactic]
+- **Tactic:** [Tactic]
+- **Quality scenario(s):** [Q#]
+- **Platform(s):** [Kotlin / Flutter / Backend]
+- **Responsible:** [Name(s)]
 
-**Implementation:**
+**Implementation:** [Describe how performance is addressed.]
 
-[Describe how performance is addressed.]
-
-**Rationale:**
-
-[Explain why this tactic was selected.]
+**Rationale:** [Explain why this tactic was selected.]
 
 ### 8.2 Scalability
 
-**Tactic:** [Tactic]
+- **Tactic:** [Tactic]
+- **Quality scenario(s):** [Q#]
+- **Platform(s):** [Platform]
+- **Responsible:** [Name(s)]
 
-**Implementation:**
+**Implementation:** [Implementation]
 
-[Describe how scalability is addressed.]
-
-**Rationale:**
-
-[Explain why this tactic was selected.]
+**Rationale:** [Rationale]
 
 ### 8.3 Security
 
-**Tactic:** [Tactic]
+- **Tactic:** [Tactic]
+- **Quality scenario(s):** [Q#]
+- **Platform(s):** [Platform]
+- **Responsible:** [Name(s)]
 
-**Implementation:**
+**Implementation:** [Describe how authentication, authorization, data protection, or other security concerns are addressed.]
 
-[Describe how authentication, authorization, data protection, or other security concerns are addressed.]
-
-**Rationale:**
-
-[Explain why this tactic was selected.]
+**Rationale:** [Rationale]
 
 ### 8.4 Reliability / Availability
 
-**Tactic:** [Tactic]
+- **Tactic:** [Tactic]
+- **Quality scenario(s):** [Q#]
+- **Platform(s):** [Platform]
+- **Responsible:** [Name(s)]
 
-**Implementation:**
+**Implementation:** [Describe how failures, connectivity problems, synchronization, or service interruptions are handled.]
 
-[Describe how failures, connectivity problems, synchronization, or service interruptions are handled.]
-
-**Rationale:**
-
-[Explain why this tactic was selected.]
+**Rationale:** [Rationale]
 
 ### 8.5 Privacy
 
-**Tactic:** [Tactic]
+- **Tactic:** [Tactic]
+- **Quality scenario(s):** [Q#]
+- **Platform(s):** [Platform]
+- **Responsible:** [Name(s)]
 
-**Implementation:**
+**Implementation:** [Describe how user data and sensitive usage information are protected.]
 
-[Describe how user data and sensitive usage information are protected.]
-
-**Rationale:**
-
-[Explain why this tactic was selected.]
+**Rationale:** [Rationale]
 
 ---
 
 ## 9. Implemented Views
 
+<!-- Only views actually coded this sprint. Each member is responsible for at least one view. Include views not in the prototype (Login, Sign-up, Onboarding) if implemented. -->
+
+### 9.1 Kotlin Views
+
 | View | Description | Responsible |
 |---|---|---|
-| Homepage | [Description] | [Name] |
-| Sprout Pet & Cabin | [Description] | [Name] |
-| Focus Session Setup | [Description] | [Name] |
-| Active Focus Session | [Description] | [Name] |
-| Focus Session Summary | [Description] | [Name] |
-| Badges & Milestones | [Description] | [Name] |
-| Progress & Statistics | [Description] | [Name] |
-| Detailed Statistics | [Description] | [Name] |
-| Offline Activities | [Description] | [Name] |
-| Activity Details | [Description] | [Name] |
-| Friends & Goals | [Description] | [Name] |
-| Group Quest | [Description] | [Name] |
+| [View] | [Description] | [Name] |
+| [View] | [Description] | [Name] |
+| [View] | [Description] | [Name] |
 
-### 9.1 [View Name]
+### 9.2 Flutter Views
+
+| View | Description | Responsible |
+|---|---|---|
+| [View] | [Description] | [Name] |
+| [View] | [Description] | [Name] |
+| [View] | [Description] | [Name] |
+
+### 9.3 [View Name] – [Platform]
 
 ![View Name](IMAGE_URL)
 
-**Description:**
+- **Responsible:** [Name]
+- **Functionalities supported:** [Links to §3]
 
-[Describe the view and its main interactions.]
+**Description:** [Describe the view and its main interactions.]
+
+**Justification:** [Explain the design decisions: layout, components, states (loading / empty / error), navigation, and changes from the prototype.]
+
+<!-- Repeat 9.3 for every implemented view. -->
 
 ---
 
-## 10. Architecture Implementation
+## 10. Technology Stack
 
-### 10.1 Frontend
+| Layer | Kotlin | Flutter | Shared |
+|---|---|---|---|
+| UI | [Technology] | [Technology] | — |
+| State management | [Technology] | [Technology] | — |
+| Local storage | [Technology] | [Technology] | — |
+| Networking | [Technology] | [Technology] | — |
+| Backend | — | — | [Technology] |
+| Database | — | — | [Technology] |
+| Analytics | [SDK] | [SDK] | [Warehouse / dashboard] |
 
-**Technology:** [Technology]
+### 10.1 External Services
 
-[Describe the frontend implementation.]
-
-### 10.2 Backend
-
-**Technology:** [Technology]
-
-[Describe the backend implementation.]
-
-### 10.3 Database
-
-**Technology:** [Technology]
-
-[Describe the database implementation.]
-
-### 10.4 Analytics
-
-**Technology:** [Technology]
-
-[Describe the analytics implementation.]
-
-### 10.5 External Services
-
-| Service | Purpose | Integration |
-|---|---|---|
-| [Service] | [Purpose] | [Integration] |
+| Service | Purpose | Platform(s) | Integration |
+|---|---|---|---|
+| [Service] | [Purpose] | [Platform] | [SDK / REST / etc.] |
 
 ---
 
@@ -435,7 +682,8 @@ Rationale:
 
 ### 11.1 Repositories
 
-- **Frontend:** [Repository link]
+- **Kotlin app:** [Repository link]
+- **Flutter app:** [Repository link]
 - **Backend:** [Repository link]
 - **Analytics:** [Repository link]
 
@@ -453,18 +701,18 @@ Rationale:
 
 ### 11.5 Issues and Milestones
 
-[Describe how Issues, Milestones, and the Project Board were used.]
+[Describe how issues (named with backlog IDs), the Sprint 2 milestone, and the project board were used.]
 
 ### 11.6 Team Contributions
 
-| Team Member | Contribution | Component |
-|---|---|---|
-| [Name] | [Contribution] | [Component] |
-| [Name] | [Contribution] | [Component] |
-| [Name] | [Contribution] | [Component] |
-| [Name] | [Contribution] | [Component] |
-| [Name] | [Contribution] | [Component] |
-| [Name] | [Contribution] | [Component] |
+| Team Member | Platform | Contribution | Component |
+|---|---|---|---|
+| [Name] | Kotlin | [Contribution] | [Component] |
+| [Name] | Kotlin | [Contribution] | [Component] |
+| [Name] | Kotlin | [Contribution] | [Component] |
+| [Name] | Flutter | [Contribution] | [Component] |
+| [Name] | Flutter | [Contribution] | [Component] |
+| [Name] | Flutter | [Contribution] | [Component] |
 
 ---
 
@@ -472,11 +720,14 @@ Rationale:
 
 ### 12.1 Testing Strategy
 
-[Describe the testing strategy.]
+[Describe the testing strategy for both apps, the backend, and analytics.]
 
 ### 12.2 Unit Tests
 
-[Describe the unit tests.]
+| Platform | Scope | Responsible |
+|---|---|---|
+| Kotlin | [Scope] | [Name] |
+| Flutter | [Scope] | [Name] |
 
 ### 12.3 Integration Tests
 
@@ -484,7 +735,7 @@ Rationale:
 
 ### 12.4 Analytics Validation
 
-[Describe how the BQs and analytics pipeline were validated.]
+[Describe how the BQs and the analytics pipeline were validated.]
 
 ### 12.5 Results
 
@@ -493,6 +744,8 @@ Rationale:
 ---
 
 ## 13. Ethics
+
+<!-- Keep only if Ethics is required for Sprint 2. It is not in the Sprint 2 grading list. -->
 
 ### 13.1 Ethical Considerations
 
