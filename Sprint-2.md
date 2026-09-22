@@ -266,8 +266,6 @@ Brief description of the objective of Sprint 2 and the main functionalities impl
 
 [Explain where and how the pattern is implemented.]
 
-```text
-[Insert code snippet]
 
 Rationale:
 
