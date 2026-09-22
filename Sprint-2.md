@@ -4,7 +4,6 @@
 
 Brief description of the objective of Sprint 2 and the main functionalities implemented in BreakLoop.
 
-**Sprint Deadline:** September 26, 2026
 
 ---
 
