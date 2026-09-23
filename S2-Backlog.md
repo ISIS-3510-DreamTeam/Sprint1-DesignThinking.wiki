@@ -1,8 +1,5 @@
 # BreakLoop Sprint 2 Backlog
 
-> All IDs refer to items in the [General Backlog](General-Backlog) marked **S2**. The sprint report is on the [Sprint 2](Sprint-2) page.
-> Story points are **per platform** for app items, and counted once for shared items.
-
 ## Sprint goal
 
 Deliver, in both the Kotlin and the Flutter app, a signed-in user with a working core loop:
