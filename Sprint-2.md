@@ -33,11 +33,11 @@ The implemented solution includes features related to phone sensors, user authen
 
 | Member | Platform | Architectural pattern | Design patterns | Views | Functionalities |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Sara González | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality<br><br>Screen-Time Reduction Progress |
+| Sara González | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality<br><br> BQ2 Screen-Time Reduction Progress |
 | Juan Felipe Camelo | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Smart Feature<br>User Authentication |
 | Valentina Jiménez | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Backend / External Service Connection<br><br>Phone-checking behavior detection |
 | Hernán Ramírez | Flutter | MVVM | [Pattern 1]<br>[Pattern 2] | Login / Authentication View<br>[V2] | User Authentication<br>Smart Feature |
-| Pablo Ramírez | Flutter | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View<br>[V2] | Screen-Time Reduction Progress<br><br>Context-Aware Functionality |
+| Pablo Ramírez | Flutter | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View<br>[V2] | BQ2 Screen-Time Reduction Progress<br><br>Context-Aware Functionality |
 | Laura Muñoz | Flutter | MVVM | Adapter<br>[Pattern 2] | Detailed Statistics View<br>[V2] | Phone-checking behavior detection<br><br>Backend / External Service Connection |
 
 </div>
@@ -120,8 +120,8 @@ This functionality helps users understand their phone-checking behavior beyond t
 
 ### 3.3 Type 2 Business Question Feature
 
-- **Functionality:** [Name of the Type 2 BQ]
-- **Responsible:** [Name]
+- **Functionality:** BQ2 Screen-Time Reduction Progress
+- **Responsible:** Sara González / Pablo Ramírez
 
 **Description:**  
 This functionality addresses a Type 2 Business Question by [briefly explain what the application calculates, analyzes, or provides]. The application uses [data/input] to [main process] and presents the results through [view/screen].
@@ -151,7 +151,7 @@ This functionality helps users [user benefit]. By providing [specific informatio
 
 - **Functionality:** [Name]
 - **Contextual information used:** [Accelerometer / screen state / time / location / etc.]
-- **Responsible:** [Name]
+- **Responsible:** Sara González / Pablo Ramírez
 
 **Description:**  
 This functionality uses [contextual information] to identify [context/situation]. Based on this information, BreakLoop [what the application does in response].
@@ -179,7 +179,7 @@ This functionality allows BreakLoop to adapt its behavior to the user's context 
 ### 3.5 Smart Feature
 
 - **Functionality:** [Name]
-- **Responsible:** [Name]
+- **Responsible:** Juan Felipe Camelo / Hernán Ramírez
 
 **Description:**  
 This functionality uses [logic/data/algorithm/etc.] to [what the feature does]. Based on [input or user information], the application [action/result].
@@ -207,8 +207,7 @@ This functionality provides a more personalized or intelligent experience by [ex
 ### 3.6 Authentication
 
 - **Functionality:** User Authentication
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
+- **Responsible:** Juan Felipe Camelo / Hernán Ramírez
 
 **Description:**  
 This functionality allows users to [create an account / log in / log out / etc.]. The application [briefly explain how authentication works, e.g., validates credentials and maintains the user's session].
@@ -238,7 +237,7 @@ Authentication allows the application to identify each user and provide a person
 
 - **Functionality:** [Name]
 - **External service / backend:** [Name of service]
-- **Responsible:** [Name]
+- **Responsible:** Valentina Jiménez / Laura Muñoz
 
 **Description:**  
 This functionality connects the application with [backend / API / external service] to [retrieve, store, or process data]. The application [briefly explain the interaction between the app and the service].
