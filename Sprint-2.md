@@ -357,60 +357,24 @@ Connecting the application to an external service allows [main benefit]. This su
 
 ---
 
-## 6. Architectural Patterns
+## 6. Architectural Pattern
 
-### 6.0 Summary
+### 6.1 Model-View-ViewModel (MVVM)
 
-| Pattern | Layer | Platform | Contributors |
-|---|---|---|---|
-| [Pattern] | Frontend | Kotlin | [Names] |
-| [Pattern] | Frontend | Flutter | [Names] |
-| [Pattern] | Backend | Shared | [Names] |
-| [Pattern] | Analytics | Shared | [Names] |
+The BreakLoop application follows the Model-View-ViewModel (MVVM) architectural pattern. This pattern was applied to both the Kotlin and Flutter implementations to provide a consistent structure for the application's functionalities and to separate the user interface from the application logic and data management.
 
-### 6.1 Frontend Architectural Pattern – Kotlin
+The architecture is divided into three main components. The View is responsible for displaying the user interface and handling user interactions. The ViewModel acts as an intermediary between the View and the Model, managing the application state and the logic required to process user actions and update the interface. The Model is responsible for handling the application's data and the operations required to access or modify it.
 
-- **Pattern:** [Pattern name, e.g. MVVM]
-- **Contributors:** [Names and what each implemented]
+In BreakLoop, each team member contributed to the implementation of this architecture through the development of their assigned functionalities and views. Although the specific components and classes vary between the Kotlin and Flutter implementations, both follow the same general separation between presentation, application logic, and data.
 
-**Implementation:** [Explain how the pattern is implemented (packages, classes).]
+**Implementation:** 
+The View interacts with its corresponding ViewModel rather than directly handling the application's main logic. The ViewModel processes the required operations and communicates with the data or Model layer when information needs to be retrieved, stored, or processed. This structure was used for functionalities such as user authentication, phone-checking behavior detection, screen-time reduction progress, context-aware features, and smart features.
 
-**Responsibility:** [Explain the responsibility this pattern has in the architecture.]
+**Responsibility:** 
+The main responsibility of MVVM in BreakLoop is to separate the presentation logic from the user interface and data management. This allows changes to the interface to be made without modifying the underlying application logic and makes each functionality easier to organize and maintain.
 
-**Rationale:** [Explain why this pattern was selected.]
-
-### 6.2 Frontend Architectural Pattern – Flutter
-
-- **Pattern:** [Pattern name, e.g. BLoC / Provider / MVVM]
-- **Contributors:** [Names and what each implemented]
-
-**Implementation:** [Implementation]
-
-**Responsibility:** [Responsibility]
-
-**Rationale:** [Rationale]
-
-### 6.3 Backend Architectural Pattern
-
-- **Pattern:** [Pattern name]
-- **Contributors:** [Names and what each implemented]
-
-**Implementation:** [Implementation]
-
-**Responsibility:** [Responsibility]
-
-**Rationale:** [Rationale]
-
-### 6.4 Analytics Architectural Pattern
-
-- **Pattern:** [Pattern name]
-- **Contributors:** [Names and what each implemented]
-
-**Implementation:** [Implementation]
-
-**Responsibility:** [Responsibility]
-
-**Rationale:** [Rationale]
+**Rationale:**
+MVVM was selected because BreakLoop contains several independent functionalities and views that need to interact with user and device data. Separating these responsibilities helps reduce the coupling between the interface and the underlying logic, making the application easier to maintain and extend. Additionally, applying the same architectural approach to both Kotlin and Flutter provides a consistent structure across the two implementations.
 
 ---
 
