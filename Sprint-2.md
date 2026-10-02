@@ -15,7 +15,7 @@ The implemented solution includes features related to phone sensors, user authen
 ### 1.2 Team and Platforms
 
 | Member | Platform |
-|---|---|
+|:---:|:---:|
 | Sara González | Kotlin |
 | Juan Felipe Camelo | Kotlin |
 | Valentina Jiménez | Kotlin |
