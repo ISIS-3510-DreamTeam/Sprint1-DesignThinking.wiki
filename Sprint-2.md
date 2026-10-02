@@ -74,6 +74,21 @@ Por si alguien va a agregar otra :)
 
 ### 3.1 Functionalities Overview
 
+The application includes several functionalities that address different user needs and demonstrate the use of sensors, contextual information, intelligent features, authentication, and external services. The main functionalities developed by the team are summarized below.
+
+<div align="center">
+
+| Functionality | Description |
+|:---:|:---|
+| Sensor | Uses device sensors to collect information and support application functionality. |
+| Type 2 BQ | Implements the required Type 2 BQ functionality defined for the project. |
+| Context-aware | Adapts the application behavior based on contextual information about the user or device. |
+| Smart Feature | Provides intelligent or automated behavior based on collected information or predefined conditions. |
+| Authentication | Allows users to authenticate and access the application securely. |
+| External Service / Backend | Connects the application with an external service or backend to exchange or process data. |
+
+</div>
+
 ### 3.2 Phone Sensor Feature
 
 #### Kotlin
