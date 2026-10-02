@@ -18,7 +18,7 @@
 | Juan Felipe Camelo | Kotlin |
 | Valentina Jiménez | Kotlin |
 | Hernán Ramírez | Flutter |
-| Pablo Hernández | Flutter |
+| Pablo Ramírez | Flutter |
 | Laura Muñoz | Flutter |
 
 ### 1.3 Individual Responsibility Matrix
