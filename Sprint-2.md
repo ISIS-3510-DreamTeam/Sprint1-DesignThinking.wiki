@@ -119,105 +119,149 @@ This functionality helps users understand their phone-checking behavior beyond t
 
 
 ### 3.3 Type 2 Business Question Feature
-- **Functionality:** 
-- **Sensor used:** 
-- **Responsible:** 
-- **Backlog IDs:**
+
+- **Functionality:** [Name of the Type 2 BQ]
+- **Responsible:** [Name]
 
 **Description:**  
+This functionality addresses a Type 2 Business Question by [briefly explain what the application calculates, analyzes, or provides]. The application uses [data/input] to [main process] and presents the results through [view/screen].
 
 **Justification:**  
+This functionality helps users [user benefit]. By providing [specific information/result], BreakLoop allows users to [decision/action/awareness related to the problem].
 
 ### Evidence
 
-#### Kotlin
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Kotlin Type 2 BQ" src="KOTLIN_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="350"  alt="image" src="https://github.com/user-attachments/assets/24397764-e942-4291-ac0c-7d5e61039804" />
+    </td>
+  </tr>
+</table>
 
-![Kotlin sensor feature](IMAGE_URL)
-
-#### Flutter
-
-![Flutter sensor feature](IMAGE_URL)
 
 ### 3.4 Context-Aware Feature
-- **Functionality:**
-- **Sensor used:**
-- **Responsible:**
-- **Backlog IDs:** 
+
+- **Functionality:** [Name]
+- **Contextual information used:** [Accelerometer / screen state / time / location / etc.]
+- **Responsible:** [Name]
 
 **Description:**  
+This functionality uses [contextual information] to identify [context/situation]. Based on this information, BreakLoop [what the application does in response].
 
 **Justification:**  
+This functionality allows BreakLoop to adapt its behavior to the user's context instead of providing the same experience at all times. This helps [explain user benefit and connection to the problem].
 
 ### Evidence
 
-#### Kotlin
-
-![Kotlin sensor feature](IMAGE_URL)
-
-#### Flutter
-
-![Flutter sensor feature](IMAGE_URL)
-
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Kotlin context-aware feature" src="KOTLIN_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="350" alt="Flutter context-aware feature" src="FLUTTER_IMAGE_URL" />
+    </td>
+  </tr>
+</table>
 
 ### 3.5 Smart Feature
-- **Functionality:** 
-- **Sensor used:** 
-- **Responsible:**
-- **Backlog IDs:** 
+
+- **Functionality:** [Name]
+- **Responsible:** [Name]
 
 **Description:**  
+This functionality uses [logic/data/algorithm/etc.] to [what the feature does]. Based on [input or user information], the application [action/result].
 
 **Justification:**  
+This functionality provides a more personalized or intelligent experience by [explain why it is "smart"]. It helps users [benefit] by [specific outcome].
 
 ### Evidence
 
-#### Kotlin
-
-![Kotlin sensor feature](IMAGE_URL)
-
-#### Flutter
-
-![Flutter sensor feature](IMAGE_URL)
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Kotlin smart feature" src="KOTLIN_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="350" alt="Flutter smart feature" src="FLUTTER_IMAGE_URL" />
+    </td>
+  </tr>
+</table>
 
 ### 3.6 Authentication
-- **Functionality:**
-- **Sensor used:** 
-- **Responsible:** 
-- **Backlog IDs:**
+
+- **Functionality:** User Authentication
+- **Responsible:** [Name]
+- **Backlog IDs:** [IDs]
 
 **Description:**  
+This functionality allows users to [create an account / log in / log out / etc.]. The application [briefly explain how authentication works, e.g., validates credentials and maintains the user's session].
 
 **Justification:**  
+Authentication allows the application to identify each user and provide a personalized experience. It also helps protect user-specific information and ensures that features associated with the user's account can be accessed appropriately.
 
 ### Evidence
 
-#### Kotlin
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Kotlin authentication" src="KOTLIN_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+    </td>
+  </tr>
+</table>
 
-![Kotlin sensor feature](IMAGE_URL)
-
-#### Flutter
-
-![Flutter sensor feature](IMAGE_URL)
 
 ### 3.7 External Service and Backend Connection
-- **Functionality:** 
-- **Sensor used:**
-- **Responsible:**
-- **Backlog IDs:**
+
+- **Functionality:** [Name]
+- **External service / backend:** [Name of service]
+- **Responsible:** [Name]
 
 **Description:**  
+This functionality connects the application with [backend / API / external service] to [retrieve, store, or process data]. The application [briefly explain the interaction between the app and the service].
 
 **Justification:**  
+Connecting the application to an external service allows [main benefit]. This supports the functionality by enabling [specific capability] and allows the application to [user-facing result].
 
 ### Evidence
 
-#### Kotlin
-
-![Kotlin sensor feature](IMAGE_URL)
-
-#### Flutter
-
-![Flutter sensor feature](IMAGE_URL)
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Kotlin backend connection" src="KOTLIN_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="350" alt="Flutter backend connection" src="FLUTTER_IMAGE_URL" />
+    </td>
+  </tr>
+</table>
 
 ---
 
