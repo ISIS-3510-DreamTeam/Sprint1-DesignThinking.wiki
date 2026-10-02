@@ -90,172 +90,126 @@ The application includes several functionalities that address different user nee
 </div>
 
 ### 3.2 Phone Sensor Feature
+- **Functionality:** Phone-checking behavior detection
+- **Sensor used:** Accelerometer
+- **Responsible:** Valentina Jiménez / Laura Muñoz
+
+**Description:**  
+The functionality uses the phone's accelerometer to detect phone pickups based on changes in acceleration. When a pickup is detected, its timestamp is stored in the repository. The collected data is then processed to calculate daily phone pickups, the average time between phone checks, and the percentage of mindful and impulsive pickups. These results are displayed in the Detailed Statistics
+
+**Justification:**  
+This functionality helps users understand their phone-checking behavior beyond total screen time. By showing the number of daily pickups, the average interval between checks, and the estimated intentionality of pickups, BreakLoop provides users with information that can help them become more aware of their habits and make more intentional decisions about checking their phone.
+
+### Evidence
 
 #### Kotlin
 
-- **Functionality:** [Name]
-- **Sensor used:** [Accelerometer / other]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Explain how the sensor is used and what functionality it supports.]
-
-**Justification:** [Explain why this functionality matters for the user, based on the problem, personas, or PAS hypotheses.]
-
-**Evidence:** ![Kotlin sensor feature](IMAGE_URL)
+![Kotlin sensor feature](IMAGE_URL)
 
 #### Flutter
 
-- **Functionality:** [Name]
-- **Sensor used:** [Sensor]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Description]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Flutter sensor feature](IMAGE_URL)
+![Flutter sensor feature](IMAGE_URL)
 
 ### 3.3 Type 2 Business Question Feature
+- **Functionality:** 
+- **Sensor used:** 
+- **Responsible:** 
+- **Backlog IDs:**
+
+**Description:**  
+
+**Justification:**  
+
+### Evidence
 
 #### Kotlin
 
-- **Functionality:** [Name]
-- **Business Question:** [BQ# – text]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Explain how the app gives the user information that directly answers the Type 2 BQ.]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Kotlin Type 2 BQ feature](IMAGE_URL)
+![Kotlin sensor feature](IMAGE_URL)
 
 #### Flutter
 
-- **Functionality:** [Name]
-- **Business Question:** [BQ# – text]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Description]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Flutter Type 2 BQ feature](IMAGE_URL)
+![Flutter sensor feature](IMAGE_URL)
 
 ### 3.4 Context-Aware Feature
+- **Functionality:**
+- **Sensor used:**
+- **Responsible:**
+- **Backlog IDs:** 
+
+**Description:**  
+
+**Justification:**  
+
+### Evidence
 
 #### Kotlin
 
-- **Functionality:** [Name]
-- **Context considered:** [Time / location / weather / usage / routine / etc.]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Explain how the app adapts its behavior to the user's current context.]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Kotlin context-aware feature](IMAGE_URL)
+![Kotlin sensor feature](IMAGE_URL)
 
 #### Flutter
 
-- **Functionality:** [Name]
-- **Context considered:** [Context]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
+![Flutter sensor feature](IMAGE_URL)
 
-**Description:** [Description]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Flutter context-aware feature](IMAGE_URL)
 
 ### 3.5 Smart Feature
+- **Functionality:** 
+- **Sensor used:** 
+- **Responsible:**
+- **Backlog IDs:** 
+
+**Description:**  
+
+**Justification:**  
+
+### Evidence
 
 #### Kotlin
 
-- **Functionality:** [Name]
-- **Data used:** [Data]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Explain how the feature uses data to adapt its behavior or personalize support.]
-
-**Justification:** [Explain why it counts as a smart feature and why it matters to the user.]
-
-**Evidence:** ![Kotlin smart feature](IMAGE_URL)
+![Kotlin sensor feature](IMAGE_URL)
 
 #### Flutter
 
-- **Functionality:** [Name]
-- **Data used:** [Data]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Description]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Flutter smart feature](IMAGE_URL)
+![Flutter sensor feature](IMAGE_URL)
 
 ### 3.6 Authentication
+- **Functionality:**
+- **Sensor used:** 
+- **Responsible:** 
+- **Backlog IDs:**
+
+**Description:**  
+
+**Justification:**  
+
+### Evidence
 
 #### Kotlin
 
-- **Authentication method:** [Method / service]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Explain how users sign up, sign in, stay signed in, and sign out.]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Kotlin authentication](IMAGE_URL)
+![Kotlin sensor feature](IMAGE_URL)
 
 #### Flutter
 
-- **Authentication method:** [Method / service]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Description]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Flutter authentication](IMAGE_URL)
+![Flutter sensor feature](IMAGE_URL)
 
 ### 3.7 External Service and Backend Connection
+- **Functionality:** 
+- **Sensor used:**
+- **Responsible:**
+- **Backlog IDs:**
 
-<!-- The requirement asks that at least one functionality other than authentication be connected to the backend. State it explicitly. -->
+**Description:**  
+
+**Justification:**  
+
+### Evidence
 
 #### Kotlin
 
-- **External service(s):** [Service name(s)]
-- **Backend-connected functionality (not authentication):** [Name]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Explain how the external service is integrated and what data is exchanged with the backend.]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Kotlin external service](IMAGE_URL)
+![Kotlin sensor feature](IMAGE_URL)
 
 #### Flutter
 
-- **External service(s):** [Service name(s)]
-- **Backend-connected functionality (not authentication):** [Name]
-- **Responsible:** [Name]
-- **Backlog IDs:** [IDs]
-
-**Description:** [Description]
-
-**Justification:** [Justification]
-
-**Evidence:** ![Flutter external service](IMAGE_URL)
+![Flutter sensor feature](IMAGE_URL)
 
 ---
 
