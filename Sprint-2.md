@@ -29,18 +29,14 @@ The implemented solution includes features related to phone sensors, user authen
 
 ### 1.3 Individual Responsibility Matrix
 
-<!-- Each member must appear with exactly one BQ, at least one architectural pattern, one design pattern, and at least one view. -->
-
-| Member | Platform | BQ (§2) | Architectural pattern (§6) | Design pattern (§7) | View(s) (§9) | Functionality (§3) |
-|---|---|---|---|---|---|---|
-| [Name] | Kotlin | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
-| [Name] | Kotlin | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
-| [Name] | Kotlin | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
-| [Name] | Flutter | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
-| [Name] | Flutter | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
-| [Name] | Flutter | [BQ#] | [Pattern] | [Pattern] | [View] | [Functionality] |
-
----
+| Member | Platform | BQ | Architectural pattern | Design patterns | Views | Functionalities |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Sara González | Kotlin | [BQ#] | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality <br> Screen-Time Reduction Progress |
+| Juan Felipe Camelo | Kotlin | [BQ#] | MVVM  | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Smart Feature <br> User Authentication |
+| Valentina Jiménez | Kotlin | [BQ#] | MVVM  | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Backend / External Service Connection <br> Phone-checking behavior detection |
+| Hernán Ramírez | Flutter | [BQ#] | MVVM | [Pattern 1]<br>[Pattern 2] |  ⁠Login / Authentication View <br>[V2] | User Authentication <br> Smart Feature |
+| Pablo Ramírez | Flutter | [BQ#] | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View <br>[V2]|  Screen-Time Reduction Progress <br>Context-Aware Functionality |
+| Laura Muñoz | Flutter | [BQ#] | MVVM | Adapter<br>[Pattern 2] | ⁠Detailed Statistics View <br>[V2]| Phone-checking behavior detection <br> Backend / External Service Connection |
 
 ## 2. Business Questions
 
