@@ -126,10 +126,10 @@ This functionality helps users understand their phone-checking behavior beyond t
 - **Responsible:** Sara González / Pablo Ramírez
 
 **Description:**  
-This functionality addresses a Type 2 Business Question by [briefly explain what the application calculates, analyzes, or provides]. The application uses [data/input] to [main process] and presents the results through [view/screen].
+This functionality addresses a Type 2 Business Question by showing users how much their weekly screen time has changed compared with their first week of use. The application uses the user's daily phone usage to calculate the average screen time of each week and compares the current week against that first week. The results are presented in the Progress & Statistics view, which displays the current weekly average, a chart with the screen time of each day, and a clear message such as "X% less than your first week". If the user has not allowed access to their usage data, the view explains why it is needed and guides them to enable it.
 
 **Justification:**  
-This functionality helps users [user benefit]. By providing [specific information/result], BreakLoop allows users to [decision/action/awareness related to the problem].
+This functionality helps users know whether their screen time is really going down, instead of only seeing the time of a single day. By providing a clear comparison against their own starting point and a day-by-day view, BreakLoop allows users to become aware of their progress, notice which days increase their usage, and decide whether to keep or adjust their habits. It directly supports the main goal of the app, which is helping students reduce their screen time and maintain that change over time.
 
 ### Evidence
 
