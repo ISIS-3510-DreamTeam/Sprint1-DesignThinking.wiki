@@ -108,7 +108,9 @@ This functionality helps users understand their phone-checking behavior beyond t
 
 #### Flutter
 
-![Flutter sensor feature](IMAGE_URL)
+<div align="center">
+  <img width="300" alt="Flutter sensor feature" src="https://github.com/user-attachments/assets/0d3fd029-0b4b-405b-aa09-11041a455b62" />
+</div>
 
 ### 3.3 Type 2 Business Question Feature
 - **Functionality:** 
