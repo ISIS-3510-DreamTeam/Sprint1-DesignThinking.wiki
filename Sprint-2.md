@@ -14,14 +14,18 @@ The implemented solution includes features related to phone sensors, user authen
 
 ### 1.2 Team and Platforms
 
+<div align="center">
+
 | Member | Platform |
-|:---:|:---:|
+| :---: | :---: |
 | Sara González | Kotlin |
 | Juan Felipe Camelo | Kotlin |
 | Valentina Jiménez | Kotlin |
 | Hernán Ramírez | Flutter |
 | Pablo Ramírez | Flutter |
 | Laura Muñoz | Flutter |
+
+</div>
 
 ### 1.3 Individual Responsibility Matrix
 
