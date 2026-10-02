@@ -46,16 +46,19 @@ The implemented solution includes features related to phone sensors, user authen
 
 ### 2.1 Implemented Business Questions
 
-<!-- Use the Sprint 1 IDs (BQ1–BQ14). Every BQ must come from the Sprint 1 list. One BQ per member. -->
+<div align="center">
 
-| BQ (Sprint 1 ID) | Type | Business Question | Platform | Responsible | Rationale |
-|---|---|---|---|---|---|
-| [BQ#] | [Type] | [Business Question] | Kotlin | [Name] | [Why this BQ was selected] |
-| [BQ#] | [Type] | [Business Question] | Kotlin | [Name] | [Why this BQ was selected] |
-| [BQ#] | [Type] | [Business Question] | Kotlin | [Name] | [Why this BQ was selected] |
-| [BQ#] | [Type] | [Business Question] | Flutter | [Name] | [Why this BQ was selected] |
-| [BQ#] | [Type] | [Business Question] | Flutter | [Name] | [Why this BQ was selected] |
-| [BQ#] | [Type] | [Business Question] | Flutter | [Name] | [Why this BQ was selected] |
+| Responsible | Platform | Business Question | Type | Rationale |
+|:---:|:---:|:---:|:---:|:---:|
+| Sara González | Kotlin  | BQ | T | [Why this BQ was selected] |
+| Juan Felipe Camelo | Kotlin  | BQ | T  | [Why this BQ was selected] |
+| Valentina Jiménez | Kotlin  | BQ | T  | [Why this BQ was selected] |
+| Hernán Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
+| Pablo Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
+| Laura Muñoz | Flutter  | BQ | T  | [Why this BQ was selected] |
+
+</div>
+
 
 ### 2.2 BQ Changes from Sprint 1
 
