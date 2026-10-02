@@ -102,15 +102,21 @@ This functionality helps users understand their phone-checking behavior beyond t
 
 ### Evidence
 
-#### Kotlin
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="Kotlin sensor feature" src="KOTLIN_IMAGE_URL" />
+    </td>
+    <td align="center">
+      <img width="350" alt="Flutter sensor feature" src="https://github.com/user-attachments/assets/0d3fd029-0b4b-405b-aa09-11041a455b62" />
+    </td>
+  </tr>
+</table>
 
-![Kotlin sensor feature](IMAGE_URL)
-
-#### Flutter
-
-<div align="center">
-  <img width="300" alt="Flutter sensor feature" src="https://github.com/user-attachments/assets/0d3fd029-0b4b-405b-aa09-11041a455b62" />
-</div>
 
 ### 3.3 Type 2 Business Question Feature
 - **Functionality:** 
