@@ -70,7 +70,7 @@ Por si alguien va a agregar otra :)
 
 ---
 
-## 3. Implemented Functionalities
+## 3. Implemented Functionalities and Views
 
 ### 3.1 Functionalities Overview
 
@@ -92,6 +92,7 @@ The application includes several functionalities that address different user nee
 ### 3.2 Phone Sensor Feature
 - **Functionality:** Phone-checking behavior detection
 - **Sensor used:** Accelerometer
+- **Views:** Detailed Statistics View
 - **Responsible:** Valentina Jiménez / Laura Muñoz
 
 **Description:**  
@@ -121,6 +122,7 @@ This functionality helps users understand their phone-checking behavior beyond t
 ### 3.3 Type 2 Business Question Feature
 
 - **Functionality:** BQ2 Screen-Time Reduction Progress
+- **Views:** Progress & Statistics View
 - **Responsible:** Sara González / Pablo Ramírez
 
 **Description:**  
@@ -151,6 +153,7 @@ This functionality helps users [user benefit]. By providing [specific informatio
 
 - **Functionality:** [Name]
 - **Contextual information used:** [Accelerometer / screen state / time / location / etc.]
+- **Views:** 
 - **Responsible:** Sara González / Pablo Ramírez
 
 **Description:**  
@@ -179,6 +182,7 @@ This functionality allows BreakLoop to adapt its behavior to the user's context 
 ### 3.5 Smart Feature
 
 - **Functionality:** [Name]
+- **Views:** 
 - **Responsible:** Juan Felipe Camelo / Hernán Ramírez
 
 **Description:**  
@@ -207,6 +211,7 @@ This functionality provides a more personalized or intelligent experience by [ex
 ### 3.6 Authentication
 
 - **Functionality:** User Authentication
+- **Views:** Login / Authentication View
 - **Responsible:** Juan Felipe Camelo / Hernán Ramírez
 
 **Description:**  
@@ -237,6 +242,7 @@ Authentication allows the application to identify each user and provide a person
 
 - **Functionality:** [Name]
 - **External service / backend:** [Name of service]
+- **Views:** 
 - **Responsible:** Valentina Jiménez / Laura Muñoz
 
 **Description:**  
@@ -573,41 +579,6 @@ Connecting the application to an external service allows [main benefit]. This su
 **Rationale:** [Rationale]
 
 ---
-
-## 9. Implemented Views
-
-<!-- Only views actually coded this sprint. Each member is responsible for at least one view. Include views not in the prototype (Login, Sign-up, Onboarding) if implemented. -->
-
-### 9.1 Kotlin Views
-
-| View | Description | Responsible |
-|---|---|---|
-| [View] | [Description] | [Name] |
-| [View] | [Description] | [Name] |
-| [View] | [Description] | [Name] |
-
-### 9.2 Flutter Views
-
-| View | Description | Responsible |
-|---|---|---|
-| [View] | [Description] | [Name] |
-| [View] | [Description] | [Name] |
-| [View] | [Description] | [Name] |
-
-### 9.3 [View Name] – [Platform]
-
-![View Name](IMAGE_URL)
-
-- **Responsible:** [Name]
-- **Functionalities supported:** [Links to §3]
-
-**Description:** [Describe the view and its main interactions.]
-
-**Justification:** [Explain the design decisions: layout, components, states (loading / empty / error), navigation, and changes from the prototype.]
-
-<!-- Repeat 9.3 for every implemented view. -->
-
-------
 
 ## 10 Ethics Video
 
