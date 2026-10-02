@@ -29,15 +29,83 @@ The implemented solution includes features related to phone sensors, user authen
 
 ### 1.3 Individual Responsibility Matrix
 
-| Member | Platform | BQ | Architectural pattern | Design patterns | Views | Functionalities |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Sara González | Kotlin | [BQ#] | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality <br> Screen-Time Reduction Progress |
-| Juan Felipe Camelo | Kotlin | [BQ#] | MVVM  | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Smart Feature <br> User Authentication |
-| Valentina Jiménez | Kotlin | [BQ#] | MVVM  | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Backend / External Service Connection <br> Phone-checking behavior detection |
-| Hernán Ramírez | Flutter | [BQ#] | MVVM | [Pattern 1]<br>[Pattern 2] |  ⁠Login / Authentication View <br>[V2] | User Authentication <br> Smart Feature |
-| Pablo Ramírez | Flutter | [BQ#] | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View <br>[V2]|  Screen-Time Reduction Progress <br>Context-Aware Functionality |
-| Laura Muñoz | Flutter | [BQ#] | MVVM | Adapter<br>[Pattern 2] | ⁠Detailed Statistics View <br>[V2]| Phone-checking behavior detection <br> Backend / External Service Connection |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>Platform</th>
+<th>BQ</th>
+<th>Architectural pattern</th>
+<th>Design patterns</th>
+<th>Views</th>
+<th>Functionalities</th>
+</tr>
+</thead>
 
+<tbody>
+<tr>
+<td><sub>Sara González</sub></td>
+<td><sub>Kotlin</sub></td>
+<td><sub>[BQ#]</sub></td>
+<td><sub>MVVM</sub></td>
+<td><sub>[Pattern 1]<br>[Pattern 2]</sub></td>
+<td><sub>[V1]<br>[V2]</sub></td>
+<td><sub>Context-Aware Functionality<br>Screen-Time Reduction Progress</sub></td>
+</tr>
+
+<tr>
+<td><sub>Juan Felipe Camelo</sub></td>
+<td><sub>Kotlin</sub></td>
+<td><sub>[BQ#]</sub></td>
+<td><sub>MVVM</sub></td>
+<td><sub>[Pattern 1]<br>[Pattern 2]</sub></td>
+<td><sub>[V1]<br>[V2]</sub></td>
+<td><sub>Smart Feature<br>User Authentication</sub></td>
+</tr>
+
+<tr>
+<td><sub>Valentina Jiménez</sub></td>
+<td><sub>Kotlin</sub></td>
+<td><sub>[BQ#]</sub></td>
+<td><sub>MVVM</sub></td>
+<td><sub>[Pattern 1]<br>[Pattern 2]</sub></td>
+<td><sub>[V1]<br>[V2]</sub></td>
+<td><sub>Backend / External Service Connection<br>Phone-checking behavior detection</sub></td>
+</tr>
+
+<tr>
+<td><sub>Hernán Ramírez</sub></td>
+<td><sub>Flutter</sub></td>
+<td><sub>[BQ#]</sub></td>
+<td><sub>MVVM</sub></td>
+<td><sub>[Pattern 1]<br>[Pattern 2]</sub></td>
+<td><sub>Login / Authentication View<br>[V2]</sub></td>
+<td><sub>User Authentication<br>Smart Feature</sub></td>
+</tr>
+
+<tr>
+<td><sub>Pablo Ramírez</sub></td>
+<td><sub>Flutter</sub></td>
+<td><sub>[BQ#]</sub></td>
+<td><sub>MVVM</sub></td>
+<td><sub>Observer<br>[Pattern 2]</sub></td>
+<td><sub>Progress & Statistics View<br>[V2]</sub></td>
+<td><sub>Screen-Time Reduction Progress<br>Context-Aware Functionality</sub></td>
+</tr>
+
+<tr>
+<td><sub>Laura Muñoz</sub></td>
+<td><sub>Flutter</sub></td>
+<td><sub>[BQ#]</sub></td>
+<td><sub>MVVM</sub></td>
+<td><sub>Adapter<br>[Pattern 2]</sub></td>
+<td><sub>Detailed Statistics View<br>[V2]</sub></td>
+<td><sub>Phone-checking behavior detection<br>Backend / External Service Connection</sub></td>
+</tr>
+</tbody>
+</table>
+</div>
 ## 2. Business Questions
 
 ### 2.1 Implemented Business Questions
