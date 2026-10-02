@@ -266,15 +266,13 @@ Connecting the application to an external service allows [main benefit]. This su
 
 ## 4. Analytics Pipeline
 
-### 4.1 Analytics Architecture
+### 4.1 Pipeline Diagram
 
 ![Analytics Pipeline Diagram](IMAGE_URL)
 
-- **Responsible:** [Name(s)]
+**Description:** 
 
-**Description:** [Describe how data is generated in both apps, then collected, processed, stored, and analyzed.]
-
-**Rationale:** [Explain why the pipeline was designed this way: chosen technologies, batch vs. real-time, where aggregation happens, and privacy decisions.]
+**Rationale:** 
 
 ### 4.2 Data Sources
 
@@ -312,97 +310,48 @@ Connecting the application to an external service allows [main benefit]. This su
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
 
-#### 4.5.1 [BQ#] – [Short title] ([Name])
-
-[Explain in detail how this BQ is answered: events, queries or calculations, and how the result is shown. Repeat this subsection for every BQ.]
 
 ---
 
 ## 5. Architectural Design
 
-<!-- Every diagram: Description + Rationale + Responsible. -->
-
-### 5.1 Architecture Overview
+### 5.1 Overall Architecture
 
 ![Architecture Diagram](IMAGE_URL)
 
-- **Responsible:** [Name(s)]
+**Description:** 
 
-**Description:** [Describe the overall system structure: Kotlin app, Flutter app, backend, database, analytics, external services.]
-
-**Rationale:** [Explain why this architecture was selected and how it supports the requirements and quality scenarios.]
+**Rationale:**
 
 ### 5.2 Components Diagrams
 
 #### 5.2.1 Kotlin App Components
 
-![Kotlin Components Diagram](IMAGE_URL)
-
-- **Responsible:** [Name(s)]
-
-**Description:** [Explain the main components and how they communicate.]
-
-**Rationale:** [Explain why the components were organized this way.]
 
 #### 5.2.2 Flutter App Components
 
-![Flutter Components Diagram](IMAGE_URL)
-
-- **Responsible:** [Name(s)]
-
-**Description:** [Description]
-
-**Rationale:** [Rationale]
 
 #### 5.2.3 Backend and Analytics Components
 
 ![Backend Components Diagram](IMAGE_URL)
 
-- **Responsible:** [Name(s)]
+**Description:**
 
-**Description:** [Description]
-
-**Rationale:** [Rationale]
+**Rationale:**
 
 ### 5.3 Deployment Diagram
 
-![Deployment Diagram](IMAGE_URL)
+- **Responsible:** 
 
-- **Responsible:** [Name(s)]
+**Description:**
 
-**Description:** [Explain where each component is deployed and how the apps, backend, database, analytics system, and external services communicate (protocols, SDKs).]
-
-**Rationale:** [Explain the deployment decisions.]
+**Rationale:** 
 
 ### 5.4 Architecture Communication
-
-[Describe the main communication flows between frontend, backend, database, analytics pipeline, sensors, and external services.]
-
-#### 5.4.1 [Flow name, e.g. Sign-in and data restore]
-
-![Sequence Diagram](IMAGE_URL)
-
-- **Responsible:** [Name]
-
-**Description:** [Description]
-
-**Rationale:** [Rationale]
-
-#### 5.4.2 [Flow name, e.g. Usage tracking to analytics]
-
-![Sequence Diagram](IMAGE_URL)
-
-- **Responsible:** [Name]
-
-**Description:** [Description]
-
-**Rationale:** [Rationale]
 
 ---
 
 ## 6. Architectural Patterns
-
-<!-- Every member must contribute to implementing one architectural pattern. List all contributors per pattern. -->
 
 ### 6.0 Summary
 
