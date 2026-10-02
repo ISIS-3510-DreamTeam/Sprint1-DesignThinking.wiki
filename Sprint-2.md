@@ -580,6 +580,6 @@ Connecting the application to an external service allows [main benefit]. This su
 
 ---
 
-## 10 Ethics Video
+## 9 Ethics Video
 
 [Insert link to ethics video]
