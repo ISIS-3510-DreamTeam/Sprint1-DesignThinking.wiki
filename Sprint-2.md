@@ -517,8 +517,6 @@ Connecting the application to an external service allows [main benefit]. This su
 
 ## 8. Architectural Tactics
 
-<!-- Link each tactic to the Sprint 1 quality scenarios (Q1–Q12). -->
-
 ### 8.1 Performance
 
 - **Tactic:** [Tactic]
@@ -609,125 +607,8 @@ Connecting the application to an external service allows [main benefit]. This su
 
 <!-- Repeat 9.3 for every implemented view. -->
 
----
+------
 
-## 10. Technology Stack
-
-| Layer | Kotlin | Flutter | Shared |
-|---|---|---|---|
-| UI | [Technology] | [Technology] | — |
-| State management | [Technology] | [Technology] | — |
-| Local storage | [Technology] | [Technology] | — |
-| Networking | [Technology] | [Technology] | — |
-| Backend | — | — | [Technology] |
-| Database | — | — | [Technology] |
-| Analytics | [SDK] | [SDK] | [Warehouse / dashboard] |
-
-### 10.1 External Services
-
-| Service | Purpose | Platform(s) | Integration |
-|---|---|---|---|
-| [Service] | [Purpose] | [Platform] | [SDK / REST / etc.] |
-
----
-
-## 11. Repository and Collaboration
-
-### 11.1 Repositories
-
-- **Kotlin app:** [Repository link]
-- **Flutter app:** [Repository link]
-- **Backend:** [Repository link]
-- **Analytics:** [Repository link]
-
-### 11.2 GitHub Project
-
-[GitHub Project link]
-
-### 11.3 Branching Strategy
-
-[Describe the branching strategy.]
-
-### 11.4 Pull Requests
-
-[Describe the pull request and peer review process.]
-
-### 11.5 Issues and Milestones
-
-[Describe how issues (named with backlog IDs), the Sprint 2 milestone, and the project board were used.]
-
-### 11.6 Team Contributions
-
-| Team Member | Platform | Contribution | Component |
-|---|---|---|---|
-| [Name] | Kotlin | [Contribution] | [Component] |
-| [Name] | Kotlin | [Contribution] | [Component] |
-| [Name] | Kotlin | [Contribution] | [Component] |
-| [Name] | Flutter | [Contribution] | [Component] |
-| [Name] | Flutter | [Contribution] | [Component] |
-| [Name] | Flutter | [Contribution] | [Component] |
-
----
-
-## 12. Testing
-
-### 12.1 Testing Strategy
-
-[Describe the testing strategy for both apps, the backend, and analytics.]
-
-### 12.2 Unit Tests
-
-| Platform | Scope | Responsible |
-|---|---|---|
-| Kotlin | [Scope] | [Name] |
-| Flutter | [Scope] | [Name] |
-
-### 12.3 Integration Tests
-
-[Describe the integration tests.]
-
-### 12.4 Analytics Validation
-
-[Describe how the BQs and the analytics pipeline were validated.]
-
-### 12.5 Results
-
-[Summarize the testing results.]
-
----
-
-## 13. Ethics
-
-<!-- Keep only if Ethics is required for Sprint 2. It is not in the Sprint 2 grading list. -->
-
-### 13.1 Ethical Considerations
-
-[Describe the ethical considerations related to screen-time tracking, behavioral data, sensors, personalization, and privacy.]
-
-### 13.2 Ethics Video
+## 10 Ethics Video
 
 [Insert link to ethics video]
-
----
-
-## 14. Sprint 2 Conclusions
-
-[Summarize the main results achieved during Sprint 2.]
-
-### 14.1 Achievements
-
-- [Achievement 1]
-- [Achievement 2]
-- [Achievement 3]
-
-### 14.2 Challenges
-
-- [Challenge 1]
-- [Challenge 2]
-- [Challenge 3]
-
-### 14.3 Future Improvements
-
-- [Improvement 1]
-- [Improvement 2]
-- [Improvement 3]
