@@ -54,15 +54,15 @@ The implemented solution includes features related to phone sensors, user authen
 | Juan Felipe Camelo | Kotlin  | BQ | T  | [Why this BQ was selected] |
 | Valentina Jiménez | Kotlin  | BQ | T  | [Why this BQ was selected] |
 | Hernán Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
-| Pablo Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
-| Laura Muñoz | Flutter  | BQ | T  | [Why this BQ was selected] |
+| Pablo Ramírez | Flutter  | How much does users' weekly screen time decrease after using the app's interventions?| Type 2  | [Why this BQ was selected] |
+| Laura Muñoz | Flutter  | What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected? | Type 1 | [Why this BQ was selected] |
 
 </div>
 
 
 ### 2.2 BQ Changes from Sprint 1
 
-[Describe any wording or scope changes made to the BQs after Sprint 1 feedback. The implemented BQs must still be from the Sprint 1 list.]
+Por si alguien va a agregar otra :) 
 
 | BQ | Change | Reason |
 |---|---|---|
@@ -73,31 +73,6 @@ The implemented solution includes features related to phone sensors, user authen
 ## 3. Implemented Functionalities
 
 ### 3.1 Functionalities Overview
-
-<!-- Only include functionalities implemented this sprint. -->
-
-#### Kotlin
-
-| Functionality | Requirement covered | Description | Backlog IDs | Responsible |
-|---|---|---|---|---|
-| User Authentication | e. Authentication | [Description] | AUTH-01 – AUTH-05, BE-05 | [Name] |
-| Phone-Checking Detection | a. Sensor | [Description] | TRK-04 – TRK-06, TRK-08, STA-05 | [Name] |
-| Screen-Time Reduction Progress | b. Type 2 BQ | [Description] | TRK-01 – TRK-03, STA-02 – STA-04, STA-07 | [Name] |
-| Context-Aware Offline Activity Recommendations | c. Context-aware | [Description] | OFF-01 – OFF-07, BE-08, BE-10 | [Name] |
-| Personalized Adaptive Screen-Time Goals | d. Smart feature | [Description] | GOAL-01 – GOAL-05, ONB-06, STA-01 | [Name] |
-| Progress Cloud Sync | f. External service / backend | [Description] | BE-06, BE-07, BE-12 | [Name] |
-| [Functionality] | — | [Description] | [IDs] | [Name] |
-
-#### Flutter
-
-| Functionality | Requirement covered | Description | Backlog IDs | Responsible |
-|---|---|---|---|---|
-| [Functionality] | e. Authentication | [Description] | [IDs] | [Name] |
-| [Functionality] | a. Sensor | [Description] | [IDs] | [Name] |
-| [Functionality] | b. Type 2 BQ | [Description] | [IDs] | [Name] |
-| [Functionality] | c. Context-aware | [Description] | [IDs] | [Name] |
-| [Functionality] | d. Smart feature | [Description] | [IDs] | [Name] |
-| [Functionality] | f. External service / backend | [Description] | [IDs] | [Name] |
 
 ### 3.2 Phone Sensor Feature
 
