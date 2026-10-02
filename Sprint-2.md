@@ -33,12 +33,12 @@ The implemented solution includes features related to phone sensors, user authen
 
 | Member | Platform | Architectural pattern | Design patterns | Views | Functionalities |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Sara González | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality<br>Screen-Time Reduction Progress |
+| Sara González | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality<br><br>Screen-Time Reduction Progress |
 | Juan Felipe Camelo | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Smart Feature<br>User Authentication |
-| Valentina Jiménez | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Backend / External Service Connection<br>Phone-checking behavior detection |
+| Valentina Jiménez | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Backend / External Service Connection<br><br>Phone-checking behavior detection |
 | Hernán Ramírez | Flutter | MVVM | [Pattern 1]<br>[Pattern 2] | Login / Authentication View<br>[V2] | User Authentication<br>Smart Feature |
-| Pablo Ramírez | Flutter | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View<br>[V2] | Screen-Time Reduction Progress<br>Context-Aware Functionality |
-| Laura Muñoz | Flutter | MVVM | Adapter<br>[Pattern 2] | Detailed Statistics View<br>[V2] | Phone-checking behavior detection<br>Backend / External Service Connection |
+| Pablo Ramírez | Flutter | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View<br>[V2] | Screen-Time Reduction Progress<br><br>Context-Aware Functionality |
+| Laura Muñoz | Flutter | MVVM | Adapter<br>[Pattern 2] | Detailed Statistics View<br>[V2] | Phone-checking behavior detection<br><br>Backend / External Service Connection |
 
 </div>
 
