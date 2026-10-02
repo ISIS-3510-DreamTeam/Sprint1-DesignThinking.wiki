@@ -14,12 +14,12 @@
 
 | Member | Platform |
 |---|---|
-| [Sara González] | Kotlin |
-| [Juan Felipe Camelo] | Kotlin |
-| [Valentina Jiménez] | Kotlin |
-| [Hernán Ramírez] | Flutter |
-| [Pablo Hernández] | Flutter |
-| [Laura Muñoz] | Flutter |
+| Sara González | Kotlin |
+| Juan Felipe Camelo | Kotlin |
+| Valentina Jiménez | Kotlin |
+| Hernán Ramírez | Flutter |
+| Pablo Hernández | Flutter |
+| Laura Muñoz | Flutter |
 
 ### 1.3 Individual Responsibility Matrix
 
