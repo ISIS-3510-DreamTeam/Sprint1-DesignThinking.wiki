@@ -395,7 +395,8 @@ Fixed sets of values, such as statuses, types and categories, are modeled as enu
 `User` is the center of the model because every piece of data in BreakLoop belongs to a user, which also matches how the data is organized in Firestore. Compositions are used when the data has no meaning without its owner (for example, a user's daily statistics or the context saved with an activity log), so it is created and deleted together with it. The offline activity catalog is separated from the activity logs: the catalog is shared by all users, while each log stores what a specific user did and in which context, which is the data the recommender and several business questions rely on. `Intervention` is an abstract class so new types of interventions can be added without changing `FocusSession` or `WindDownSchedule`. Many-to-many relationships that need their own data, such as friendships and quest participation, are modeled as separate classes. Enumerations keep the same values across both apps and the database, and the multiplicities reflect the app rules; for example, a flagged app can trigger many challenge gates so their history can be analyzed. The same model is used by the Kotlin and Flutter apps so both store and read data in the same way.
 
 ### 5.3 Deployment Diagram
-<img alt="imagen" src="https://github.com/user-attachments/assets/1c21a429-be26-4968-9abd-8f4b6776cc05" />
+<img alt="Diagrama en UML Component Diagram – BreakLoop System Architecture" src="https://github.com/user-attachments/assets/8de07276-946e-490d-8759-f5e076b54ec6" />
+
 
 
 - **Responsible:** Valentina Jiménez
