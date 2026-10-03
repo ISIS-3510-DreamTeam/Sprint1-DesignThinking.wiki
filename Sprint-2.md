@@ -754,6 +754,18 @@ Repository separates the progress calculations from the way the data is obtained
 
 **Rationale:** Recommendations and statistics must remain usable offline, for new users, and when permissions or services are unavailable.
 
+
+### 8.4 Reliability / Availability – Flutter
+
+- **Tactic:** Local-first storage and synchronization retry
+- **Platform(s):** Flutter
+- **Responsible:** Laura Muñoz
+
+**Implementation:** Focus Session data is first stored locally using `SharedPreferences` before being synchronized with Firebase Firestore. Each session is marked as unsynced until the upload is successful. If the synchronization fails, the session remains stored locally and can be synchronized later when the backend becomes available.
+
+**Rationale:** This allows users to complete and preserve Focus Sessions even when the network or backend is temporarily unavailable. Storing the data locally before synchronization reduces the risk of losing session information and supports reliable synchronization with the backend.
+
+
 ### 8.5 Privacy
 - **Tactic:** Data minimization
 - **Quality scenario(s):** Q9
