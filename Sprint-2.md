@@ -47,7 +47,7 @@ The implemented solution includes features related to phone sensors, user authen
 |:---:|:---:|:---:|:---:|:---:|
 | Sara González | Kotlin  | BQ | T | [Why this BQ was selected] |
 | Juan Felipe Camelo | Kotlin  | BQ | T  | [Why this BQ was selected] |
-| Valentina Jiménez | Kotlin  | BQ | T  | [Why this BQ was selected] |
+| Valentina Jiménez | Kotlin  | How much does Focus Mode help users maintain uninterrupted study or work sessions?| Type 2 | [Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
 | Hernán Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
 | Pablo Ramírez | Flutter  | How much does users' weekly screen time decrease after using the app's interventions?| Type 2  | [Why this BQ was selected] |
 | Laura Muñoz | Flutter  | What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected? | Type 1 | [Why this BQ was selected] |
@@ -146,16 +146,16 @@ This functionality helps users know whether their screen time is really going do
 
 ### 3.4 Context-Aware Feature
 
-- **Functionality:** Context-Aware Offline Activity Recommendations
-- **Contextual information used:** Time of day, available time selected by the user, recently completed activities, and user interests
-- **Views:** Offline Activities view, Activity Detail view
+- **Functionality:** [Name]
+- **Contextual information used:** [Accelerometer / screen state / time / location / etc.]
+- **Views:** 
 - **Responsible:** Sara González / Pablo Ramírez
 
 **Description:**  
-This functionality uses the time of day, the amount of time the user has available, and the activities they have completed recently to identify which offline activity best fits their current moment. Based on this information, BreakLoop shows a "Suggested for right now" card in the Offline Activities view with the most suitable activity and a short reason for the suggestion, such as "Fits your 15 min". Outdoor activities are not suggested at night, activities longer than the available time are left out, and activities done recently are less likely to be suggested again. From the suggestion or the full list, the user can open the Activity Detail view, start the activity with a timer, and log it once it is completed.
+This functionality uses [contextual information] to identify [context/situation]. Based on this information, BreakLoop [what the application does in response].
 
 **Justification:**  
-This functionality allows BreakLoop to adapt its behavior to the user's context instead of providing the same experience at all times. This helps users find a realistic alternative to their phone at the exact moment they feel the urge to use it, without having to think about what to do. Since boredom and unstructured time were identified as key triggers of excessive phone use, offering an activity that fits the user's time and situation makes it more likely that they will choose to disconnect instead of returning to distracting applications.
+This functionality allows BreakLoop to adapt its behavior to the user's context instead of providing the same experience at all times. This helps [explain user benefit and connection to the problem].
 
 ### Evidence
 
