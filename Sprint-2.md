@@ -356,7 +356,7 @@ Connecting the application to the backend allows focus session data to be persis
 |---|---|---|---|---|---|
 | BQ11 | Kotlin | Sara González | `activity_logs` (activityId, source, completedAt), joined with the activity catalog to obtain each category | For each category, acceptance = activities started from a suggestion (source = RECOMMENDED) and completed, divided by all recommended activities started in that category. Categories are ranked by this rate. | [Result / link] |
 | BQ15 | Kotlin | Juan Felipe Camelo | Today's screen time (`daily_usage_stats.screenTimeMs`, local Room database) and the user's daily goal (`daily_goal_ms`, DataStore) | Remaining = goal − used; percentage = used ÷ goal; state: not set, on track (< 80 %), near limit (80–100 %), exceeded (> 100 %) | Home card with time used, % of goal and time left; notification when exceeded; streak badge in the top bar |
-| [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
+| [BQ#] | Kotlin | Valentina Jimenez | focusSessions (duration, status, startTime, type, xpEarned) stored in Firebase Firestore | Calculates total focus sessions, completed sessions (COMPLETED), abandoned sessions (ABANDONED), completion percentage = completed sessions ÷ total sessions × 100, and average session duration.| Analytics endpoint /api/analytics/focus returning the calculated metrics; can be visualized as completion percentage, completed vs. abandoned sessions, and average duration. |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
