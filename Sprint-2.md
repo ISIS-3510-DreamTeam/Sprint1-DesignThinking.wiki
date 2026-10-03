@@ -6,13 +6,7 @@ Sprint 2 focused on the implementation of BreakLoop, transforming the concepts a
 
 The implemented solution includes features related to phone sensors, user authentication, Type 2 business questions, context aware interactions, smart features, and external services. Additionally, the team implemented the application views, the proposed architecture, architectural and design patterns, and the analysis components needed to support the implemented business questions. Each team member made specific contributions to the functionality, business questions, architecture, design patterns, and application views.
 
-### 1.1 Backlogs
-
-- **[Product Backlog](Product-Backlog):** all work needed to complete BreakLoop, across all sprints.
-- **[Sprint 2 Backlog](Sprint-2-Backlog):** items committed for this sprint, with owners and acceptance criteria.
-- **[GitHub Project board]([link]):** each backlog item is tracked as an issue under the *Sprint 2* milestone.
-
-### 1.2 Team and Platforms
+### 1.1 Team and Platforms
 
 <div align="center">
 
