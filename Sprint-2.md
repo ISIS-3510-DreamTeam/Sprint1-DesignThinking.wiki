@@ -27,7 +27,7 @@ The implemented solution includes features related to phone sensors, user authen
 
 | Member | Platform | Architectural pattern | Design patterns | Views | Functionalities |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Sara González | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Context-Aware Functionality<br><br> BQ2 Screen-Time Reduction Progress |
+| Sara González | Kotlin | MVVM | Strategy<br>Observer | Progress & Statistics View<br>Offline Activities View<br>Activity Detail View | Context-Aware Functionality<br><br>Type 2 BQ: Screen-Time Reduction Progress (BQ3) |
 | Juan Felipe Camelo | Kotlin | MVVM | [Pattern 1]<br>[Pattern 2] | [V1]<br>[V2] | Smart Feature<br>User Authentication |
 | Valentina Jiménez | Kotlin | MVVM | Repository <br> Adapter | Focus View <br> Detailed Statistics View | Backend / External Service Connection<br><br>Phone-checking behavior detection |
 | Hernán Ramírez | Flutter | MVVM | [Pattern 1]<br>[Pattern 2] | Login / Authentication View<br>[V2] | User Authentication<br>Smart Feature |
@@ -45,7 +45,7 @@ The implemented solution includes features related to phone sensors, user authen
 
 | Responsible | Platform | Business Question | Type | Rationale |
 |:---:|:---:|:---:|:---:|:---:|
-| Sara González | Kotlin  | BQ | T | [Why this BQ was selected] |
+| Sara González | Kotlin | Which categories of suggested offline activities have the highest acceptance rate among users? | Type 4 | This BQ uses the activity logs produced by the context-aware recommendations. Knowing which categories (Move, Create, Relax, Socialize) users accept most often reveals aggregated preferences that can improve the recommender weights and, in a privacy-preserving form, could be valuable to organizations that offer related offline activities, supporting the partnership revenue model from Sprint 1. |
 | Juan Felipe Camelo | Kotlin  | BQ | T  | [Why this BQ was selected] |
 | Valentina Jiménez | Kotlin  | How much does Focus Mode help users maintain uninterrupted study or work sessions?| Type 2 | Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
 | Hernán Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
@@ -146,17 +146,27 @@ This functionality helps users know whether their screen time is really going do
 
 ### 3.4 Context-Aware Feature
 
-- **Functionality:** [Name]
-- **Contextual information used:** [Accelerometer / screen state / time / location / etc.]
-- **Views:** 
+- **Functionality:** Context-Aware Offline Activity Recommendations
+- **Contextual information used:** time of day, weekday/weekend, available time selected by the user, current weather (approximate location), user interests, and recently completed activities
+- **Views:** Offline Activities View, Activity Detail View
 - **Responsible:** Sara González / Pablo Ramírez
 
-**Description:**  
-This functionality uses [contextual information] to identify [context/situation]. Based on this information, BreakLoop [what the application does in response].
+**Description:**
+At the top of the Offline view, a "Suggested for right now" card recommends the single best offline activity for the user's current situation. The user selects how much time they have (5, 15 or 30 minutes), and BreakLoop builds a snapshot of the current context: time of day and day type from the device clock, current weather from the Open-Meteo API using the phone's approximate location, the interests the user selected, and the activities they completed recently.
 
-**Justification:**  
-This functionality allows BreakLoop to adapt its behavior to the user's context instead of providing the same experience at all times. This helps [explain user benefit and connection to the problem].
+Each activity in the catalog is first filtered by hard rules: activities longer than the available time are excluded, and outdoor activities are excluded when it is raining, snowing, or at night. The remaining activities are scored by a set of weighted rules (interest match, weather fit, time-of-day fit, how well the duration uses the available time, and a penalty for repeating a recent activity). The highest-scoring activity is shown together with the reason it was chosen (for example, "Matches your interests · Fits your 15 min").
 
+Tapping the suggestion or any activity in the list opens the Activity Detail view, where the user can start a timer and log the activity. Each started and completed activity is stored with the context in which it happened, and recent activities feed back into the next recommendation.
+
+**Justification:**
+Interviews identified boredom and unstructured time as key triggers for excessive phone use. A generic list of alternatives is easy to ignore, while a suggestion that fits the exact moment (no outdoor walk when it rains, nothing longer than the time available) is more likely to be accepted. This allows BreakLoop to address not only the behavior of reaching for the phone but also what users can do instead, which is the core of the value proposition.
+
+**Quality scenarios covered:**
+- **Q1:** a suggestion appears in under 3 seconds (weather lookup is capped at 2.5 s) and can be started in 2 taps.
+- **Q2:** without internet, suggestions still come from the catalog bundled in the app, with an "Offline-based" label and no error.
+- **Q8:** a new user with no history or interests still receives suggestions, because rules without data contribute a neutral score.
+
+**Known limitations:** the interest-selection screen (ONB-05) and syncing activity logs to Firestore are planned for the next sprint. If the user leaves the detail view while the timer runs, the session is not recovered.
 ### Evidence
 
 <table align="center">
@@ -166,7 +176,7 @@ This functionality allows BreakLoop to adapt its behavior to the user's context 
   </tr>
   <tr>
     <td align="center">
-      <img width="350" alt="Kotlin context-aware feature" src="KOTLIN_IMAGE_URL" />
+<img width="350" alt="Screenshot 2026-10-03 at 3 38 06 AM" src="https://github.com/user-attachments/assets/654920c2-f603-476a-a237-bb1191b1b370" />
     </td>
     <td align="center">
       <img width="350" alt="offline" src="https://github.com/user-attachments/assets/9aca3dfb-454a-41bc-bbab-20153c5e4df9" />
@@ -270,9 +280,10 @@ Connecting the application to the backend allows focus session data to be persis
 
 | Data Source | Platform(s) | Data Collected | Purpose (BQ) |
 |---|---|---|---|
-| Application Usage | [Kotlin / Flutter / Both] | [Data] | [Purpose / BQ#] |
+| Application Usage | Kotlin | Per-app foreground time and daily screen-time totals, derived from Android usage events; stored locally in Room (`app_usage`, `daily_usage_stats`) | Screen-time reduction progress (BQ3) |
+| Offline Activities | Kotlin | Started and completed activities with source (recommended or browsed), XP, time of day, weather and available time; stored locally in Room (`activity_logs`) | Recommender history and BQ11 |
 | Phone Sensor | [Platform] | [Data] | [Purpose / BQ#] |
-| Offline Activities | [Platform] | [Data] | [Purpose / BQ#] |
+
 | User Interactions (events) | [Platform] | [Data] | [Purpose / BQ#] |
 | Device Telemetry | [Platform] | [Data] | [Purpose / BQ#] |
 | [Source] | [Platform] | [Data] | [Purpose / BQ#] |
@@ -295,7 +306,7 @@ Connecting the application to the backend allows focus session data to be persis
 
 | BQ | Platform | Responsible | Data Used | Analysis | Result / Visualization |
 |---|---|---|---|---|---|
-| [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
+| BQ11 | Kotlin | Sara González | `activity_logs` (activityId, source, completedAt), joined with the activity catalog to obtain each category | For each category, acceptance = activities started from a suggestion (source = RECOMMENDED) and completed, divided by all recommended activities started in that category. Categories are ranked by this rate. | [Result / link] |
 | [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
@@ -372,42 +383,67 @@ MVVM was selected because BreakLoop contains several independent functionalities
 
 | Pattern | Platform | Where it is used | Responsible |
 |---|---|---|---|
-| [Pattern] | Kotlin | [Class / module] | [Name] |
-| [Pattern] | Kotlin | [Class / module] | [Name] |
+| Strategy | Kotlin | `RecommendActivityUseCase` and the `ScoringRule` implementations (`domain/recommendation/`) | Sara González |
+| Observer | Kotlin | `StatsViewModel` (Room `Flow` → `combine` → `StateFlow`) and `StatsScreen` | Sara González |
 | [Pattern] | Kotlin | [Class / module] | [Name] |
 | [Pattern] | Flutter | [Class / module] | [Name] |
 | [Pattern] | Flutter | [Class / module] | [Name] |
 | [Pattern] | Flutter | [Class / module] | [Name] |
 
-### 7.1 [Design Pattern] – Kotlin
+### 7.1 Strategy – Kotlin
 
-- **Pattern:** [Pattern name]
-- **Responsible:** [Name]
+- **Pattern:** Strategy
+- **Responsible:** Sara González
 
-**Problem addressed:** [Describe the problem.]
+**Problem addressed:** The recommender has to combine several independent criteria (interests, weather, time of day, duration, repetition). Hard-coding them inside one function would make it difficult to add, remove or re-weight a criterion, and both apps must use exactly the same rules.
 
-**Implementation:** [Explain where and how the pattern is implemented.]
+**Implementation:** Each criterion is a class that implements the `ScoringRule` interface, exposing its weight, the reason it contributes, and a score between 0 and 1. `RecommendActivityUseCase` receives the list of rules through its constructor and simply adds up `weight × score` for each candidate, without knowing which rules exist. The default set lives in `DefaultScoringRules`.
 
 ```kotlin
-// [Code snippet]
+interface ScoringRule {
+    val weight: Double
+    val reason: ReasonTag?
+    fun score(activity: OfflineActivity, context: ContextSnapshot): Double
+}
+
+class RecommendActivityUseCase(private val rules: List<ScoringRule>) {
+    fun rank(catalog: List<OfflineActivity>, context: ContextSnapshot): List<Recommendation> {
+        // ...hard filters...
+        val score = rules.sumOf { it.weight * it.score(candidate, context) }
+        val reasons = rules.filter { it.score(candidate, context) == 1.0 }.mapNotNull { it.reason }
+        // ...
+    }
+}
 ```
 
-**Rationale:** [Explain why the pattern was selected.]
+**Rationale:** Strategy makes each rule small and testable in isolation, and new context signals (for example, location type) can be added as a new class without modifying the recommender. Negative weights turn a rule into a penalty without special cases, and keeping weights in one place makes it easy to align them with the Flutter implementation.
 
-### 7.2 [Design Pattern] – Kotlin
+### 7.2 Observer – Kotlin
 
-- **Pattern:** [Pattern name]
-- **Responsible:** [Name]
+- **Pattern:** Observer
+- **Responsible:** Sara González
 
-**Problem addressed:** [Problem]
+**Problem addressed:** Screen-time data changes on its own: a background WorkManager job writes new totals to the database every 15 minutes. The statistics view must reflect those changes without the user refreshing manually and without the view querying the database directly.
 
-**Implementation:** [Implementation]
+**Implementation:** Room DAOs return `Flow`s that emit whenever a table changes. `StatsViewModel` combines three of them (today's apps, this week and last week), builds the UI state, and publishes it through a `StateFlow`. `StatsScreen` observes that state with `collectAsStateWithLifecycle` and redraws automatically.
 
 ```kotlin
-// [Code snippet]
+combine(
+    repository.observeAppUsage(todayStr),
+    repository.observeDailyStats(monday.toString(), sunday.toString()),
+    repository.observeDailyStats(lastMonday.toString(), lastSunday.toString())
+) { apps, thisWeek, lastWeek ->
+    val summary = buildWeeklySummaryUseCase.buildSummary(thisWeek, lastWeek, monday, todayStr)
+    StatsUiState.Content(
+        totalMs = apps.sumOf { it.foregroundMs },
+        apps = apps.sortedByDescending { it.foregroundMs },
+        weeklySummary = summary,
+        reduction = calculateReductionUseCase.calculate(baseline, summary.weeklyAverageMs)
+    )
+}.collect { state -> _uiState.value = state }
 ```
 
-**Rationale:** [Rationale]
+**Rationale:** The chain Room → Flow → ViewModel → StateFlow → UI keeps the view always consistent with the stored data, decouples the background worker from the screen, and fits naturally with MVVM: the view only observes state, and the ViewModel is the only one that changes it.
 
 ### 7.3 [Design Pattern] – Kotlin
 
@@ -475,14 +511,14 @@ MVVM was selected because BreakLoop contains several independent functionalities
 
 ### 8.1 Performance
 
-- **Tactic:** [Tactic]
-- **Quality scenario(s):** [Q#]
-- **Platform(s):** [Kotlin / Flutter / Backend]
-- **Responsible:** [Name(s)]
+- **Tactic:** Bounded response time (timeouts) and caching
+- **Quality scenario(s):** Q1, Q10
+- **Platform(s):** Kotlin
+- **Responsible:** Sara González
 
-**Implementation:** [Describe how performance is addressed.]
+**Implementation:** The context-aware recommendation caps the location lookup at 2 s, the weather API at 1.5 s, and the whole weather step at 2.5 s; if any is exceeded, the suggestion is still shown without weather. Weather results are cached for 30 minutes, and the activity catalog is read once and kept in memory. Screen-time tracking uses a periodic WorkManager job instead of a continuously running service, and reads Android's recorded events instead of measuring time actively.
 
-**Rationale:** [Explain why this tactic was selected.]
+**Rationale:** Q1 requires a suggestion in under 3 seconds regardless of network conditions, and Q10 requires tracking with minimal battery and CPU impact.
 
 ### 8.2 Scalability
 
@@ -507,26 +543,24 @@ MVVM was selected because BreakLoop contains several independent functionalities
 **Rationale:** [Rationale]
 
 ### 8.4 Reliability / Availability
+- **Tactic:** Graceful degradation and local-first storage
+- **Quality scenario(s):** Q2, Q6, Q8, Q11
+- **Platform(s):** Kotlin
+- **Responsible:** Sara González
 
-- **Tactic:** [Tactic]
-- **Quality scenario(s):** [Q#]
-- **Platform(s):** [Platform]
-- **Responsible:** [Name(s)]
+**Implementation:** The activity catalog is bundled in the app as JSON, so recommendations work without internet (with an "Offline-based" label). Missing context (no weather, no interests, no history) contributes a neutral score instead of failing. Usage data is written to Room first, and each day is recalculated from scratch, so repeated or interrupted runs never duplicate or lose data. When usage access is revoked, the Stats view shows a dedicated state with a button to restore it instead of showing zero usage.
 
-**Implementation:** [Describe how failures, connectivity problems, synchronization, or service interruptions are handled.]
-
-**Rationale:** [Rationale]
+**Rationale:** Recommendations and statistics must remain usable offline, for new users, and when permissions or services are unavailable.
 
 ### 8.5 Privacy
+- **Tactic:** Data minimization
+- **Quality scenario(s):** Q9
+- **Platform(s):** Kotlin
+- **Responsible:** Sara González
 
-- **Tactic:** [Tactic]
-- **Quality scenario(s):** [Q#]
-- **Platform(s):** [Platform]
-- **Responsible:** [Name(s)]
+**Implementation:** Only approximate location is requested (`ACCESS_COARSE_LOCATION`), and coordinates are rounded to two decimals (about 1 km) before being sent to the weather API, so the exact position never leaves the device. Per-app usage and activity logs are stored locally. The location request explains that it is only used to check the weather.
 
-**Implementation:** [Describe how user data and sensitive usage information are protected.]
-
-**Rationale:** [Rationale]
+**Rationale:** Weather only needs the user's general area, and usage data is sensitive, so BreakLoop collects and shares the minimum needed for each feature.
 
 ---
 
