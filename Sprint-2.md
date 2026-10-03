@@ -254,7 +254,7 @@ Authentication allows the application to identify each user and provide a person
     </td>
 
     <td align="center">
-      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+       <img width="246" height="546" alt="signup" src="https://github.com/user-attachments/assets/07b73120-08b3-4850-917a-41646e49580d" />
     </td>
   </tr>
 </table>
