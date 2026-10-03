@@ -187,32 +187,32 @@ Interviews identified boredom and unstructured time as key triggers for excessiv
 
 ### 3.5 Smart Feature
 
-- **Functionality:** [Name]
-- **Views:** 
-- **Responsible:** Juan Felipe Camelo / Hernán Ramírez
+- **Functionality:** Daily Screen-Time Goal
+- **Business Question:** BQ15 – How much remaining screen time does the user have available today, based on their defined daily goal?
+- **Responsible:** Juan Felipe Camelo
+- **Backlog IDs:** STA-01, GOAL-04 (manual goal only), GOAL-05 (current streak only), SET-04
 
-**Description:**  
-This functionality uses [logic/data/algorithm/etc.] to [what the feature does]. Based on [input or user information], the application [action/result].
+**Description:** The Home screen shows a card with today's screen time. The user taps the gear icon on the card to set a personal daily goal in hours and minutes. Once a goal exists, the card shows the percentage of the goal already used and the time remaining, and changes color with the situation: green while under 80 % of the goal, orange from 80 % to 100 %, and red once the goal is exceeded. If no goal is set, the card invites the user to set one.
 
-**Justification:**  
-This functionality provides a more personalized or intelligent experience by [explain why it is "smart"]. It helps users [benefit] by [specific outcome].
+Two related behaviors use the same calculation:
 
-### Evidence
+- **Goal-exceeded notification.** When today's screen time passes the goal, the phone posts one notification saying how far over the goal the user is, even if BreakLoop is closed. A background task checks this about every 15 minutes and when the app opens. The notification is sent at most once per day, and again if the user changes the goal.
+- **Streak.** The top bar shows how many consecutive completed days ended at or under the goal. It drops to 0 when today exceeds the goal.
 
-<table align="center">
-  <tr>
-    <th>Kotlin</th>
-    <th>Flutter</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img width="350" alt="Kotlin smart feature" src="KOTLIN_IMAGE_URL" />
-    </td>
-    <td align="center">
-      <img width="350" alt="Flutter smart feature" src="FLUTTER_IMAGE_URL" />
-    </td>
-  </tr>
-</table>
+**Justification:** The persona sets screen-time limits but extends them once she reaches the cap. Showing the remaining allowance before the limit is reached, and warning at 80 %, gives her the information while she can still act on it. The notification covers the case where she is in another app and never opens BreakLoop.
+
+**Evidence:**
+
+| On track | Near the limit | Goal exceeded |
+|---|---|---|
+| <img alt="time_left_timer_green" src="https://github.com/user-attachments/assets/ea471c1d-7063-4106-beff-76fd59fec116" /> |
+<img alt="time_left_timer_yellow" src="https://github.com/user-attachments/assets/a76a1e51-4019-426e-a85b-7b3ffc7cf1b2" /> | 
+<img alt="time_left_timer_red" src="https://github.com/user-attachments/assets/19b7f9c8-3334-4cd5-a893-39bab23d981b" />
+|
+
+| Goal configuration | Notification |
+|---|---|
+|<img alt="set_goal" src="https://github.com/user-attachments/assets/89872ddf-f304-4a4e-96dd-176905a5b4f6" />|<img alt="notification" src="https://github.com/user-attachments/assets/c2ceae2f-d443-467b-8b8f-34765434f031" />|
 
 ### 3.6 Authentication
 
