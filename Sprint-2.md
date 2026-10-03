@@ -198,7 +198,7 @@ This functionality provides a more personalized or intelligent experience by [ex
       <img width="350" alt="Kotlin smart feature" src="KOTLIN_IMAGE_URL" />
     </td>
     <td align="center">
-<img width="350" alt="fluttersmart feature" src="flutter" />
+      <img width="350" alt="Flutter smart feature" src="FLUTTER_IMAGE_URL" />
     </td>
   </tr>
 </table>
@@ -236,34 +236,23 @@ Authentication allows the application to identify each user and provide a person
 ### 3.7 External Service and Backend Connection
 
 - **Functionality:** Focus Session Data Storage and Synchronization
-- **External service / backend:** Firebase Firestore
+- **External service / backend:** pring Boot Backend deployed on Google Cloud Run + Firebase Firestore
 - **Views:** Focus Session View
 - **Responsible:** Valentina Jiménez / Laura Muñoz
 
 **Description:**  
-This functionality stores the data generated during Focus Sessions and synchronizes it with the Firebase Firestore backend. When a session is completed or abandoned, the application creates a session record containing information such as its duration, start time, status, and earned XP. The data is first stored locally and then synchronized with Firestore. Sessions that have not been synchronized remain marked as pending until the application successfully uploads them.
+This functionality connects the Android application with the BreakLoop backend deployed on Google Cloud Run. The Focus View sends completed or interrupted focus sessions to the backend, which stores the session information in Firebase Firestore. The application communicates with the backend through REST endpoints to save and retrieve focus session data, including the session duration, type, status, and XP earned.
 
 **Justification:**  
-Using local storage together with a remote backend allows the application to preserve Focus Session data and synchronize it with the user's account. This supports the functionality by providing persistent session records and allows the application to keep user data available for future analysis and statistics.
+Connecting the application to the backend allows focus session data to be persisted beyond the local device and associated with the user's account. This supports the Focus Mode functionality by enabling the application to store and retrieve session history, providing a foundation for tracking users' focus behavior and generating statistics over time.
 
 ### Evidence
 
-<table align="center">
-  <tr>
-    <th>Kotlin</th>
-    <th>Flutter</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img width="350" alt="Kotlin backend connection" src="KOTLIN_IMAGE_URL" />
-    </td>
-    <td align="center">
-      <img width="150" alt="Flutter backend connection" src="https://github.com/user-attachments/assets/418073c9-2245-445b-90b7-8bc6d1081b1e"" />
-<img width="150" alt="Flutter backend connection" src="https://github.com/user-attachments/assets/987d7152-db9a-4343-8cd7-4cc8e62608c9" />
-<img width="150" alt="Flutter backend connection" src="https://github.com/user-attachments/assets/076b4108-b0db-4246-86b8-e4bdbe5d00d5" />
-    </td>
-  </tr>
-</table>
+### Evidence
+| Kotlin | Flutter | Cloud Server |
+|---|---|---|
+|<img alt="imagen" src="https://github.com/user-attachments/assets/35f15e70-704c-479d-909f-d2112c881a69" /> | <img alt="imagen" src="https://github.com/user-attachments/assets/dce03199-d567-40b4-9ce2-74283641dbc4" /> | <img  alt="imagen" src="https://github.com/user-attachments/assets/0b0dd5c7-988c-43e1-a89d-6701317ecea0" /> |
+|<img  alt="imagen" src="https://github.com/user-attachments/assets/5602c77e-582a-4eba-8b7d-c30c8fd028e8" />| <img alt="imagen" src="https://github.com/user-attachments/assets/21c3144c-8c98-4ec2-9ffb-a2d0975e53ec" /> |  |
 
 ---
 
