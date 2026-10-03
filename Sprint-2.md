@@ -235,16 +235,16 @@ Authentication allows the application to identify each user and provide a person
 
 ### 3.7 External Service and Backend Connection
 
-- **Functionality:** [Name]
-- **External service / backend:** [Name of service]
-- **Views:** 
+- **Functionality:** Focus Session Data Storage and Synchronization
+- **External service / backend:** Firebase Firestore
+- **Views:** Focus Session View
 - **Responsible:** Valentina Jiménez / Laura Muñoz
 
 **Description:**  
-This functionality connects the application with [backend / API / external service] to [retrieve, store, or process data]. The application [briefly explain the interaction between the app and the service].
+This functionality stores the data generated during Focus Sessions and synchronizes it with the Firebase Firestore backend. When a session is completed or abandoned, the application creates a session record containing information such as its duration, start time, status, and earned XP. The data is first stored locally and then synchronized with Firestore. Sessions that have not been synchronized remain marked as pending until the application successfully uploads them.
 
 **Justification:**  
-Connecting the application to an external service allows [main benefit]. This supports the functionality by enabling [specific capability] and allows the application to [user-facing result].
+Using local storage together with a remote backend allows the application to preserve Focus Session data and synchronize it with the user's account. This supports the functionality by providing persistent session records and allows the application to keep user data available for future analysis and statistics.
 
 ### Evidence
 
