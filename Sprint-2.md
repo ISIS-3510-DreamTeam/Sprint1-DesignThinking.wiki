@@ -731,20 +731,20 @@ Representing the ViewModel's condition as an explicit enum makes every possible 
 
 ### 7.9 Repository– Flutter
 
-- **Pattern:** State
+- **Pattern:** Repository
 - **Responsible:** Hernán Ramírez
 
 **Problem addressed:**  
-The UI for authentication and goal-tracking screens needs to render different content and behavior depending on what is happening internally (loading data, waiting for setup, showing an error, etc.), without scattering conditional checks across the widget tree.
+ViewModels need to read and persist data (user credentials, goal settings, screen-time usage) without being coupled to the specific data source (Firebase Auth, local device storage, Android's usage-stats API), so that the source can be tested, mocked, or swapped without changing business logic.
 
 **Implementation:**  
 
+<img width="589" height="478" alt="repo" src="https://github.com/user-attachments/assets/879de0ad-fa8f-448e-9a79-3755fc21b7e5" />
 
-<img width="589" height="308" alt="state" src="https://github.com/user-attachments/assets/a8473518-b447-4326-ad3c-308c90f71f37" />
 
 
 **Rationale:**  
-Representing the ViewModel's condition as an explicit enum makes every possible state visible and exhaustive at compile time (the switch won't compile if a case is missing), instead of relying on combinations of booleans that could produce invalid or ambiguous states. The same pattern is used in PasswordResetViewModel (ResetStatus), keeping state handling consistent across the app.
+Each repository (AuthRepository, GoalsRepository) hides its underlying data source behind a small set of methods and a stream for reactive updates. This isolates the rest of the app from specific APIs (Firebase, shared_preferences). This allows that a future change, such as moving goal storage from local device persistence to cloud sync, only requires modifying GoalsRepository internally, with no changes to GoalsViewModel or any view.
 
 
 
