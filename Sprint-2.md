@@ -359,7 +359,7 @@ Connecting the application to the backend allows focus session data to be persis
 | BQ | Platform | Responsible | Data Used | Analysis | Result / Visualization |
 |---|---|---|---|---|---|
 | BQ11 | Kotlin | Sara González | `activity_logs` (activityId, source, completedAt), joined with the activity catalog to obtain each category | For each category, acceptance = activities started from a suggestion (source = RECOMMENDED) and completed, divided by all recommended activities started in that category. Categories are ranked by this rate. | [Result / link] |
-| BQ15 | Kotlin | Juan Felipe Camelo | Today's screen time (`daily_usage_stats.screenTimeMs`, local Room database) and the user's daily goal (`daily_goal_ms`, DataStore) | Remaining = goal − used; percentage = used ÷ goal; state: not set, on track (< 80 %), near limit (80–100 %), exceeded (> 100 %) | Home card with time used, % of goal and time left; notification when exceeded; streak badge in the top bar |
+| BQ15 | Kotlin | Juan Felipe Camelo | Today's screen time (daily_usage_stats.screenTimeMs, local Room database) and the user's daily goal (daily_goal_ms, DataStore) | Remaining = goal − used; percentage = used ÷ goal; state: not set, on track (< 80 %), near limit (80–100 %), exceeded (> 100 %) | Home card with time used, % of goal and time left; notification when exceeded; streak badge in the top bar |
 | [BQ#] | Kotlin | Valentina Jimenez | focusSessions (duration, status, startTime, type, xpEarned) stored in Firebase Firestore | Calculates total focus sessions, completed sessions (COMPLETED), abandoned sessions (ABANDONED), completion percentage = completed sessions ÷ total sessions × 100, and average session duration.| Analytics endpoint /api/analytics/focus returning the calculated metrics; can be visualized as completion percentage, completed vs. abandoned sessions, and average duration. |
 | BQ5 | Flutter | Laura Muñoz | `focus_sessions` (`durationSeconds`, `sessionStatus`, `startedAt`, `sessionType`, `earnedXp`) stored locally and synchronized with Firebase Firestore | Calculates the number of completed and abandoned sessions, completion percentage, average session duration, and total XP earned to show users their Pomodoro session consistency. | Focus Session statistics showing completed vs. abandoned sessions, completion percentage, average duration, and XP earned. |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
@@ -442,7 +442,7 @@ MVVM was selected because BreakLoop contains several independent functionalities
 |---|---|---|---|
 | Strategy | Kotlin | `RecommendActivityUseCase` and the `ScoringRule` implementations (`domain/recommendation/`) | Sara González |
 | Observer | Kotlin | `StatsViewModel` (Room `Flow` → `combine` → `StateFlow`) and `StatsScreen` | Sara González |
-| State | Kotlin | `GoalProgress`, `CalculateGoalProgressUseCase`, `ScreenTimeGoalCard`, `GoalExceededChecker` | Juan Felipe Camelo |
+| State | Kotlin | GoalProgress, CalculateGoalProgressUseCase, ScreenTimeGoalCard, GoalExceededChecker | Juan Felipe Camelo |
 | Observer | Flutter | `ScreenTimeProgressViewModel` (`ChangeNotifier`) and `ScreenTimeProgressPage` (`context.watch`, `WidgetsBindingObserver`) (`screen_time_progress/`) | Pablo Ramírez |
 | Repository | Flutter | `ScreenTimeRepository` and `UsageStatsScreenTimeRepository` (`screen_time_progress/data/`) | Pablo Ramírez |
 | Adapter | Flutter | `SensorsPlusAccelerometerAdapter` and `IAccelerometerService` (`phone_check/`) | Laura Muñoz |
