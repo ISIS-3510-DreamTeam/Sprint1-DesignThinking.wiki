@@ -135,7 +135,8 @@ This functionality helps users know whether their screen time is really going do
   </tr>
   <tr>
     <td align="center">
-      <img width="350" alt="Kotlin Type 2 BQ" src="KOTLIN_IMAGE_URL" />
+<img width="350" height="871" alt="Screenshot 2026-10-03 at 3 46 03 AM" src="https://github.com/user-attachments/assets/44dd6046-8b87-403b-ba1a-7d076cb1a5bd" />
+
     </td>
     <td align="center">
       <img width="350"  alt="image" src="https://github.com/user-attachments/assets/24397764-e942-4291-ac0c-7d5e61039804" />
