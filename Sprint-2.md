@@ -106,7 +106,6 @@ This functionality helps users understand their phone-checking behavior beyond t
   <tr>
     <td align="center">
       <img width="350" alt="Kotlin sensor feature" src="https://github.com/user-attachments/assets/ac9a2e7f-0de1-4af2-8a96-28c05d1363ae" />
-
     </td>
     <td align="center">
       <img width="350" alt="Flutter sensor feature" src="https://github.com/user-attachments/assets/0d3fd029-0b4b-405b-aa09-11041a455b62" />
