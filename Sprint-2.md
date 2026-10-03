@@ -566,4 +566,4 @@ combine(
 
 ## 9 Ethics Video
 
-[Insert link to ethics video]
+[YouTube Link to the video](https://youtu.be/9Xnk0tNf0UA)
