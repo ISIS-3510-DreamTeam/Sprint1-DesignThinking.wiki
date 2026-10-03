@@ -252,7 +252,6 @@ Authentication allows the application to identify each user and provide a person
     <td align="center">
       <img width="350" alt="sign_up" src="https://github.com/user-attachments/assets/af558d37-183e-489f-b28b-b2034ffba7fa" />
     </td>
-
     <td align="center">
        <img width="246" height="546" alt="signup" src="https://github.com/user-attachments/assets/07b73120-08b3-4850-917a-41646e49580d" />
     </td>
@@ -268,7 +267,6 @@ Authentication allows the application to identify each user and provide a person
     <td align="center"> 
       <img width="350" alt="ask_for_recovery" src="https://github.com/user-attachments/assets/51bfee25-f06a-4276-9ca7-2e68ab302622" />
     </td>
-
     <td align="center">
       <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
     </td>
@@ -284,7 +282,6 @@ Authentication allows the application to identify each user and provide a person
     <td align="center">      
       <img width="350" alt="email_for_recovery" src="https://github.com/user-attachments/assets/9373e5cf-566b-4c83-9537-603381fd0527" />
     </td>
-
     <td align="center">
       <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
     </td>
