@@ -257,14 +257,13 @@ This functionality connects the Android application with the BreakLoop backend d
 **Justification:**  
 Connecting the application to the backend allows focus session data to be persisted beyond the local device and associated with the user's account. This supports the Focus Mode functionality by enabling the application to store and retrieve session history, providing a foundation for tracking users' focus behavior and generating statistics over time.
 
-### Evidence
+
 
 ### Evidence
 | Kotlin | Flutter | Cloud Server |
 |---|---|---|
-|<img alt="imagen" src="https://github.com/user-attachments/assets/35f15e70-704c-479d-909f-d2112c881a69" /> | <img alt="imagen" src="https://github.com/user-attachments/assets/dce03199-d567-40b4-9ce2-74283641dbc4" /> | <img  alt="imagen" src="https://github.com/user-attachments/assets/0b0dd5c7-988c-43e1-a89d-6701317ecea0" /> |
-|<img  alt="imagen" src="https://github.com/user-attachments/assets/5602c77e-582a-4eba-8b7d-c30c8fd028e8" />| <img alt="imagen" src="https://github.com/user-attachments/assets/21c3144c-8c98-4ec2-9ffb-a2d0975e53ec" /> |  |
-
+| <img alt="imagen" src="https://github.com/user-attachments/assets/35f15e70-704c-479d-909f-d2112c881a69" width="150"/> | <img alt="imagen" src="https://github.com/user-attachments/assets/dce03199-d567-40b4-9ce2-74283641dbc4" width="200"/><br><img alt="image" src="https://github.com/user-attachments/assets/21f9fd83-84c2-4315-877f-eb9d6c81703a" width="200"/> | <img alt="imagen" src="https://github.com/user-attachments/assets/0b0dd5c7-988c-43e1-a89d-6701317ecea0" width="600"/> |
+| <img alt="imagen" src="https://github.com/user-attachments/assets/5602c77e-582a-4eba-8b7d-c30c8fd028e8" width="200"/> | <img alt="imagen" src="https://github.com/user-attachments/assets/21c3144c-8c98-4ec2-9ffb-a2d0975e53ec" width="200"/> | |
 ---
 
 ## 4. Analytics Pipeline
