@@ -203,6 +203,8 @@ Two related behaviors use the same calculation:
 
 **Evidence:**
 
+**Kotlin:**
+
 | On track | Near the limit | Goal exceeded |
 |---|---|---|
 |<img alt="time_left_timer_green" src="https://github.com/user-attachments/assets/ea471c1d-7063-4106-beff-76fd59fec116" />|<img alt="time_left_timer_yellow" src="https://github.com/user-attachments/assets/a76a1e51-4019-426e-a85b-7b3ffc7cf1b2" /> |<img alt="time_left_timer_red" src="https://github.com/user-attachments/assets/19b7f9c8-3334-4cd5-a893-39bab23d981b" />|
@@ -210,6 +212,9 @@ Two related behaviors use the same calculation:
 | Goal configuration | Notification |
 |---|---|
 |<img alt="set_goal" src="https://github.com/user-attachments/assets/89872ddf-f304-4a4e-96dd-176905a5b4f6" />|<img alt="notification" src="https://github.com/user-attachments/assets/c2ceae2f-d443-467b-8b8f-34765434f031" />|
+
+
+**Kotlin:**
 
 ### 3.6 Authentication
 
@@ -232,8 +237,56 @@ Authentication allows the application to identify each user and provide a person
   </tr>
   <tr>
     <td align="center">
-      <img width="350" alt="Kotlin authentication" src="KOTLIN_IMAGE_URL" />
+      <img width="350" alt="login" src="https://github.com/user-attachments/assets/ae2bffa3-38d7-42d2-8502-aea02387f11c" />
     </td>
+    <td align="center">
+      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="350" alt="sign_up" src="https://github.com/user-attachments/assets/af558d37-183e-489f-b28b-b2034ffba7fa" />
+    </td>
+
+    <td align="center">
+      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center"> 
+      <img width="350" alt="ask_for_recovery" src="https://github.com/user-attachments/assets/51bfee25-f06a-4276-9ca7-2e68ab302622" />
+    </td>
+
+    <td align="center">
+      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <th>Kotlin</th>
+    <th>Flutter</th>
+  </tr>
+  <tr>
+    <td align="center">      
+      <img width="1550" height="952" alt="email_for_recovery" src="https://github.com/user-attachments/assets/9373e5cf-566b-4c83-9537-603381fd0527" />
+    </td>
+
     <td align="center">
       <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
     </td>
