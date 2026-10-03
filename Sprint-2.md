@@ -80,7 +80,7 @@ The application includes several functionalities that address different user nee
 | Context-aware | Adapts the application behavior based on contextual information about the user or device. |
 | Smart Feature | Provides intelligent or automated behavior based on collected information or predefined conditions. |
 | Authentication | Allows users to authenticate and access the application securely. |
-| External Service / Backend | Connects the application with an external service or backend to exchange or process data. |
+| External Service / Backend | Stores Focus Session data locally and synchronizes unsynced sessions with the Firebase Firestore backend. |
 
 </div>
 
