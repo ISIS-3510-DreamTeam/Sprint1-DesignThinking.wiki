@@ -435,7 +435,7 @@ MVVM was selected because BreakLoop contains several independent functionalities
 |---|---|---|---|
 | Strategy | Kotlin | `RecommendActivityUseCase` and the `ScoringRule` implementations (`domain/recommendation/`) | Sara González |
 | Observer | Kotlin | `StatsViewModel` (Room `Flow` → `combine` → `StateFlow`) and `StatsScreen` | Sara González |
-| [Pattern] | Kotlin | [Class / module] | [Name] |
+| State | Kotlin | `GoalProgress`, `CalculateGoalProgressUseCase`, `ScreenTimeGoalCard`, `GoalExceededChecker` | Juan Felipe Camelo |
 | [Pattern] | Kotlin | [Class / module] | [Name] |
 | Adapter | Flutter | `SensorsPlusAccelerometerAdapter` and `IAccelerometerService` (`phone_check/`) | Laura Muñoz |
 | Repository | Flutter | `FocusSessionRepository` and `PhoneCheckRepository` (`data/`) | Laura Muñoz |
