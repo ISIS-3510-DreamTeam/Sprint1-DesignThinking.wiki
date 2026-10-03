@@ -30,7 +30,7 @@ The implemented solution includes features related to phone sensors, user authen
 | Sara González | Kotlin | MVVM | Strategy<br>Observer | Progress & Statistics View<br>Offline Activities View<br>Activity Detail View | Context-Aware Functionality<br><br>Type 2 BQ: Screen-Time Reduction Progress (BQ3) |
 | Juan Felipe Camelo | Kotlin | MVVM | State <br> Repository | Login, Sign-up, Recover Password, Home (V1) | Account Authentication; Daily Screen-Time Goal |
 | Valentina Jiménez | Kotlin | MVVM | Repository <br> Adapter | Focus View <br> Detailed Statistics View | Backend / External Service Connection<br><br>Phone-checking behavior detection |
-| Hernán Ramírez | Flutter | MVVM | [Pattern 1]<br>[Pattern 2] | Login / Authentication View<br>[V2] | User Authentication<br>Smart Feature |
+| Hernán Ramírez | Flutter | MVVM | State <br> Repository | Login / Authentication View<br>[V2] | User Authentication<br>Smart Feature |
 | Pablo Ramírez | Flutter | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View<br>[V2] | BQ2 Screen-Time Reduction Progress<br><br>Context-Aware Functionality |
 | Laura Muñoz | Flutter | MVVM | Adapter<br>Repository | Detailed Statistics View<br> Focus View  | Phone-checking behavior detection<br><br>Backend / External Service Connection |
 
