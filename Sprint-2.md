@@ -447,6 +447,9 @@ MVVM was selected because BreakLoop contains several independent functionalities
 | Repository | Flutter | `ScreenTimeRepository` and `UsageStatsScreenTimeRepository` (`screen_time_progress/data/`) | Pablo Ramírez |
 | Adapter | Flutter | `SensorsPlusAccelerometerAdapter` and `IAccelerometerService` (`phone_check/`) | Laura Muñoz |
 | Repository | Flutter | `FocusSessionRepository` and `PhoneCheckRepository` (`data/`) | Laura Muñoz |
+| Dependency Injection | Kotlin / Java| FirebaseConfig, where FirebaseApp and Firestore are provided as Spring beans and injected into controllers/services | Valentina Jimenez |
+| Repository | Kotlin | FocusSessionRepository, which abstracts local persistence of Focus sessions using RoomFocusSessionRepository, which abstracts local persistence of Focus sessions using Room | Valentina Jimenez |
+| Adapter / API abstraction| Kotlin | FocusApi, which abstracts communication between the Android application and the Spring Boot backend through Retrofit | Valentina Jimenez |
 
 ### 7.1 Strategy – Kotlin
 
