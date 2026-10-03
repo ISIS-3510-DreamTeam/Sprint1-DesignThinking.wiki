@@ -712,7 +712,7 @@ class ScreenTimeProgressViewModel extends ChangeNotifier {
 **Rationale:**  
 Repository separates the progress calculations from the way the data is obtained. The ViewModel only asks for the daily records and the permission status, without knowing anything about platform channels or Android APIs, which keeps it simpler and easier to maintain. It also makes the feature easier to extend: a future data source, such as screen-time data synchronized with Firestore, can be added as a new implementation of the interface without modifying the ViewModel or the view.
 
-### 7.8 Repository – Flutter
+### 7.8 State– Flutter
 
 - **Pattern:** State
 - **Responsible:** Hernán Ramírez
@@ -728,6 +728,25 @@ The UI for authentication and goal-tracking screens needs to render different co
 
 **Rationale:**  
 Representing the ViewModel's condition as an explicit enum makes every possible state visible and exhaustive at compile time (the switch won't compile if a case is missing), instead of relying on combinations of booleans that could produce invalid or ambiguous states. The same pattern is used in PasswordResetViewModel (ResetStatus), keeping state handling consistent across the app.
+
+### 7.9 Repository– Flutter
+
+- **Pattern:** State
+- **Responsible:** Hernán Ramírez
+
+**Problem addressed:**  
+The UI for authentication and goal-tracking screens needs to render different content and behavior depending on what is happening internally (loading data, waiting for setup, showing an error, etc.), without scattering conditional checks across the widget tree.
+
+**Implementation:**  
+
+
+<img width="589" height="308" alt="state" src="https://github.com/user-attachments/assets/a8473518-b447-4326-ad3c-308c90f71f37" />
+
+
+**Rationale:**  
+Representing the ViewModel's condition as an explicit enum makes every possible state visible and exhaustive at compile time (the switch won't compile if a case is missing), instead of relying on combinations of booleans that could produce invalid or ambiguous states. The same pattern is used in PasswordResetViewModel (ResetStatus), keeping state handling consistent across the app.
+
+
 
 
 ---
