@@ -212,7 +212,14 @@ Two related behaviors use the same calculation:
 |<img alt="set_goal" src="https://github.com/user-attachments/assets/89872ddf-f304-4a4e-96dd-176905a5b4f6" />|<img alt="notification" src="https://github.com/user-attachments/assets/c2ceae2f-d443-467b-8b8f-34765434f031" />|
 
 
-**Kotlin:**
+**Flutter:**
+| Near the limit  | Goal exceeded |
+|---|---|
+|<img width="393" height="183" alt="below limit" src="https://github.com/user-attachments/assets/a645780f-bcdf-4e26-a882-89ff86c18a85" />|<img width="393" height="205" alt="exceded limit" src="https://github.com/user-attachments/assets/225ffbd1-0e28-46ee-8e60-65e1d429e00b" />|
+
+| Goal configuration | 
+|---|
+|<img width="393" height="241" alt="goal" src="https://github.com/user-attachments/assets/29a3f128-8697-4740-990e-b22f15bce45f" />|
 
 ### 3.6 Authentication
 
