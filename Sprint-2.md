@@ -61,7 +61,7 @@ Por si alguien va a agregar otra :)
 
 | BQ | Change | Reason |
 |---|---|---|
-| [BQ#] | [What changed] | [Why it changed] |
+| BQ15 (new) | Added a new Type 2 question: "How much remaining screen time does the user have available today, based on their defined daily goal?" | The Sprint 1 list had no question about the daily goal, although View 1 (Home) already showed a screen-time card with "% vs. goal" and "remaining daily allowance". The new question makes that card answer a stated BQ. |
 
 ---
 
