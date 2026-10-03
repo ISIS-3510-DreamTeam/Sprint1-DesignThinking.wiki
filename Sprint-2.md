@@ -450,6 +450,8 @@ MVVM was selected because BreakLoop contains several independent functionalities
 | Dependency Injection | Kotlin / Java| FirebaseConfig, where FirebaseApp and Firestore are provided as Spring beans and injected into controllers/services | Valentina Jimenez |
 | Repository | Kotlin | FocusSessionRepository, which abstracts local persistence of Focus sessions using RoomFocusSessionRepository, which abstracts local persistence of Focus sessions using Room | Valentina Jimenez |
 | Adapter / API abstraction| Kotlin | FocusApi, which abstracts communication between the Android application and the Spring Boot backend through Retrofit | Valentina Jimenez |
+| State | Flutter| PasswordResetView and GoalsStatusView, in both the visual component is dependent on some state | Hernán Ramírez|
+| Repository| Flutter| AuthRepository centralizes and exposes the firebase-auth functionalities | Hernán Ramírez |
 
 ### 7.1 Strategy – Kotlin
 
