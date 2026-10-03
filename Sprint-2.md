@@ -31,7 +31,7 @@ The implemented solution includes features related to phone sensors, user authen
 | Juan Felipe Camelo | Kotlin | MVVM | State <br> Repository | Login, Sign-up, Recover Password, Home (V1) | Account Authentication; Daily Screen-Time Goal |
 | Valentina Jiménez | Kotlin | MVVM | Repository <br> Adapter | Focus View <br> Detailed Statistics View | Backend / External Service Connection<br><br>Phone-checking behavior detection |
 | Hernán Ramírez | Flutter | MVVM | State <br> Repository | Login, Sign-up, Recover Password, Home | User Authentication,<br> Smart-feature (personalized objectives) |
-| Pablo Ramírez | Flutter | MVVM | Observer<br>[Pattern 2] | Progress & Statistics View<br>[V2] | BQ2 Screen-Time Reduction Progress<br><br>Context-Aware Functionality |
+| Pablo Ramírez | Flutter | MVVM | Observer<br>Repository | Progress & Statistics View<br>Offline Activities View<br>Activity Detail View | BQ2 Screen-Time Reduction Progress<br><br>Context-Aware Functionality |
 | Laura Muñoz | Flutter | MVVM | Adapter<br>Repository | Detailed Statistics View<br> Focus View  | Phone-checking behavior detection<br><br>Backend / External Service Connection |
 
 
@@ -49,7 +49,7 @@ The implemented solution includes features related to phone sensors, user authen
 | Juan Felipe Camelo | Kotlin  | How much remaining screen time does the user have available today, based on their defined daily goal? | Type 2 | It gives the user an immediate, clear and visible number on the Home screen: how much of today's allowance is used and how much is left. It is the direct, per-day complement of BQ3, which measures the weekly reduction. |
 | Valentina Jiménez | Kotlin  | How much does Focus Mode help users maintain uninterrupted study or work sessions?| Type 2 | Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
 | Hernán Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
-| Pablo Ramírez | Flutter  | How much does users' weekly screen time decrease after using the app's interventions?| Type 2  | [Why this BQ was selected] |
+| Pablo Ramírez | Flutter  | How much does users' weekly screen time decrease after using the app's interventions?| Type 2  | This BQ was selected because it directly measures the main goal of BreakLoop, which is helping users reduce their screen time. The answer is delivered to the user in the Progress & Statistics view, which compares their current weekly average with their first week of use and shows the change as a percentage. Instead of only showing how much they used their phone, this gives users clear feedback on whether their habits are improving, which helps them stay motivated and decide whether to keep or adjust their behavior.  |
 | Laura Muñoz | Flutter  | What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected? | Type 1 | This BQ was selected to measure the coverage and compatibility of the phone-checking detection feature. Since the feature relies on the device's accelerometer, identifying users whose devices lack this sensor helps determine how many active users can use the feature and which device models or operating systems may be affected. |
 
 </div>
@@ -57,7 +57,6 @@ The implemented solution includes features related to phone sensors, user authen
 
 ### 2.2 BQ Changes from Sprint 1
 
-Por si alguien va a agregar otra :) 
 
 | BQ | Change | Reason |
 |---|---|---|
@@ -135,8 +134,7 @@ This functionality helps users know whether their screen time is really going do
   </tr>
   <tr>
     <td align="center">
-<img width="350" height="871" alt="Screenshot 2026-10-03 at 3 46 03 AM" src="https://github.com/user-attachments/assets/44dd6046-8b87-403b-ba1a-7d076cb1a5bd" />
-
+<img width="350" alt="Screenshot 2026-10-03 at 3 46 03 AM" src="https://github.com/user-attachments/assets/44dd6046-8b87-403b-ba1a-7d076cb1a5bd" />
     </td>
     <td align="center">
       <img width="350"  alt="image" src="https://github.com/user-attachments/assets/24397764-e942-4291-ac0c-7d5e61039804" />
@@ -167,7 +165,7 @@ Interviews identified boredom and unstructured time as key triggers for excessiv
 - **Q2:** without internet, suggestions still come from the catalog bundled in the app, with an "Offline-based" label and no error.
 - **Q8:** a new user with no history or interests still receives suggestions, because rules without data contribute a neutral score.
 
-**Known limitations:** the interest-selection screen (ONB-05) and syncing activity logs to Firestore are planned for the next sprint. If the user leaves the detail view while the timer runs, the session is not recovered.
+**Known limitations:** the interest-selection screen and syncing activity logs to Firestore are planned for the next sprint. If the user leaves the detail view while the timer runs, the session is not recovered.
 ### Evidence
 
 <table align="center">
@@ -284,7 +282,7 @@ Authentication allows the application to identify each user and provide a person
   </tr>
   <tr>
     <td align="center">      
-      <img width="1550" height="952" alt="email_for_recovery" src="https://github.com/user-attachments/assets/9373e5cf-566b-4c83-9537-603381fd0527" />
+      <img width="350" alt="email_for_recovery" src="https://github.com/user-attachments/assets/9373e5cf-566b-4c83-9537-603381fd0527" />
     </td>
 
     <td align="center">
@@ -370,27 +368,31 @@ Connecting the application to the backend allows focus session data to be persis
 
 ### 5.1 Overall Architecture
 
-![Architecture Diagram](IMAGE_URL)
+<img alt="Moviles - Components Diagram" src="https://github.com/user-attachments/assets/90f866c1-4691-4aeb-a95f-8b4b8bc71d0e" />
 
-**Description:** 
+**Description:**  
+The diagram shows the two BreakLoop clients, the native Android app (Kotlin) and the cross-platform app (Flutter), and the components they share. Each client stores data locally (Room / SharedPreferences) and reads usage, sensor and location data from the Android system APIs; the Flutter app does it through a platform channel, sensors_plus and geolocator. Both clients authenticate with Firebase Authentication, get the weather from Open-Meteo, read and write user data in Cloud Firestore, send events to Firebase Analytics, and call the Spring Boot Backend API deployed on Cloud Run through REST / JSON. The backend accesses Cloud Firestore with the Firebase Admin SDK. For analytics, Firestore data is exported on a schedule and Firebase Analytics events are exported to a separate Analytics Store. Each connection is drawn as an interface labeled with the protocol or SDK it uses.
 
-**Rationale:**
+**Rationale:**  
+Both clients connect to the same set of components so that the two apps behave the same way, share one data schema, and produce comparable data for the business questions. Local storage comes first in each client so the app keeps working without connection and syncs when it is back online. Firebase was chosen for authentication, storage and event collection because it removes the need to manage our own infrastructure, while the Spring Boot backend on Cloud Run centralizes the business logic that should not live in the clients and accesses Firestore with administrator privileges. Open-Meteo is called directly by the clients because it is free, needs no API key, and the suggestion can still be shown if the weather is not available. Finally, analytics data is moved to a separate store so that the queries that answer the business questions do not affect the database used by the app.
 
-### 5.2 Components Diagrams
+### 5.2 Class Diagram
 
-#### 5.2.1 Kotlin App Components
+<img alt="Moviles - Class Diagram (2)" src="https://github.com/user-attachments/assets/273c3091-5452-4d18-b4d3-c1d9c272d0f8" />
 
+**Description:**  
+The class diagram shows the BreakLoop domain model, centered on the `User` class. The classes are grouped into the main areas of the app:
+- **Usage tracking:** `DistractingApp`, `DailyStats`, `DailyAppUsage` and `PhoneCheck`.
+- **Goals:** `Goal`.
+- **Offline activities:** `OfflineActivity`, `ActivityLog` and `ContextSnapshot`.
+- **Focus and interventions:** `FocusSession`, `PriorityContact`, the abstract `Intervention` class with its subclasses, `WindDownSchedule` and `ChallengeGate`.
+- **Gamification:** `Pet`.
+- **Social:** `Friendship`, `QuestMembership` and `Quest`.
 
-#### 5.2.2 Flutter App Components
+Fixed sets of values, such as statuses, types and categories, are modeled as enumerations. Relationships use multiplicities, compositions for owned data, generalization for the interventions, and a dependency between `DailyStats` and `PhoneCheck`.
 
-
-#### 5.2.3 Backend and Analytics Components
-
-![Backend Components Diagram](IMAGE_URL)
-
-**Description:**
-
-**Rationale:**
+**Rationale:**  
+`User` is the center of the model because every piece of data in BreakLoop belongs to a user, which also matches how the data is organized in Firestore. Compositions are used when the data has no meaning without its owner (for example, a user's daily statistics or the context saved with an activity log), so it is created and deleted together with it. The offline activity catalog is separated from the activity logs: the catalog is shared by all users, while each log stores what a specific user did and in which context, which is the data the recommender and several business questions rely on. `Intervention` is an abstract class so new types of interventions can be added without changing `FocusSession` or `WindDownSchedule`. Many-to-many relationships that need their own data, such as friendships and quest participation, are modeled as separate classes. Enumerations keep the same values across both apps and the database, and the multiplicities reflect the app rules; for example, a flagged app can trigger many challenge gates so their history can be analyzed. The same model is used by the Kotlin and Flutter apps so both store and read data in the same way.
 
 ### 5.3 Deployment Diagram
 
@@ -436,7 +438,8 @@ MVVM was selected because BreakLoop contains several independent functionalities
 | Strategy | Kotlin | `RecommendActivityUseCase` and the `ScoringRule` implementations (`domain/recommendation/`) | Sara González |
 | Observer | Kotlin | `StatsViewModel` (Room `Flow` → `combine` → `StateFlow`) and `StatsScreen` | Sara González |
 | State | Kotlin | `GoalProgress`, `CalculateGoalProgressUseCase`, `ScreenTimeGoalCard`, `GoalExceededChecker` | Juan Felipe Camelo |
-| [Pattern] | Kotlin | [Class / module] | [Name] |
+| Observer | Flutter | `ScreenTimeProgressViewModel` (`ChangeNotifier`) and `ScreenTimeProgressPage` (`context.watch`, `WidgetsBindingObserver`) (`screen_time_progress/`) | Pablo Ramírez |
+| Repository | Flutter | `ScreenTimeRepository` and `UsageStatsScreenTimeRepository` (`screen_time_progress/data/`) | Pablo Ramírez |
 | Adapter | Flutter | `SensorsPlusAccelerometerAdapter` and `IAccelerometerService` (`phone_check/`) | Laura Muñoz |
 | Repository | Flutter | `FocusSessionRepository` and `PhoneCheckRepository` (`data/`) | Laura Muñoz |
 
@@ -612,35 +615,92 @@ class FocusSessionRepository {
 Rationale:
 Repository separates the application's session logic from data access. This reduces coupling between the FocusViewModel and the storage technologies, makes the data layer easier to maintain, and allows local and remote storage to be managed through a single abstraction. It also supports synchronization by keeping unsynced sessions locally until they can be successfully uploaded to Firestore.
 
-### 7.6 [Design Pattern] – Flutter
+### 7.6 Observer – Flutter
 
-- **Pattern:** [Pattern name]
-- **Responsible:** [Name]
+- **Pattern:** Observer
+- **Responsible:** Pablo Ramírez
 
-**Problem addressed:** [Problem]
+**Problem addressed:**  
+The Progress & Statistics view must show the user's screen-time progress, but the data is loaded asynchronously and can be in different states: loading, waiting for the usage access permission, loaded, or failed. If the view had to check these changes by itself, it would be coupled to the loading logic and could show outdated information. In addition, the user leaves the app to grant the usage access permission in the Android settings, so the view must react when the user comes back.
 
-**Implementation:** [Implementation]
-
-```dart
-// [Code snippet]
-```
-
-**Rationale:** [Rationale]
-
-### 7.7 [Design Pattern] – Flutter
-
-- **Pattern:** [Pattern name]
-- **Responsible:** [Name]
-
-**Problem addressed:** [Problem]
-
-**Implementation:** [Implementation]
+**Implementation:**  
+`ScreenTimeProgressViewModel` extends `ChangeNotifier` and acts as the observable subject. Every time its state changes (status, weekly data, or reduction percentage), it calls `notifyListeners()`. `ScreenTimeProgressPage` subscribes to the ViewModel through `context.watch` (Provider) and rebuilds automatically when it is notified. The page also implements `WidgetsBindingObserver` to observe the app lifecycle: when the app is resumed and the permission was still missing, it asks the ViewModel to load the data again.
 
 ```dart
-// [Code snippet]
+class ScreenTimeProgressViewModel extends ChangeNotifier {
+  ScreenTimeProgressStatus status = ScreenTimeProgressStatus.idle;
+  List<WeeklyScreenTime> weeks = [];
+  double? reductionPercent;
+
+  Future<void> load() async {
+    status = ScreenTimeProgressStatus.loading;
+    notifyListeners();
+
+    final records = await _repository.getDailyScreenTime();
+    weeks = _groupByWeek(records);
+    reductionPercent = _computeReduction();
+    status = ScreenTimeProgressStatus.loaded;
+    notifyListeners();
+  }
+}
+
+// ScreenTimeProgressPage: rebuilds every time the ViewModel notifies a change
+final vm = context.watch<ScreenTimeProgressViewModel>();
+
+// Reloads the data when the user comes back from the Android settings
+@override
+void didChangeAppLifecycleState(AppLifecycleState state) {
+  final vm = context.read<ScreenTimeProgressViewModel>();
+  if (state == AppLifecycleState.resumed && vm.status == ScreenTimeProgressStatus.permissionRequired) {
+    vm.load();
+  }
+}
 ```
 
-**Rationale:** [Rationale]
+**Rationale:**  
+Observer keeps the view always consistent with the ViewModel state without the view having to ask for changes. It fits naturally with MVVM: the ViewModel is the only one that changes the state, and the view only observes it and renders the corresponding screen (loading, permission request, error, or progress). Observing the app lifecycle also improves the user experience, because the progress appears automatically after granting the permission, without restarting the app or refreshing manually.
+
+### 7.7 Repository – Flutter
+
+- **Pattern:** Repository
+- **Responsible:** Pablo Ramírez
+
+**Problem addressed:**  
+The Screen-Time Reduction Progress feature needs the user's daily screen time, which comes from Android's usage statistics through native code and requires a special permission. If the ViewModel accessed this source directly, it would be coupled to the Android implementation and would have to handle details such as the platform channel and the permission checks, mixing data access with the progress calculations.
+
+**Implementation:**  
+`ScreenTimeRepository` defines a single interface to check and request the usage access permission and to get the daily screen-time records. `UsageStatsScreenTimeRepository` implements it by reading the real usage of the phone through a platform channel and converting the result into `DailyScreenTime` objects. The repository is created in `app.dart` and injected into `ScreenTimeProgressViewModel` through Provider, so the ViewModel only depends on the interface.
+
+```dart
+abstract interface class ScreenTimeRepository {
+  Future<bool> hasPermission();
+  Future<void> requestPermission();
+  Future<List<DailyScreenTime>> getDailyScreenTime();
+}
+
+class UsageStatsScreenTimeRepository implements ScreenTimeRepository {
+  static const _channel = MethodChannel('breakloop/usage_stats');
+
+  @override
+  Future<List<DailyScreenTime>> getDailyScreenTime() async {
+    final minutesByDay = await _channel.invokeMapMethod<String, int>('getDailyUsage');
+    return [
+      for (final entry in minutesByDay!.entries)
+        DailyScreenTime(date: DateTime.parse(entry.key), minutes: entry.value),
+    ];
+  }
+  // hasPermission() and requestPermission() ...
+}
+
+// The ViewModel only knows the interface, not where the data comes from
+class ScreenTimeProgressViewModel extends ChangeNotifier {
+  final ScreenTimeRepository _repository;
+  ScreenTimeProgressViewModel(this._repository);
+}
+```
+
+**Rationale:**  
+Repository separates the progress calculations from the way the data is obtained. The ViewModel only asks for the daily records and the permission status, without knowing anything about platform channels or Android APIs, which keeps it simpler and easier to maintain. It also makes the feature easier to extend: a future data source, such as screen-time data synchronized with Firestore, can be added as a new implementation of the interface without modifying the ViewModel or the view.
 
 ---
 
