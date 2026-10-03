@@ -738,14 +738,28 @@ Repository separates the progress calculations from the way the data is obtained
 
 ### 8.3 Security
 
-- **Tactic:** [Tactic]
-- **Quality scenario(s):** [Q#]
-- **Platform(s):** [Platform]
-- **Responsible:** [Name(s)]
+- **Tactic:** Authenticate Actors / Limit Access
+- **Quality scenario(s):** Specific Quality Scenarios for this attribute were not defined previously. Some are provided below.
+- **Platform(s):** Flutter
+- **Responsible:** Hernán Ramírez
 
-**Implementation:** [Describe how authentication, authorization, data protection, or other security concerns are addressed.]
+**Implementation:** Authentication uses Firebase Auth (email/password), isolated behind an AuthRepository so no other code touches the SDK directly. Session tokens persist locally, and a centralized go_router redirect guard blocks access to protected routes without an active session, sending unauthenticated users to login, while authenticated users are allowed further from auth screens. Password reset uses Firebase's built-in email enumeration protection, and sign-in is protected by Play Integrity/reCAPTCHA tied to the app's signing certificate.
 
-**Rationale:** [Rationale]
+**Rationale:** Delegating credentials to a managed provider minimizes custom security code. Centralizing authorization in the router (vs. per-screen checks) ensures new routes are protected by default as the team adds features.
+
+Quality Scenarios: 
+| Scenario name | Q13 - Blocked Unauthorized Access| 
+| -------- | -------- | 
+| Quality attributes | Security, Usability   | 
+| App Status and context    | No active session exists (logged out, or session cleared). The user attempts to open a protected screen (e.g., Home) directly, such as via app restart or deep link   | 
+| System Reaction    | The system detects the missing session and redirects to the Login screen before any protected content is rendered, within 1 second.   | 
+
+| Scenario name | Q14 - Persistent Session| 
+| -------- | -------- | 
+| Quality attributes | Security, Usability   | 
+| App Status and context    | The user previously logged in successfully. The app is closed completely and reopened later, with the session token still valid.  | 
+| System Reaction    | The system restores the session automatically and routes the user to Home, with no re-authentication prompt.   | 
+
 
 ### 8.4 Reliability / Availability
 - **Tactic:** Graceful degradation and local-first storage
