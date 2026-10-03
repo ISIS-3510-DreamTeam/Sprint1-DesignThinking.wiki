@@ -47,10 +47,10 @@ The implemented solution includes features related to phone sensors, user authen
 |:---:|:---:|:---:|:---:|:---:|
 | Sara González | Kotlin  | BQ | T | [Why this BQ was selected] |
 | Juan Felipe Camelo | Kotlin  | BQ | T  | [Why this BQ was selected] |
-| Valentina Jiménez | Kotlin  | How much does Focus Mode help users maintain uninterrupted study or work sessions?| Type 2 | [Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
+| Valentina Jiménez | Kotlin  | How much does Focus Mode help users maintain uninterrupted study or work sessions?| Type 2 | Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
 | Hernán Ramírez | Flutter  | BQ | T  | [Why this BQ was selected] |
 | Pablo Ramírez | Flutter  | How much does users' weekly screen time decrease after using the app's interventions?| Type 2  | [Why this BQ was selected] |
-| Laura Muñoz | Flutter  | What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected? | Type 1 | [Why this BQ was selected] |
+| Laura Muñoz | Flutter  | What percentage of active users have devices without an accelerometer, and which device models and operating systems are affected? | Type 1 | This BQ was selected to measure the coverage and compatibility of the phone-checking detection feature. Since the feature relies on the device's accelerometer, identifying users whose devices lack this sensor helps determine how many active users can use the feature and which device models or operating systems may be affected. |
 
 </div>
 
