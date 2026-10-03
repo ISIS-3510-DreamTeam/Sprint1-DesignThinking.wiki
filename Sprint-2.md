@@ -755,8 +755,6 @@ Repository separates the progress calculations from the way the data is obtained
 **Rationale:** Recommendations and statistics must remain usable offline, for new users, and when permissions or services are unavailable.
 
 
-### 8.4 Reliability / Availability – Flutter
-
 - **Tactic:** Local-first storage and synchronization retry
 - **Platform(s):** Flutter
 - **Responsible:** Laura Muñoz
