@@ -205,10 +205,7 @@ Two related behaviors use the same calculation:
 
 | On track | Near the limit | Goal exceeded |
 |---|---|---|
-| <img alt="time_left_timer_green" src="https://github.com/user-attachments/assets/ea471c1d-7063-4106-beff-76fd59fec116" /> |
-<img alt="time_left_timer_yellow" src="https://github.com/user-attachments/assets/a76a1e51-4019-426e-a85b-7b3ffc7cf1b2" /> | 
-<img alt="time_left_timer_red" src="https://github.com/user-attachments/assets/19b7f9c8-3334-4cd5-a893-39bab23d981b" />
-|
+|<img alt="time_left_timer_green" src="https://github.com/user-attachments/assets/ea471c1d-7063-4106-beff-76fd59fec116" />|<img alt="time_left_timer_yellow" src="https://github.com/user-attachments/assets/a76a1e51-4019-426e-a85b-7b3ffc7cf1b2" /> |<img alt="time_left_timer_red" src="https://github.com/user-attachments/assets/19b7f9c8-3334-4cd5-a893-39bab23d981b" />|
 
 | Goal configuration | Notification |
 |---|---|
