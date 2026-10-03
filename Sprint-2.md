@@ -440,7 +440,6 @@ MVVM was selected because BreakLoop contains several independent functionalities
 | Adapter | Flutter | `SensorsPlusAccelerometerAdapter` and `IAccelerometerService` (`phone_check/`) | Laura Muñoz |
 | Repository | Flutter | `FocusSessionRepository` and `PhoneCheckRepository` (`data/`) | Laura Muñoz |
 
-
 ### 7.1 Strategy – Kotlin
 
 - **Pattern:** Strategy
@@ -496,7 +495,65 @@ combine(
 
 **Rationale:** The chain Room → Flow → ViewModel → StateFlow → UI keeps the view always consistent with the stored data, decouples the background worker from the screen, and fits naturally with MVVM: the view only observes state, and the ViewModel is the only one that changes it.
 
-### 7.3 Adapter – Flutter
+
+### 7.3 State - Kotlin
+
+- **Pattern:** State
+- **Responsible:** Juan Felipe Camelo
+
+**Problem addressed:** The Home goal card must look and behave differently depending on the situation: no goal defined, comfortably under the goal, close to the limit, or over it. Written as scattered `if` checks on numbers, every place that cares (the card, the notification) would repeat the thresholds and could disagree.
+
+**Implementation:** The possible situations are modeled as a closed set of states. Each state holds only the data that makes sense for it.
+
+```kotlin
+sealed interface GoalProgress {
+    data object NotSet : GoalProgress
+    data class OnTrack(val usedMs: Long, val goalMs: Long) : GoalProgress {
+        val remainingMs: Long get() = goalMs - usedMs
+    }
+    data class NearLimit(val usedMs: Long, val goalMs: Long) : GoalProgress {
+        val remainingMs: Long get() = goalMs - usedMs
+    }
+    data class Exceeded(val usedMs: Long, val goalMs: Long) : GoalProgress {
+        val exceededMs: Long get() = usedMs - goalMs
+    }
+}
+```
+
+One use case owns the transition rules:
+
+```kotlin
+class CalculateGoalProgressUseCase {
+    fun calculate(usedMs: Long, goalMs: Long?): GoalProgress {
+        return when {
+            (goalMs == null || goalMs <= 0) -> GoalProgress.NotSet
+            (goalMs < usedMs) -> GoalProgress.Exceeded(usedMs, goalMs)
+            ((goalMs * 0.8) <= usedMs) -> GoalProgress.NearLimit(usedMs, goalMs)
+            else -> GoalProgress.OnTrack(usedMs, goalMs)
+        }
+    }
+}
+```
+
+The components then define their behavior from the state, with no numeric checks of their own. The card chooses its message and color:
+
+```kotlin
+// PASTE the `when (progress) { ... }` block from ScreenTimeGoalCard.kt here
+```
+
+and the background checker only notifies in one state:
+
+```kotlin
+if ((state !is GoalProgress.Exceeded) || (goalRepository.getLastNotifiedDate() == today)) { return }
+notifier.notifyGoalExceeded(state.exceededMs)
+```
+
+**Rationale:** Kotlin's `sealed interface` makes the `when` exhaustive: if a new state is added, every component that renders or reacts to the goal stops compiling until it handles it. The thresholds live in one place, and each state can only expose valid data (there is no "remaining time" on an exceeded goal). The same idea is used for the screen itself: `HomeUiState` is `Loading`, `NoPermission` or `Content`.
+
+**Evidence:** ![Four card states in Compose previews](IMAGE_URL)
+
+
+### 7.4 Adapter – Flutter
 
 - **Pattern:** Adapter
 - **Responsible:** Laura Muñoz
@@ -526,7 +583,7 @@ class SensorsPlusAccelerometerAdapter implements IAccelerometerService {
 **Rationale:**  
 Adapter isolates the phone-checking logic from the external sensor library. This makes the service easier to maintain and test, and allows the underlying sensor implementation or library to be changed without modifying the rest of the feature. The adapter also provides a consistent data format for the application regardless of how the external library represents accelerometer events.
 
-### 7.4 Repository – Flutter
+### 7.5 Repository – Flutter
 
 - **Pattern:** Repository
 - **Responsible:** Laura Muñoz
@@ -555,7 +612,7 @@ class FocusSessionRepository {
 Rationale:
 Repository separates the application's session logic from data access. This reduces coupling between the FocusViewModel and the storage technologies, makes the data layer easier to maintain, and allows local and remote storage to be managed through a single abstraction. It also supports synchronization by keeping unsynced sessions locally until they can be successfully uploaded to Firestore.
 
-### 7.5 [Design Pattern] – Flutter
+### 7.6 [Design Pattern] – Flutter
 
 - **Pattern:** [Pattern name]
 - **Responsible:** [Name]
@@ -570,7 +627,7 @@ Repository separates the application's session logic from data access. This redu
 
 **Rationale:** [Rationale]
 
-### 7.6 [Design Pattern] – Flutter
+### 7.7 [Design Pattern] – Flutter
 
 - **Pattern:** [Pattern name]
 - **Responsible:** [Name]
