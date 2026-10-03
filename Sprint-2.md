@@ -514,7 +514,7 @@ combine(
 - **Pattern:** State
 - **Responsible:** Juan Felipe Camelo
 
-**Problem addressed:** The Home goal card must look and behave differently depending on the situation: no goal defined, comfortably under the goal, close to the limit, or over it. Written as scattered `if` checks on numbers, every place that cares (the card, the notification) would repeat the thresholds and could disagree.
+**Problem addressed:** The Home goal card must look and behave differently depending on the situation: no goal defined, comfortably under the goal, close to the limit, or over it. Written as scattered if checks on numbers, every place that cares (the card, the notification) would repeat the thresholds and could disagree.
 
 **Implementation:** The possible situations are modeled as a closed set of states. Each state holds only the data that makes sense for it.
 
