@@ -357,7 +357,7 @@ Connecting the application to the backend allows focus session data to be persis
 | BQ | Platform | Responsible | Data Used | Analysis | Result / Visualization |
 |---|---|---|---|---|---|
 | BQ11 | Kotlin | Sara González | `activity_logs` (activityId, source, completedAt), joined with the activity catalog to obtain each category | For each category, acceptance = activities started from a suggestion (source = RECOMMENDED) and completed, divided by all recommended activities started in that category. Categories are ranked by this rate. | [Result / link] |
-| [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
+| BQ15 | Kotlin | Juan Felipe Camelo | Today's screen time (`daily_usage_stats.screenTimeMs`, local Room database) and the user's daily goal (`daily_goal_ms`, DataStore) | Remaining = goal − used; percentage = used ÷ goal; state: not set, on track (< 80 %), near limit (80–100 %), exceeded (> 100 %) | Home card with time used, % of goal and time left; notification when exceeded; streak badge in the top bar |
 | [BQ#] | Kotlin | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
 | [BQ#] | Flutter | [Name] | [Data] | [Analysis] | [Result / link] |
