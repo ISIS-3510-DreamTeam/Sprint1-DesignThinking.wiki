@@ -381,14 +381,15 @@ MVVM was selected because BreakLoop contains several independent functionalities
 
 ### 7.0 Summary
 
-| Pattern | Platform | Where it is used | Responsible |
+| **Pattern** | **Platform** | **Where it is used** | **Responsible** |
 |---|---|---|---|
 | Strategy | Kotlin | `RecommendActivityUseCase` and the `ScoringRule` implementations (`domain/recommendation/`) | Sara González |
 | Observer | Kotlin | `StatsViewModel` (Room `Flow` → `combine` → `StateFlow`) and `StatsScreen` | Sara González |
 | [Pattern] | Kotlin | [Class / module] | [Name] |
-| [Pattern] | Flutter | [Class / module] | [Name] |
-| [Pattern] | Flutter | [Class / module] | [Name] |
-| [Pattern] | Flutter | [Class / module] | [Name] |
+| [Pattern] | Kotlin | [Class / module] | [Name] |
+| Adapter | Flutter | `SensorsPlusAccelerometerAdapter` and `IAccelerometerService` (`phone_check/`) | Laura Muñoz |
+| Repository | Flutter | `FocusSessionRepository` and `PhoneCheckRepository` (`data/`) | Laura Muñoz |
+
 
 ### 7.1 Strategy – Kotlin
 
@@ -445,35 +446,64 @@ combine(
 
 **Rationale:** The chain Room → Flow → ViewModel → StateFlow → UI keeps the view always consistent with the stored data, decouples the background worker from the screen, and fits naturally with MVVM: the view only observes state, and the ViewModel is the only one that changes it.
 
-### 7.3 [Design Pattern] – Kotlin
+### 7.3 Adapter – Flutter
 
-- **Pattern:** [Pattern name]
-- **Responsible:** [Name]
+- **Pattern:** Adapter
+- **Responsible:** Laura Muñoz
 
-**Problem addressed:** [Problem]
+**Problem addressed:**  
+The phone-checking behavior feature needs to receive accelerometer data from the `sensors_plus` library, but the application should not depend directly on the library's event format. Directly using the external API throughout the application would increase coupling and make it harder to change the sensor library in the future.
 
-**Implementation:** [Implementation]
-
-```kotlin
-// [Code snippet]
-```
-
-**Rationale:** [Rationale]
-
-### 7.4 [Design Pattern] – Flutter
-
-- **Pattern:** [Pattern name]
-- **Responsible:** [Name]
-
-**Problem addressed:** [Problem]
-
-**Implementation:** [Implementation]
+**Implementation:**  
+The application defines its own `IAccelerometerService` interface with the format expected by the phone-checking feature. `SensorsPlusAccelerometerAdapter` implements this interface and adapts the `AccelerometerEvent` objects provided by `sensors_plus` into a `List<double>` containing the X, Y, and Z acceleration values. `PhoneCheckService` then uses the application's interface instead of interacting directly with `sensors_plus`.
 
 ```dart
-// [Code snippet]
-```
+abstract class IAccelerometerService {
+  Stream<List<double>> get accelerationStream;
+}
 
-**Rationale:** [Rationale]
+class SensorsPlusAccelerometerAdapter implements IAccelerometerService {
+  @override
+  Stream<List<double>> get accelerationStream {
+    return accelerometerEventStream(
+      samplingPeriod: SensorInterval.normalInterval,
+    ).map((event) {
+      return [event.x, event.y, event.z];
+    });
+  }
+}
+```
+**Rationale:**  
+Adapter isolates the phone-checking logic from the external sensor library. This makes the service easier to maintain and test, and allows the underlying sensor implementation or library to be changed without modifying the rest of the feature. The adapter also provides a consistent data format for the application regardless of how the external library represents accelerometer events.
+
+### 7.4 Repository – Flutter
+
+- **Pattern:** Repository
+- **Responsible:** Laura Muñoz
+
+**Problem addressed:**  
+The application needs to store and synchronize Focus Session data, but the ViewModel should not directly handle the details of local storage or communication with Firestore. Putting these responsibilities inside the ViewModel would couple the application logic to specific data sources.
+
+**Implementation:**  
+`FocusSessionRepository` provides a single interface for managing Focus Session data. It stores sessions locally using `SharedPreferences` and synchronizes unsynced sessions with Firestore through `FocusRemoteDatasource`. The `FocusViewModel` only interacts with the repository through methods such as `saveSessionLocally()` and `syncUnsyncedSessions()`.
+
+```dart
+class FocusSessionRepository {
+  Future<void> saveSessionLocally(FocusSessionModel session) async {
+    // Save session in local storage
+  }
+
+  Future<List<FocusSessionModel>> getUnsyncedSessions() async {
+    // Retrieve sessions pending synchronization
+  }
+
+  Future<void> syncUnsyncedSessions() async {
+    // Upload pending sessions to Firestore
+  }
+}
+```
+Rationale:
+Repository separates the application's session logic from data access. This reduces coupling between the FocusViewModel and the storage technologies, makes the data layer easier to maintain, and allows local and remote storage to be managed through a single abstraction. It also supports synchronization by keeping unsynced sessions locally until they can be successfully uploaded to Firestore.
 
 ### 7.5 [Design Pattern] – Flutter
 
