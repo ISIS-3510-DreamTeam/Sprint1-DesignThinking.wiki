@@ -395,14 +395,14 @@ Fixed sets of values, such as statuses, types and categories, are modeled as enu
 `User` is the center of the model because every piece of data in BreakLoop belongs to a user, which also matches how the data is organized in Firestore. Compositions are used when the data has no meaning without its owner (for example, a user's daily statistics or the context saved with an activity log), so it is created and deleted together with it. The offline activity catalog is separated from the activity logs: the catalog is shared by all users, while each log stores what a specific user did and in which context, which is the data the recommender and several business questions rely on. `Intervention` is an abstract class so new types of interventions can be added without changing `FocusSession` or `WindDownSchedule`. Many-to-many relationships that need their own data, such as friendships and quest participation, are modeled as separate classes. Enumerations keep the same values across both apps and the database, and the multiplicities reflect the app rules; for example, a flagged app can trigger many challenge gates so their history can be analyzed. The same model is used by the Kotlin and Flutter apps so both store and read data in the same way.
 
 ### 5.3 Deployment Diagram
+<img alt="imagen" src="https://github.com/user-attachments/assets/1c21a429-be26-4968-9abd-8f4b6776cc05" />
 
-- **Responsible:** 
 
-**Description:**
+- **Responsible:** Valentina Jiménez
 
-**Rationale:** 
+**Description:** The deployment architecture shows the main components of BreakLoop and how they are distributed across the Android device, cloud services, and Firebase. The Android application contains the User, Focus, Usage, Recommendation, and Statistics modules, together with local persistence. The application communicates through HTTP/REST with the Spring Boot backend deployed on Google Cloud Run and with the Analytics Service. The Spring Boot backend and Analytics Service access Firebase, which provides Authentication, Firestore persistence, and analytics-related data storage. The Analytics Service retrieves and processes data stored in Firestore to calculate the metrics required by the Business Questions.
 
-### 5.4 Architecture Communication
+**Rationale:** The deployment separates mobile application functionality from backend and analytics responsibilities. The Android device handles user interaction, feature execution, sensor processing, and local persistence, while Google Cloud Run provides scalable deployment for the backend services. Firebase is used as the cloud persistence and authentication layer, allowing user data and application records to persist beyond the device. The Analytics Service is deployed as a separate backend component so that analytical processing and BQ calculations remain independent from the mobile application and can access centralized Firestore data without adding analytics logic directly to the Android modules.
 
 ---
 
