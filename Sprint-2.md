@@ -198,7 +198,7 @@ This functionality provides a more personalized or intelligent experience by [ex
       <img width="350" alt="Kotlin smart feature" src="KOTLIN_IMAGE_URL" />
     </td>
     <td align="center">
-      <img width="350" alt="Flutter smart feature" src="FLUTTER_IMAGE_URL" />
+<img width="350" alt="fluttersmart feature" src="flutter" />
     </td>
   </tr>
 </table>
@@ -258,7 +258,9 @@ Using local storage together with a remote backend allows the application to pre
       <img width="350" alt="Kotlin backend connection" src="KOTLIN_IMAGE_URL" />
     </td>
     <td align="center">
-      <img width="350" alt="Flutter backend connection" src="FLUTTER_IMAGE_URL" />
+      <img width="150" alt="Flutter backend connection" src="https://github.com/user-attachments/assets/418073c9-2245-445b-90b7-8bc6d1081b1e"" />
+<img width="150" alt="Flutter backend connection" src="https://github.com/user-attachments/assets/987d7152-db9a-4343-8cd7-4cc8e62608c9" />
+<img width="150" alt="Flutter backend connection" src="https://github.com/user-attachments/assets/076b4108-b0db-4246-86b8-e4bdbe5d00d5" />
     </td>
   </tr>
 </table>
