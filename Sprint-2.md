@@ -168,7 +168,7 @@ This functionality allows BreakLoop to adapt its behavior to the user's context 
       <img width="350" alt="Kotlin context-aware feature" src="KOTLIN_IMAGE_URL" />
     </td>
     <td align="center">
-      <img width="350" alt="Flutter context-aware feature" src="FLUTTER_IMAGE_URL" />
+      <img width="350" alt="offline" src="https://github.com/user-attachments/assets/9aca3dfb-454a-41bc-bbab-20153c5e4df9" />
     </td>
   </tr>
 </table>
