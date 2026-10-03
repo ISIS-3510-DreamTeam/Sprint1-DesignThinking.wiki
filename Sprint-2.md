@@ -187,7 +187,7 @@ Interviews identified boredom and unstructured time as key triggers for excessiv
 
 - **Functionality:** Daily Screen-Time Goal
 - **Business Question:** BQ15 – How much remaining screen time does the user have available today, based on their defined daily goal?
-- **Responsible:** Juan Felipe Camelo
+- **Responsible:** Juan Felipe Camelo / Hernán Ramírez
 - **Backlog IDs:** STA-01, GOAL-04 (manual goal only), GOAL-05 (current streak only), SET-04
 
 **Description:** The Home screen shows a card with today's screen time. The user taps the gear icon on the card to set a personal daily goal in hours and minutes. Once a goal exists, the card shows the percentage of the goal already used and the time remaining, and changes color with the situation: green while under 80 % of the goal, orange from 80 % to 100 %, and red once the goal is exceeded. If no goal is set, the card invites the user to set one.
@@ -275,7 +275,7 @@ Authentication allows the application to identify each user and provide a person
       <img width="350" alt="ask_for_recovery" src="https://github.com/user-attachments/assets/51bfee25-f06a-4276-9ca7-2e68ab302622" />
     </td>
     <td align="center">
-      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+      <img width="276" height="602" alt="pass" src="https://github.com/user-attachments/assets/c5a6853f-2bbf-4914-b8ab-08dc7fae4e16" />
     </td>
   </tr>
 </table>
@@ -290,7 +290,7 @@ Authentication allows the application to identify each user and provide a person
       <img width="350" alt="email_for_recovery" src="https://github.com/user-attachments/assets/9373e5cf-566b-4c83-9537-603381fd0527" />
     </td>
     <td align="center">
-      <img width="350" alt="image" src="https://github.com/user-attachments/assets/040370e4-deaf-4490-9112-07a0a0439588" />
+     <img width="375" height="253" alt="pass2" src="https://github.com/user-attachments/assets/d437f6b5-4834-48a8-a7b9-648e005a75ba" />
     </td>
   </tr>
 </table>
