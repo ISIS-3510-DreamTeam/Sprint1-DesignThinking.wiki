@@ -51,36 +51,54 @@
 | BQ17 (new) | Added a new Type 2 question: "What is the completion success rate of focus sessions across different duration categories, and during which time blocks of the day do users successfully complete the highest number of focus sessions?" | Aligned with the Pomodoro (Focus Session) feature, enabling the system to measure productivity success rates and peak focus hours based on actual user sessions stored in Firestore. |
 ---
 
-
 ## 3. Eventual Connectivity
-Para cada cosita:
-Estrategias implementadas.
-Justificación de las decisiones.
-Escenarios contemplados.
-Comportamiento de la aplicación en cada escenario.
-Funcionalidades en las que se aplican y por que
+
+| Member | Platform | Functionalities | Implemented strategies | Justification | Scenarios considered and application behavior |
+|:---|:---:|:---|:---|:---|:---|
+| Sara González | Kotlin | Context-Aware Functionality; Screen-Time Reduction Progress (BQ3) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Juan Felipe Camelo | Kotlin | Account Authentication; Daily Screen-Time Goal | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Valentina Jiménez | Kotlin | Backend / External Service Connection; Phone-Checking Behavior Detection; Focus; Detailed Statistics | **Focus:** Offline-first storage using Room and background synchronization with WorkManager and Retrofit. **Detailed Statistics:** Local phone pickup recording and batch synchronization with Firebase Firestore using WorkManager. | To preserve user-generated data when internet access is unavailable and synchronize pending information when connectivity is restored. | **No connection:** Focus sessions and phone pickups are stored locally. **Connection restored:** WorkManager executes pending synchronization tasks. **Synchronization failure:** Workers return `Result.retry()` so the operation can be attempted again. |
+| Hernán Ramírez | Flutter | User Authentication; Smart Feature (Personalized Objectives) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Pablo Ramírez | Flutter | Screen-Time Reduction Progress (BQ2); Context-Aware Functionality | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Laura Muñoz | Flutter | Phone-Checking Behavior Detection; Backend / External Service Connection; Focus; Detailed Statistics | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
 
 
 ## 4. Local Storage
-Información almacenada.
-Mecanismos utilizados.
-Funcionalidades en las que se aplica.
-Justificación de las decisiones.
+
+| Member | Platform | Functionalities | Information stored | Mechanisms used | Justification |
+|:---|:---:|:---|:---|:---|:---|
+| Sara González | Kotlin | Context-Aware Functionality; Screen-Time Reduction Progress (BQ3) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Juan Felipe Camelo | Kotlin | Account Authentication; Daily Screen-Time Goal | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Valentina Jiménez | Kotlin | Backend / External Service Connection; Phone-Checking Behavior Detection; Focus; Detailed Statistics | **Focus:** Focus sessions and their synchronization status (`synced`). **Detailed Statistics:** Phone pickup timestamps, pickup records, intentionality classification, and synchronization status (`isSynced`). | **Focus:** Room Database (SQLite), using `FocusSessionEntity` and `FocusSessionDao`. **Detailed Statistics:** SharedPreferences with JSON serialization, using `PhoneCheckRepository`. | **Focus:** Room provides structured and persistent local storage for focus sessions until they are successfully synchronized with the backend. **Detailed Statistics:** SharedPreferences allows phone pickup records and related information to remain locally available, even without an internet connection. |
+| Hernán Ramírez | Flutter | User Authentication; Smart Feature (Personalized Objectives) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Pablo Ramírez | Flutter | Screen-Time Reduction Progress (BQ2); Context-Aware Functionality | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Laura Muñoz | Flutter | Phone-Checking Behavior Detection; Backend / External Service Connection; Focus; Detailed Statistics | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
 
 
 ## 5. Multi-threading and Concurrency
-Operaciones concurrentes o asíncronas.
-Manejo de tareas en segundo plano.
-Funcionalidades en las que se aplica.
-Justificación de las decisiones.
+
+| Member | Platform | Functionalities | Concurrent or asynchronous operations | Background task management | Justification |
+|:---|:---:|:---|:---|:---|:---|
+| Sara González | Kotlin | Context-Aware Functionality; Screen-Time Reduction Progress (BQ3) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Juan Felipe Camelo | Kotlin | Account Authentication; Daily Screen-Time Goal | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Valentina Jiménez | Kotlin | Backend / External Service Connection; Phone-Checking Behavior Detection; Focus; Detailed Statistics | **Focus:** Kotlin Coroutines with `viewModelScope.launch`, and timer management using `Job` and `delay`. **Detailed Statistics:** Coroutines and Kotlin Flows to process sensor events and update statistics asynchronously. A `Mutex` prevents concurrent synchronization operations. | **Focus:** `FocusSessionWorker`, implemented as a `CoroutineWorker`, synchronizes pending sessions using WorkManager. **Detailed Statistics:** `PhonePickupWorker` performs background batch synchronization with Firebase Firestore. | Asynchronous execution prevents long-running operations from blocking the UI. Background workers handle synchronization independently of the user interface, while the Mutex protects local synchronization from concurrent executions. |
+| Hernán Ramírez | Flutter | User Authentication; Smart Feature (Personalized Objectives) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Pablo Ramírez | Flutter | Screen-Time Reduction Progress (BQ2); Context-Aware Functionality | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+| Laura Muñoz | Flutter | Phone-Checking Behavior Detection; Backend / External Service Connection; Focus; Detailed Statistics | Not specified in the current Sprint 3 information. | Not specified. | Not specified. |
+
 
 
 ## 6. Caching
-Información almacenada en caché.
-Mecanismos utilizados.
-Cuándo se actualiza o invalida.
-Funcionalidades en las que se aplica.
-Justificación de las decisiones.
+
+| Member | Platform | Functionalities | Cached information | Mechanisms used | Update / Invalidation | Justification |
+|:---|:---:|:---|:---|:---|:---|:---|
+| Sara González | Kotlin | Context-Aware Functionality; Screen-Time Reduction Progress (BQ3) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
+| Juan Felipe Camelo | Kotlin | Account Authentication; Daily Screen-Time Goal | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
+| Valentina Jiménez | Kotlin | Backend / External Service Connection; Phone-Checking Behavior Detection; Focus; Detailed Statistics | No separate caching mechanism was implemented for these functionalities. | Not applicable. | Not applicable. | Focus and Detailed Statistics use persistent local storage to support offline operation and eventual synchronization. This storage is not considered a separate caching layer. |
+| Hernán Ramírez | Flutter | User Authentication; Smart Feature (Personalized Objectives) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
+| Pablo Ramírez | Flutter | Screen-Time Reduction Progress (BQ2); Context-Aware Functionality | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
+| Laura Muñoz | Flutter | Phone-Checking Behavior Detection; Backend / External Service Connection; Focus; Detailed Statistics | No separate caching mechanism documented for these functionalities. | Not specified. | Not specified. | Not specified. |
+
 
 
 
