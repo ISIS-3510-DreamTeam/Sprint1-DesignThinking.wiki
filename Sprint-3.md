@@ -15,8 +15,17 @@
 
 </div>
 
-## 2. Features and Business Questions
-### 2.1 Features Matrix
+## 2. Features, views and Business Questions
+### 2.1 Features and views Matrix
+| Member | Functionalities | Views |
+|:---:|:---|:---|
+| Sara González | Context-Aware Functionality<br>Type 2 BQ: Screen-Time Reduction Progress (BQ3) | Progress & Statistics View<br>Offline Activities View<br>Activity Detail View |
+| Juan Felipe Camelo | Account Authentication<br>Daily Screen-Time Goal | Login<br>Sign-up<br>Recover Password<br>Home (V1) |
+| Valentina Jiménez | Backend / External Service Connection<br>Phone-checking Behavior Detection | Focus View<br>Detailed Statistics View |
+| Hernán Ramírez | User Authentication<br>Smart Feature (Personalized Objectives) | Login<br>Sign-up<br>Recover Password<br>Home |
+| Pablo Ramírez | BQ2: Screen-Time Reduction Progress<br>Context-Aware Functionality | Progress & Statistics View<br>Offline Activities View<br>Activity Detail View |
+| Laura Muñoz | Phone-checking Behavior Detection<br>Backend / External Service Connection | Detailed Statistics View<br>Focus View |
+
 ### 2.2 BQs Matrix
 
 ## 3. Eventual Connectivity
