@@ -94,10 +94,10 @@
 |:---|:---:|:---|:---|:---|:---|:---|
 | Sara González | Kotlin | Context-Aware Functionality; Screen-Time Reduction Progress (BQ3) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
 | Juan Felipe Camelo | Kotlin | Account Authentication; Daily Screen-Time Goal | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
-| Valentina Jiménez | Kotlin | Backend / External Service Connection; Phone-Checking Behavior Detection; Focus; Detailed Statistics | No separate caching mechanism was implemented for these functionalities. | Not applicable. | Not applicable. | Focus and Detailed Statistics use persistent local storage to support offline operation and eventual synchronization. This storage is not considered a separate caching layer. |
+| Valentina Jiménez | Kotlin | Backend / External Service Connection; Focus; Soundscapes | Audio files (MP3 soundscapes) downloaded from the backend. | Custom disk-based cache implemented through `SoundscapeCache`, using the application's internal storage (`filesDir/soundscapes`). | When a soundscape is requested, the application first checks whether a valid local file already exists. If it does, the cached file is reused. Otherwise, the audio is downloaded and saved locally. Temporary `.tmp` files are used during downloads and renamed after successful validation. | Audio files can be large, so caching avoids repeated network requests and downloads, reduces loading time and data consumption, and allows previously downloaded soundscapes to be accessed locally. |
 | Hernán Ramírez | Flutter | User Authentication; Smart Feature (Personalized Objectives) | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
 | Pablo Ramírez | Flutter | Screen-Time Reduction Progress (BQ2); Context-Aware Functionality | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
-| Laura Muñoz | Flutter | Phone-Checking Behavior Detection; Backend / External Service Connection; Focus; Detailed Statistics | No separate caching mechanism documented for these functionalities. | Not specified. | Not specified. | Not specified. |
+| Laura Muñoz | Flutter | Phone-Checking Behavior Detection; Backend / External Service Connection | Not specified in the current Sprint 3 information. | Not specified. | Not specified. | Not specified. |
 
 
 
