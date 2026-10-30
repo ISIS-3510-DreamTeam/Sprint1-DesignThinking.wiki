@@ -20,7 +20,6 @@
 | Member | Functionalities | Views |
 |:---:|:---|:---|
 | Sara González | Flagged apps with daily limits (ONB-04)<br>Context-aware offline activities: activity logs sync and timer recovery (V10)<br>Daily usage sync, including time on flagged apps<br>Friends MVP (Kotlin, backed by the Spring Boot backend)<br>Type 4 BQ: acceptance by time and place (BQ12) | Progress & Statistics View (flagged apps card)<br>Flagged Apps View + daily limit sheet<br>Offline Activities View (place selector)<br>Activity Detail View (recoverable timer, one activity at a time)<br>Active activity banner (global)<br>Friends View |
-
 | Juan Felipe Camelo | Account Authentication<br>Daily Screen-Time Goal | Login<br>Sign-up<br>Recover Password<br>Home (V1) |
 | Valentina Jiménez | Backend / External Service Connection<br>Phone-checking Behavior Detection | Focus View<br>Detailed Statistics View |
 | Hernán Ramírez | User Authentication<br>Smart Feature (Personalized Objectives) | Login<br>Sign-up<br>Recover Password<br>Home |
@@ -35,7 +34,6 @@
 | Responsible | Platform | Business Question | Type | Rationale |
 |:---:|:---:|:---|:---:|:---|
 | Sara González | Kotlin | At which times and places do users accept each category of offline activity the most? (BQ12) | Type 4 | Aggregated and anonymized acceptance rates by category × time of day × place could be valuable for partners (gyms, cafés, parks) to know when and where to offer activities. Computed as accepted ÷ shown suggestions per visit to the Offline view. Groups with fewer than 5 users are hidden (k-anonymity), and coordinates are never shown in the dashboard. |
-
 | Juan Felipe Camelo | Kotlin | - | - | - |
 | Valentina Jiménez | Kotlin | How much does Focus Mode help users maintain uninterrupted study or work sessions? | Type 2 | Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
 | Valentina Jiménez | Kotlin | What is the completion success rate of focus sessions across different duration categories, and during which time blocks of the day do users successfully complete the highest number of focus sessions? | Type 2 | Measures productivity trends and success rates across different session durations and time intervals to help users optimize their focus periods. |
