@@ -32,14 +32,14 @@
 <div align="center">
 
 | Responsible | Platform | Business Question | Type | Rationale |
-|:---:|:---:|:---:|:---:|:---:|
-| Sara González | Kotlin | - | -| -|
-| Juan Felipe Camelo | Kotlin  | - | -| -|
-| Valentina Jiménez | Kotlin  | - | -| -|
-| Hernán Ramírez | Flutter | - | -| -|
-| Pablo Ramírez | Flutter  | - | -| -|
-| Laura Muñoz | Flutter  | What is the completion success rate of focus sessions across different duration categories, and during which time blocks of the day do users successfully complete the highest number of focus sessions?| Type 2 |Measures productivity trends and success rates across different session durations and time intervals to help users optimize their focus periods. |
-
+|:---:|:---:|:---|:---:|:---|
+| Sara González | Kotlin | - | - | - |
+| Juan Felipe Camelo | Kotlin | - | - | - |
+| Valentina Jiménez | Kotlin | How much does Focus Mode help users maintain uninterrupted study or work sessions? | Type 2 | Focus Mode helps users maintain uninterrupted study or work sessions by providing a dedicated focus timer that encourages users to stay in a session without switching to distracting activities. Its effectiveness can be evaluated by measuring the percentage of Focus sessions completed without interruption, the average duration of uninterrupted sessions, and the number of sessions abandoned before completion. |
+| Valentina Jiménez | Kotlin | What is the completion success rate of focus sessions across different duration categories, and during which time blocks of the day do users successfully complete the highest number of focus sessions? | Type 2 | Measures productivity trends and success rates across different session durations and time intervals to help users optimize their focus periods. |
+| Hernán Ramírez | Flutter | - | - | - |
+| Pablo Ramírez | Flutter | - | - | - |
+| Laura Muñoz | Flutter | - | - | - |
 </div>
 
 
