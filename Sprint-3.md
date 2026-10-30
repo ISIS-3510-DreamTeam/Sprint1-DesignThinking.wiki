@@ -28,6 +28,30 @@
 
 ### 2.2 BQs Matrix
 
+
+<div align="center">
+
+| Responsible | Platform | Business Question | Type | Rationale |
+|:---:|:---:|:---:|:---:|:---:|
+| Sara González | Kotlin | - | -| -|
+| Juan Felipe Camelo | Kotlin  | - | -| -|
+| Valentina Jiménez | Kotlin  | - | -| -|
+| Hernán Ramírez | Flutter | - | -| -|
+| Pablo Ramírez | Flutter  | - | -| -|
+| Laura Muñoz | Flutter  | What is the completion success rate of focus sessions across different duration categories, and during which time blocks of the day do users successfully complete the highest number of focus sessions?| Type 2 |Measures productivity trends and success rates across different session durations and time intervals to help users optimize their focus periods. |
+
+</div>
+
+
+### 2.2 BQ Changes from Sprint 2
+
+
+| BQ | Change | Reason |
+|---|---|---|
+| BQ17 (new) | Added a new Type 2 question: "What is the completion success rate of focus sessions across different duration categories, and during which time blocks of the day do users successfully complete the highest number of focus sessions?" | Aligned with the Pomodoro (Focus Session) feature, enabling the system to measure productivity success rates and peak focus hours based on actual user sessions stored in Firestore. |
+---
+
+
 ## 3. Eventual Connectivity
 Para cada cosita:
 Estrategias implementadas.
