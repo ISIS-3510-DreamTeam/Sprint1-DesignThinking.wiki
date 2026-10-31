@@ -31,6 +31,7 @@
  
  
 <div align="center">
+
 | Responsible | Platform | Business Question | Type | Rationale |
 |:---:|:---:|:---|:---:|:---|
 | Sara González | Kotlin | At which times and places do users accept each category of offline activity the most? (BQ12) | Type 4 | Aggregated and anonymized acceptance rates by category × time of day × place could be valuable for partners (gyms, cafés, parks) to know when and where to offer activities. Computed as accepted ÷ shown suggestions per visit to the Offline view. Groups with fewer than 5 users are hidden (k-anonymity), and coordinates are never shown in the dashboard. |
@@ -40,6 +41,7 @@
 | Hernán Ramírez | Flutter | - | - | - |
 | Pablo Ramírez | Flutter | How much screen time does the user avoid after accepting a personalized offline activity recommendation? (BQ6) | Type 2 | Shows the user the direct effect of the offline activities on their phone use, which reinforces the habit. For each completed activity, the screen time actually used during it is subtracted from the planned duration. The result is summed for the current week and compared with the previous one. Shown in Stats below "Reduction vs. baseline". |
 | Laura Muñoz | Flutter | - | - | - |
+
 </div>
  
 ### 2.3 BQ Changes from Sprint 2
