@@ -4,6 +4,7 @@
 ### 1.1 Team and Platforms
 
 <div align="center">
+
 | Member | Platform |
 | :---: | :---: |
 | Sara González | Kotlin |
@@ -14,6 +15,7 @@
 | Laura Muñoz | Flutter |
  
 </div>
+
 ## 2. Features, views and Business Questions
 ### 2.1 Features and views Matrix
 | Member | Functionalities | Views |
