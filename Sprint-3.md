@@ -2,6 +2,7 @@
  
 ## 1. Sprint 3 Overview
 ### 1.1 Team and Platforms
+
 <div align="center">
 | Member | Platform |
 | :---: | :---: |
