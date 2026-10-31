@@ -834,4 +834,4 @@ Quality Scenarios:
 
 ## 9 Ethics Video
 
-[YouTube Link to the video](https://www.youtube.com/watch?v=NE9p95drfF0)
+[YouTube Link to the video](https://www.youtube.com/watch?v=9Xnk0tNf0UA)
