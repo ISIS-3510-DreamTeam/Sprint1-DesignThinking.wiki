@@ -12,7 +12,7 @@ We propose an adaptive mobile application that helps university students develop
 - **Laura Muñoz**
 - **Sara González**
 - **Hernán Ramírez**
-- **Pablo Hernández**
+- **Pablo Ramírez**
 - **Juan Camelo**
 - **Valentina Jiménez**
 ---
