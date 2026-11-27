@@ -1,1 +1,268 @@
 # Sprint 4 – App Implementation and Definition
+ 
+## 1. Sprint 4 Overview
+In this sprint we continued building functionalities and Business Questions in the app and the analytics dashboard, and we added micro-optimization strategies measured with profiling tools, together with the multi-threading, local storage, caching and eventual connectivity strategies of each feature.
+
+### 1.1 Team and Platforms
+
+<div align="center">
+
+| Member | Platform |
+| :---: | :---: |
+| Sara González | Kotlin |
+| Juan Felipe Camelo | Kotlin |
+| Valentina Jiménez | Kotlin |
+| Hernán Ramírez | Flutter |
+| Pablo Ramírez | Flutter |
+| Laura Muñoz | Flutter |
+
+</div>
+
+### 1.2 Changes from the Sprint 3 Feedback
+
+<div align="center">
+
+| Member | Platform | Feature / View | Feedback received | Change made |
+|:---:|:---:|:---|:---|:---|
+| Sara González | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+| Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+| Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+| Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+| Pablo Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+| Laura Muñoz | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+
+</div>
+
+---
+
+## 2. Value Proposition Delivery
+
+### 2.1 Original Value Proposition
+As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition), BreakLoop helps university students reduce excessive screen time without requiring them to completely disconnect from their phones. It combines intentional access mechanisms, personalization, gamification and offline alternatives, so the app does not simply tell users to "use their phone less" but gives them motivation, intentionality and practical alternatives.
+
+### 2.2 Implemented Features that Deliver It
+
+<div align="center">
+
+| Value proposition pillar | Implemented features | Sprint | How it delivers the value |
+|:---|:---|:---:|:---|
+| Awareness of screen-time habits | Screen-Time Progress (BQ2), Detailed Statistics, Phone-checking behavior detection | 2, 3 | ☐ _To complete_ |
+| Intentional access to distracting apps | Flagged apps with daily limits | 3 | ☐ _To complete_ |
+| Personalization | Smart feature (personalized objectives), context-aware offline activities | 2, 3 | ☐ _To complete_ |
+| Gamification and motivation | Virtual pet and mood, streaks, Friends, profiles | 3, 4 | ☐ _To complete_ |
+| Focus | Focus Mode / Pomodoro, soundscapes | 2, 3 | ☐ _To complete_ |
+| Offline alternatives | Offline activities, activity timer, screen time avoided (BQ6) | 2, 3 | ☐ _To complete_ |
+| ☐ _Sprint 4 features_ | ☐ _To complete_ | 4 | ☐ _To complete_ |
+
+</div>
+
+### 2.3 Business Questions that Support It
+
+<div align="center">
+
+| BQ | Type | What it shows about the value proposition |
+|:---|:---:|:---|
+| BQ2 – Screen-time reduction progress | Type 2 | ☐ _To complete_ |
+| BQ6 – Screen time avoided with offline activities | Type 2 | ☐ _To complete_ |
+| BQ8 – Active virtual pet vs. focus session length | Type 3 | ☐ _To complete_ |
+| BQ12 – Acceptance by time and place | Type 4 | ☐ _To complete_ |
+| BQ17 – Focus session success by duration and time block | Type 2 | ☐ _To complete_ |
+| BQ18 – Personalized daily target for a 7-day streak | Type 2 | ☐ _To complete_ |
+| ☐ _Sprint 4 BQs_ | ☐ | ☐ _To complete_ |
+
+</div>
+
+### 2.4 Revenue Model
+As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLoop follows a **freemium** model. The basic version includes usage tracking, Focus Mode, Pomodoro sessions, challenges and a selection of offline activities, and a premium subscription unlocks advanced personalization, detailed analytics, more challenges and pet customization. A second source of revenue comes from **partnerships** with organizations that offer offline activities, which can be prioritized in the recommendations according to the user's interests and context.
+
+☐ _To complete: how the implemented features and BQs support this model (for example, BQ12 acceptance data for partners and the detailed statistics as premium content)._
+
+### 2.5 Collected Data
+
+<div align="center">
+
+| Data | Where it is collected | Number of users / records | What it shows |
+|:---|:---|:---:|:---|
+| ☐ _To complete_ | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+
+</div>
+
+### 2.6 Initial Proposal vs. Final Implementation
+
+<div align="center">
+
+| Aspect | Initially proposed (Sprint 1) | Final implementation | Reason for the change |
+|:---|:---|:---|:---|
+| Challenges before opening distracting apps | Complete a challenge before accessing selected apps | ☐ _To complete_ | ☐ _To complete_ |
+| Personalized goals | Personalized screen-time goals | ☐ _To complete_ | ☐ _To complete_ |
+| Focus | Focus Mode and Pomodoro sessions | ☐ _To complete_ | ☐ _To complete_ |
+| Offline activities | Recommendations based on the user's interests | ☐ _To complete_ | ☐ _To complete_ |
+| Gamification | Virtual pet, points, streaks and achievements | ☐ _To complete_ | ☐ _To complete_ |
+| Partnerships | Activities offered by partner organizations | ☐ _To complete_ | ☐ _To complete_ |
+
+</div>
+
+---
+
+## 3. Micro-optimization Strategies
+
+### 3.1 Summary
+
+<div align="center">
+
+| Member | Platform | View / Feature | Micro-optimization | Profiling tool | Metric | Before | After |
+|:---:|:---:|:---|:---|:---|:---|:---:|:---:|
+| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Pablo Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+</div>
+
+### 3.2 Sara González – ☐ _Optimization name_
+**Problem detected:** ☐ _To complete_
+
+**Strategy and justification:** ☐ _To complete_
+
+**Code before:**
+```kotlin
+// ☐ To complete
+```
+
+**Code after:**
+```kotlin
+// ☐ To complete
+```
+
+**Profiling evidence:**
+
+| Before | After |
+|:---:|:---:|
+| ☐ _Screenshot / log_ | ☐ _Screenshot / log_ |
+
+**Impact:** ☐ _To complete_
+
+### 3.3 Juan Felipe Camelo – ☐ _Optimization name_
+_Same structure as 3.2._
+
+### 3.4 Valentina Jiménez – ☐ _Optimization name_
+_Same structure as 3.2._
+
+### 3.5 Hernán Ramírez – ☐ _Optimization name_
+_Same structure as 3.2, with `dart` code blocks._
+
+### 3.6 Pablo Ramírez – ☐ _Optimization name_
+_Same structure as 3.2, with `dart` code blocks._
+
+### 3.7 Laura Muñoz – ☐ _Optimization name_
+_Same structure as 3.2, with `dart` code blocks._
+
+---
+
+## 4. New Views (Sprint 4)
+
+<div align="center">
+
+| Member | Platform | View | Description | Screenshot |
+|:---:|:---:|:---|:---|:---:|
+| Sara González | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+| Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+| Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+| Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+| Pablo Ramírez | Flutter | My Profile (view and edit) | Shows the user's photo, name, streak, friend code and pet with its mood. The same screen switches to edit mode to change the name and to take, choose or remove the photo. Opened from the Friends view. | ☐ |
+| Pablo Ramírez | Flutter | Friend Profile | Read-only profile of a friend with photo, name, streak and pet with its mood, and when it was last updated. Opened by tapping a friend in the Friends view. | ☐ |
+| Laura Muñoz | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+
+</div>
+
+---
+
+## 5. Features, Views and Business Questions
+
+### 5.1 Features and Views Matrix
+
+<div align="center">
+
+| Member | Sprint 2 | Sprint 3 | Sprint 4 | Views |
+|:---:|:---|:---|:---|:---|
+| Sara González | Context-aware offline activities<br>Type 2 BQ: Screen-Time Reduction Progress (BQ3) | Flagged apps with daily limits (ONB-04)<br>Activity logs sync and timer recovery (V10)<br>Daily usage sync, including time on flagged apps<br>Friends MVP<br>Type 4 BQ: acceptance by time and place (BQ12) | ☐ _To complete_ | Progress & Statistics View<br>Flagged Apps View + daily limit sheet<br>Offline Activities View<br>Activity Detail View<br>Active activity banner<br>Friends View<br>☐ _Sprint 4 view_ |
+| Juan Felipe Camelo | Account Authentication<br>Daily Screen-Time Goal | Virtual pet: selection, mood and backend sync<br>Type 3 BQ: active virtual pet vs. focus session length (BQ8) | ☐ _To complete_ | Login<br>Sign-up<br>Recover Password<br>Home (V1) with pet card<br>Pet selection dialog<br>BQ8 section in the analytics dashboard<br>☐ _Sprint 4 view_ |
+| Valentina Jiménez | Backend / External Service Connection<br>Phone-checking Behavior Detection | ☐ _To complete_ | ☐ _To complete_ | Focus View<br>Detailed Statistics View<br>☐ _Sprint 4 view_ |
+| Hernán Ramírez | User Authentication<br>Smart Feature (Personalized Objectives) | Smart Feature with streak simulation (BQ18)<br>Virtual pet: selection, mood and backend sync | ☐ _To complete_ | Login<br>Sign-up<br>Recover Password<br>Home (goal and pet management)<br>☐ _Sprint 4 view_ |
+| Pablo Ramírez | Type 2 BQ: Screen-Time Reduction Progress (BQ2)<br>Context-aware offline activities | Activity logs sync and timer recovery<br>Type 2 BQ: screen time avoided with offline activities (BQ6)<br>Type 4 BQ: acceptance by time and place (BQ12)<br>Flagged apps with daily limits<br>Daily usage sync, including time on flagged apps<br>Friends | Profile: own profile with editable name and photo (camera or gallery), friend profile with streak and pet mood<br>Pet and mood shown in the Friends list<br>☐ _Sprint 4 BQ_ | Progress & Statistics View<br>Flagged Apps View + daily limit sheet<br>Offline Activities View<br>Activity Detail View<br>Active activity banner<br>Friends View<br>My Profile View<br>Friend Profile View |
+| Laura Muñoz | Phone-checking Behavior Detection<br>Backend / External Service Connection | Focus sessions success rate (BQ17)<br>Intentional vs. impulsive check-ins | ☐ _To complete_ | Detailed Statistics View<br>Focus View<br>☐ _Sprint 4 view_ |
+
+</div>
+
+### 5.2 BQs Matrix
+
+<div align="center">
+
+| Responsible | Platform | Business Question | Type | Rationale |
+|:---:|:---:|:---|:---:|:---|
+| Sara González | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+| Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+| Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+| Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+| Pablo Ramírez | Flutter | How much faster is a friend's profile shown when it comes from the memory cache or local storage than when it comes from the network? (BQ20) | Type 1 | ☐ _To complete: telemetry per profile load (source: memory / disk / network, loadMs, timestamp) stored in `users/{uid}/profileLoadEvents` and shown in the analytics dashboard._ |
+| Laura Muñoz | Flutter | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+
+</div>
+
+### 5.3 BQ Changes from Sprint 3
+
+| BQ | Change | Reason |
+|---|---|---|
+| ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+
+---
+
+## 6. Eventual Connectivity
+_Sprint 2 and 3 strategies are described in [Sprint 3 (3. Eventual Connectivity)](Sprint-3#3-eventual-connectivity). This table lists the strategies added in Sprint 4._
+
+| Member | Platform | Functionalities | Implemented strategies | Justification |
+|:---|:---:|:---|:---|:---|
+| Sara González | Kotlin | ☐ | ☐ | ☐ |
+| Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ |
+| Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ |
+| Hernán Ramírez | Flutter | ☐ | ☐ | ☐ |
+| Pablo Ramírez | Flutter | Own profile; Friend profile; Profile photo | **Local-first own profile:** the last profile is saved on the device and shown first; it is then refreshed from Firestore when there is connection.<br>**Deferred changes:** a name or photo changed offline is saved on the device (pending name, photo file and a pending flag) and sent by `ProfileSyncWorker` (workmanager, network constraint, replace unique work, linear backoff from 10 s). A pending photo means the server must match the device, so the file is uploaded, or the photo is removed if there is no file.<br>**Friend profile:** memory cache → local database → Firestore stream. Snapshots from Firestore's own cache are skipped so an empty offline snapshot never replaces the saved profile.<br>**Prefetch:** when the Friends list loads, the profiles of friends not saved yet are downloaded so they can be opened offline.<br>**Connection changes:** `connectivity_plus` updates the screen and reloads the own profile when the network returns. | The profile must open and be editable without connection, while Firestore and Storage need the network. Changes that can wait are queued, and WorkManager sends them even if the app was closed. Messages explain each case instead of a generic error. |
+| Laura Muñoz | Flutter | ☐ | ☐ | ☐ |
+
+## 7. Local Storage
+_Sprint 2 and 3 strategies are described in [Sprint 3 (4. Local Storage)](Sprint-3#4-local-storage)._
+
+| Member | Platform | Functionalities | Information stored | Mechanisms used | Justification |
+|:---|:---:|:---|:---|:---|:---|
+| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ |
+| Pablo Ramírez | Flutter | Own profile; Friend profile; Profile photo | **Relational (sqflite):** `friend_profiles` (uid, displayName, photoUrl, friendCode, streak, petId, petMood, updatedAt).<br>**Key-value (SharedPreferences):** own profile as JSON, pending name and pending photo flag.<br>**File:** compressed profile photo in `profile/{uid}.jpg` inside the app support directory. | `sqflite`, `shared_preferences`, `dart:io` with `path_provider` | Friend profiles are records with the same fields and are looked up by uid, so a relational table fits them and keeps `updatedAt` for "Updated X ago". The own profile is a single small object, read once per screen, so key-value storage is enough. The photo is binary data that is shown offline and read by the worker to upload it, so it is kept as a file instead of inside a database. |
+| Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ |
+
+## 8. Multi-threading and Concurrency
+_Sprint 2 and 3 strategies are described in [Sprint 3 (5. Multi-threading and Concurrency)](Sprint-3#5-multi-threading-and-concurrency)._
+
+| Member | Platform | Functionalities | Concurrent or asynchronous operations | Background task management | Justification |
+|:---|:---:|:---|:---|:---|:---|
+| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ |
+| Pablo Ramírez | Flutter | Own profile; Friend profile; Profile photo | **Isolate:** the picked photo is decoded, rotated, cropped to 512 × 512 and encoded as JPG (quality 80) with `Isolate.run` and the pure Dart `image` package.<br>**Future with handler:** the photo upload uses `.then` / `.catchError`, so the screen is not blocked and a failed upload is queued for the worker.<br>**async / await:** loading and saving the profile, reading the device first and then Firestore.<br>**Stream:** the friend profile listens to Firestore `snapshots()` of the profile and progress documents.<br>**Parallel reads:** `Future.wait` reads both documents at the same time and prefetches several friend profiles. | `ProfileSyncWorker` runs in a background isolate started by WorkManager and notifies the screen through an `IsolateNameServer` port when it finishes. | Decoding and compressing a camera photo takes long enough to drop frames on the main isolate. The upload can take seconds, so the photo is shown right away while it runs. The stream keeps a friend's streak and pet up to date while the screen is open. |
+| Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ |
+
+## 9. Caching
+_Sprint 2 and 3 strategies are described in [Sprint 3 (6. Caching)](Sprint-3#6-caching)._
+
+| Member | Platform | Functionalities | Cached information | Mechanisms used | Update / Invalidation | Justification |
+|:---|:---:|:---|:---|:---|:---|:---|
+| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Pablo Ramírez | Flutter | Friend profile; Profile photos; Pet images | **Friend profiles** in memory.<br>**Profile photos and pet images** downloaded from Storage and the backend. | **LRU cache** built on a `LinkedHashMap`, where reading an entry moves it to the end, and when it is full, the first one (least recently used) is removed. Capacity 30 profiles, time to live 5 minutes. The repository is shared by the whole app, so the cache outlives each screen.<br>**`cached_network_image`** with `memCacheWidth`, so images are decoded at the size they are shown. | A profile older than 5 minutes is ignored and downloaded again; each new version from the stream replaces it. Photos are cached by URL, and a new upload creates a new URL with another token, so the old image is never shown. | Opening the same friend several times is instant and does not hit Firestore. 30 covers a typical friend list without much memory, and 5 minutes keeps the streak reasonably fresh. Images are shown offline after the first time and do not waste memory at full resolution. |
+| Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ |
