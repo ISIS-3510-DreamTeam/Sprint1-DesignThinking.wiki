@@ -314,20 +314,20 @@ final pendingUnlocks = context.select<AchievementsViewModel, int>((vm) => vm.pen
 | Metric | Before | After |
 |---|---|---|
 | `AppHeader` rebuilds in 3 idle minutes | 3| 1 |
-| `SyncIndicator` rebuilds in 3 idle minutes | 4 | 1 |
+| `SyncIndicator` rebuilds in 3 idle minutes | 4 | 1 |    
 
-**before**
-<img width="808" height="40" alt="WhatsApp Image 2026-11-28 at 4 30 47 AM" src="https://github.com/user-attachments/assets/e8355fea-9ef3-4670-bb06-01d43c1a025d" />
-<img width="1108" height="67" alt="WhatsApp Image 2026-11-28 at 4 29 15 AM" src="https://github.com/user-attachments/assets/27d1669c-a035-446a-bbb6-3e664e217ab4" />
-
-
-**after**
-<img width="810" height="42" alt="WhatsApp Image 2026-11-28 at 4 37 24 AM" src="https://github.com/user-attachments/assets/4713d1aa-0a42-4e17-ad6c-81d6a1be50bf" />
-<img width="798" height="32" alt="WhatsApp Image 2026-11-28 at 4 37 41 AM" src="https://github.com/user-attachments/assets/3bbba8ca-4b41-4d5d-b5e5-c1a6b670827b" />
+**Before**   
+<img width="808" height="40" alt="WhatsApp Image 2026-11-28 at 4 30 47 AM" src="https://github.com/user-attachments/assets/e8355fea-9ef3-4670-bb06-01d43c1a025d" />    
+<img width="1108" height="67" alt="WhatsApp Image 2026-11-28 at 4 29 15 AM" src="https://github.com/user-attachments/assets/27d1669c-a035-446a-bbb6-3e664e217ab4" />     
 
 
+**after**    
+<img width="810" height="42" alt="WhatsApp Image 2026-11-28 at 4 37 24 AM" src="https://github.com/user-attachments/assets/4713d1aa-0a42-4e17-ad6c-81d6a1be50bf" />    
+<img width="798" height="32" alt="WhatsApp Image 2026-11-28 at 4 37 41 AM" src="https://github.com/user-attachments/assets/3bbba8ca-4b41-4d5d-b5e5-c1a6b670827b" />    
 
-**Impact:** [pending: complete with the measured reduction in rebuilds.] The CPU saving is small, so the value of this change is in the number of unnecessary rebuilds avoided, not in the time saved per frame.
+
+
+**Impact:** The CPU saving is small, so the value of this change is in the number of unnecessary rebuilds avoided, not in the time saved per frame.
 
 ### 3.6 Pablo Ramírez – Decoding images at their display size
 
