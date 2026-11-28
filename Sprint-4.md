@@ -114,7 +114,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 </div>
 
 ### 3.2 Sara González – Downsampled profile photo
-**Problem detected:** A photo picked from the gallery is usually 12 MP or more (about 4000 × 3000 px). Decoding it at full size takes about 48 MB of memory (4 bytes per pixel) just to show a 112 dp avatar, and storing it at quality 100 produces a file of several MB that later has to be uploaded to Storage and downloaded by every friend.
+**Problem detected:** A photo taken with the phone camera is 3024 × 4032 px. Decoding it at full size takes 46 MB of memory (4 bytes per pixel) just to show a 112 dp avatar, and storing it at quality 100 produces a 5.5 MB file that later has to be uploaded to Storage and downloaded by every friend.
 
 **Strategy and justification:** The photo is decoded in two passes. The first pass uses inJustDecodeBounds = true to read only the width and height without allocating the bitmap. With those values, inSampleSize is calculated as the largest power of two that keeps the longest side above 1024 px, so the second pass decodes an already reduced bitmap. Then the bitmap is scaled to a longest side of 512 px and compressed as JPEG with quality 80. The avatar never needs more than 512 px, and quality 80 is visually the same at that size. All of this runs on Dispatchers.IO, and the file is written first as .tmp and renamed to .jpg so a half-written photo is never used.
 
@@ -146,9 +146,6 @@ bitmap.compress(Bitmap.CompressFormat.JPEG, 80, out)
 
 **Profiling evidence:**
 
-Native memory (where bitmap pixels are stored since Android 8) went from 56.6 MB to 177.1 MB while saving
-the photo before the optimization, and from 28.4 MB to 38.6 MB after it. Both sessions started from a
-different baseline, so the comparison uses the increase during the save, not the total.
 
 | Before | After |
 |:---:|:---:|
