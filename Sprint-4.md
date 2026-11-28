@@ -76,6 +76,8 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 |:---|:---|:---:|:---|
 | Friend profile load events (BQ20) | `users/{uid}/profileLoadEvents`, written by the Flutter app on each friend profile opening | 87 loads (42 memory, 9 disk, 36 network) (so far) | Memory median 0.15 ms (about 4,500× faster than the network), disk median 83 ms (about 8× faster), network median 675 ms. (so far)|
 | Friend profile visits (BQ19) | users/{uid}/profileViews, one document per visit with only viewedAt, written by the backend when the Kotlin app syncs its local queue | [N] visits from [N] users, plus 15 synthetic users test_user_bq19_* | [Average streak of each group: 3+ visits/week vs. fewer]. Synthetic data, so it does not answer the business question yet; the pipeline is the same for real data. |
+| Focus session effectiveness (BQ4) | `users/{uid}/focusSessions`, recorded by the app and synchronized with the backend | [N] focus sessions from [N] users | Whether Focus Mode supports sustained concentration by allowing users to structure their work into dedicated sessions, track their progress, and complete tasks with fewer interruptions. |
+| Focus session recovery (BQ5) | `users/{uid}/focusSessions`, using the `recoveryCount` field, collected by the Flutter app and queried by the backend | 15 eligible sessions; 5 recovered sessions | Whether the app preserves focus-session progress when users leave and reopen the application, allowing them to resume an interrupted session instead of losing their progress or having to start over. |
 | ☐ _To complete_ | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 
 </div>
@@ -88,7 +90,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 |:---|:---|:---|:---|
 | Challenges before opening distracting apps | Complete a challenge before accessing selected apps | ☐ _To complete_ | ☐ _To complete_ |
 | Personalized goals | Personalized screen-time goals | A Monte Carlo simulation is used to estimate a user's probability of success when selecting a goal. | Rather than assigning a single, personalized objective, we evaluate the likelihood of success for each available goal based on the user's history. This gives users greater freedom to define what they want to strive for. |
-| Focus | Focus Mode and Pomodoro sessions | ☐ _To complete_ | ☐ _To complete_ |
+| Focus | Focus Mode and Pomodoro sessions | Focus Mode with Pomodoro sessions, soundscapes, and active session recovery. | We expanded the original implementation to provide a more complete focus experience. Soundscapes support concentration during work sessions, while session recovery preserves users' progress if they leave and reopen the application. This prevents interruptions from causing users to lose their progress or restart their sessions. |
 | Offline activities | Recommendations based on the user's interests | ☐ _To complete_ | ☐ _To complete_ |
 | Gamification | Virtual pet, points, streaks and achievements | ☐ _To complete_ | ☐ _To complete_ |
 | Partnerships | Activities offered by partner organizations | ☐ _To complete_ | ☐ _To complete_ |
@@ -107,7 +109,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 |:---:|:---:|:---|:---|:---|:---|:---:|:---:|
 | Sara González | Kotlin | Edit Profile (profile photo) | Downsampled decoding and JPEG compression before storing the photo | Android Studio Profiler (Memory) + Logcat | Decoded bitmap, native memory increase, stored file, save time | 3024 × 4032, 46 MB, +120 MB, 5,591 KB, 880 ms | 384 × 512, 0.75 MB, +10 MB, 32 KB, 325 ms |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Valentina Jiménez | Kotlin | Focus Mode (session progress bar) | Updated the session progress bar every 5 seconds instead of every second, while keeping the session timer updating every second. This reduces unnecessary UI recompositions without affecting timer accuracy. | Android Studio Layout Inspector (Recomposition Counts) | `FocusProgressBar` recompositions during a 60-second focus session | 58 recompositions, 1 skip | 11 recompositions, 47 skips (approximately 81% fewer recompositions) |
 | Hernán Ramírez | Flutter | Home header and sync indicator | Use context.select instead of context.watch, so widgets rebuild only when the value they show changes | Flutter DevTools (Performance → Track widget builds) | AppHeader rebuilds during 5 idle minutes | [pending] | [pending] |
 | Pablo Ramírez | Flutter | Friends list, My Profile, Friend Profile (pet and profile images) | Decode images at their display size (`memCacheWidth` / `cacheWidth` = size × devicePixelRatio) | Flutter DevTools (Inspector → Highlight Oversized Images) + `imageCache.currentSizeBytes` | Oversized images, image cache size | 7 images, 7.58 MB | 0 images, 6.34 MB (−16.4%) |
 | Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -176,8 +178,29 @@ picking a photo.
 ### 3.3 Juan Felipe Camelo – ☐ _Optimization name_
 _Same structure as 3.2._
 
-### 3.4 Valentina Jiménez – ☐ _Optimization name_
-_Same structure as 3.2._
+### 3.4 Valentina Jiménez – Optimizing Focus session progress updates
+Problem detected: The progress bar in the Focus session screen was being updated every second, even though such frequent visual updates were not necessary to communicate the user's progress. This caused unnecessary recompositions of the progress bar during an active focus session, increasing UI work without providing a meaningful visual benefit.
+
+Strategy and justification: The progress bar update frequency was reduced from once every second to once every five seconds. The session timer continues updating every second, preserving the accuracy of the displayed time, while the progress bar refreshes less frequently. This separates the timer's need for precise updates from the progress bar's visual needs, reducing unnecessary UI recompositions without changing the session functionality.
+
+Implementation:
+- Before: The progress bar was updated every second along with the session timer.
+- After: The progress bar is updated every five seconds, while the session timer continues updating every second.
+
+Profiling evidence:
+
+The experiment was conducted during a 60-second Focus session using Android Studio Layout Inspector and its recomposition counters. The number of recompositions of FocusProgressBar was recorded before and after the optimization.
+<img alt="imagen" src="https://github.com/user-attachments/assets/4193bb02-500e-49bf-9848-cea3a1b75dc7" />
+<img  alt="imagen" src="https://github.com/user-attachments/assets/8ded44f3-d475-40cd-8045-e2474356cfdc" />
+
+Metric	Before	After	Change
+Progress bar update interval	1 second	5 seconds	5× less frequent
+FocusProgressBar recompositions	58	11	Approximately 81% fewer recompositions
+Session timer update interval	1 second	1 second	No change
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/0f4d673b-b561-4f10-8c05-e070e1c94f5a" />
+
+Impact: Reducing the progress bar update frequency decreased its recompositions from 58 to 11 during the 60-second test, an approximately 81% reduction. This avoids unnecessary UI work while preserving the timer's one-second updates and the user's ability to monitor the focus session. The optimization makes the Focus screen more efficient without changing its functionality or visual design.
 
 ### 3.5 Hernán Ramírez – ☐ _Optimization name_
 _Same structure as 3.2, with `dart` code blocks._
