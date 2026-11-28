@@ -86,16 +86,17 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 
 ### 2.6 Initial Proposal vs. Final Implementation
 
+
 <div align="center">
 
 | Aspect | Initially proposed (Sprint 1) | Final implementation | Reason for the change |
 |:---|:---|:---|:---|
-| Challenges before opening distracting apps | Complete a challenge before accessing selected apps | ☐ _To complete_ | ☐ _To complete_ |
+| Challenges before opening distracting apps | Complete a challenge before accessing selected apps | Not implemented. Access to distracting apps is handled with flagged apps and their daily limits, and the effort went into the virtual pet, streaks and achievements. | The team dropped the challenge in favor of features that motivate users with positive reinforcement, such as the pet and the achievements, instead of adding a barrier every time an app is opened. The flagged apps with daily limits keep the intentional access pillar of the value proposition. |
 | Personalized goals | Personalized screen-time goals | A Monte Carlo simulation is used to estimate a user's probability of success when selecting a goal. | Rather than assigning a single, personalized objective, we evaluate the likelihood of success for each available goal based on the user's history. This gives users greater freedom to define what they want to strive for. |
 | Focus | Focus Mode and Pomodoro sessions | Focus Mode with Pomodoro sessions, soundscapes, and active session recovery. | We expanded the original implementation to provide a more complete focus experience. Soundscapes support concentration during work sessions, while session recovery preserves users' progress if they leave and reopen the application. This prevents interruptions from causing users to lose their progress or restart their sessions. |
-| Offline activities | Recommendations based on the user's interests | ☐ _To complete_ | ☐ _To complete_ |
+| Offline activities | Recommendations based on the user's interests | Context-aware recommendations that combine the user's interests with the time of day, the weather, the time available and the activities done recently, so the same activity is not suggested again and again. Outdoor activities are not suggested when it rains, snows or at night. It also includes an activity timer, activity logs and the screen time avoided (BQ6). | Interests were kept, and the context of the moment was added so the suggestion is something the user can actually do right then. Offline activities became one of the main features of the app, because they give users a practical alternative to the phone instead of only limits. |
 | Gamification | Virtual pet, points, streaks and achievements | Virtual pet whose mood depends on the XP earned today, a daily streak of days under the screen-time goal, and five achievements evaluated on the device and synced to the user's account. | Points were replaced by XP, which has a visible consequence on the pet instead of being a separate score. The achievements reward days under the limit, streaks and completed focus sessions, never time spent in the app, so every reward points back to using the phone less. |
-| Partnerships | Activities offered by partner organizations | ☐ _To complete_ | ☐ _To complete_ |
+| Partnerships | Activities offered by partner organizations | Not implemented. The activities come from the app's own catalog. | Partnerships require agreements with external organizations, which was outside the scope of the project. The data that would support them is already collected: BQ12 shows, in aggregated form, at which times and places each category of activity is accepted, which is the information a partner would need. |
 
 </div>
 
