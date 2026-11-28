@@ -18,21 +18,6 @@ In this sprint we continued building functionalities and Business Questions in t
 
 </div>
 
-### 1.2 Changes from the Sprint 3 Feedback
-
-<div align="center">
-
-| Member | Platform | Feature / View | Feedback received | Change made |
-|:---:|:---:|:---|:---|:---|
-| Sara González | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
-| Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
-| Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
-| Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
-| Pablo Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
-| Laura Muñoz | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
-
-</div>
-
 ---
 
 ## 2. Value Proposition Delivery
