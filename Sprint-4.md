@@ -414,3 +414,8 @@ _Sprint 2 and 3 strategies are described in [Sprint 3 (6. Caching)](Sprint-3#6-c
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Pablo Ramírez | Flutter | Friend profile; Profile photos; Pet images | **Friend profiles** in memory.<br>**Profile photos and pet images** downloaded from Storage and the backend. | **LRU cache** built on a `LinkedHashMap`, where reading an entry moves it to the end, and when it is full, the first one (least recently used) is removed. Capacity 30 profiles, time to live 5 minutes. The repository is shared by the whole app, so the cache outlives each screen.<br>**`cached_network_image`** with `memCacheWidth`, so images are decoded at the size they are shown. | A profile older than 5 minutes is ignored and downloaded again; each new version from the stream replaces it. Photos are cached by URL, and a new upload creates a new URL with another token, so the old image is never shown. | Opening the same friend several times is instant and does not hit Firestore. 30 covers a typical friend list without much memory, and 5 minutes keeps the streak reasonably fresh. Images are shown offline after the first time and do not waste memory at full resolution. |
 | Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+
+## 10. Ethics Video
+
+[YouTube Link to the video]()
