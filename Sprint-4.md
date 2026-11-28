@@ -567,4 +567,4 @@ _Sprint 2 and 3 strategies are described in [Sprint 3 (6. Caching)](Sprint-3#6-c
 
 ## 10. Ethics Video
 
-[YouTube Link to the video]()
+[[YouTube Link to the video]()](https://drive.google.com/file/d/1fpW2uK2De0W_ce79p2fa1FrZYJ8n728h/view?usp=sharing)
