@@ -59,15 +59,15 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 | BQ19 – Friend profile visits vs. streak length | Type 3 | Whether users who visit their friends' profiles at least 3 times a week keep longer streaks, which tests if the social feature supports the intended behavior change and should be kept or expanded. |
 | BQ20 – Friend profile load time by source | Type 1 | How much faster a friend's profile is shown from the memory cache or local storage than from the network. It shows that the social features stay fast and available without connection, which matters for an app users are meant to open briefly and often. |
 | BQ21 – Most acquired achievements | Type 3 | How many users unlock each achivement? This BQ reveals which milestones resonate most with users and successfully drive consistent habit formation, while identifying overly difficult or unappealing achievements that fail to sustain engagement. |
+| BQ22 – User Focus Habits and Consistency | Type 2 | How frequently users complete focus sessions and how their engagement evolves over time. This shows whether BreakLoop encourages consistent focus habits and supports its core value proposition of helping users reduce distractions and use their time more intentionally. |
 | BQ23 – Screen time before vs. after the first achievement | Type 3 | Whether users spend less time on their phone after unlocking their first achievement, which tests if the achievements feature supports the core promise of the app instead of only adding engagement. |
-| ☐ _Other Sprint 4 BQs_ | ☐ | ☐ _To complete_ |
+
+
 
 </div>
 
 ### 2.4 Revenue Model
 As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLoop follows a **freemium** model. The basic version includes usage tracking, Focus Mode, Pomodoro sessions, challenges and a selection of offline activities, and a premium subscription unlocks advanced personalization, detailed analytics, more challenges and pet customization. A second source of revenue comes from **partnerships** with organizations that offer offline activities, which can be prioritized in the recommendations according to the user's interests and context.
-
-☐ _To complete: how the implemented features and BQs support this model (for example, BQ12 acceptance data for partners and the detailed statistics as premium content)._
 
 ### 2.5 Collected Data
 
@@ -80,7 +80,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 | Focus session effectiveness (BQ4) | `users/{uid}/focusSessions`, recorded by the app and synchronized with the backend | [N] focus sessions from [N] users | Whether Focus Mode supports sustained concentration by allowing users to structure their work into dedicated sessions, track their progress, and complete tasks with fewer interruptions. |
 | Focus session recovery (BQ5) | `users/{uid}/focusSessions`, using the `recoveryCount` field, collected by the Flutter app and queried by the backend | 15 eligible sessions; 5 recovered sessions | Whether the app preserves focus-session progress when users leave and reopen the application, allowing them to resume an interrupted session instead of losing their progress or having to start over. |
 | Achievement unlocks and daily screen time (BQ23) | users/{uid}/achievements/{achievementId} with unlockedAt, written by the backend when the apps sync an unlock (AchievementSyncWorker in the Kotlin app), and users/{uid}/usage/{date} with screenTimeMs, written by the daily usage sync | 8 users compared out of 17 users with at least one unlock. The 8 are the synthetic users test_user_bq23_*; the other 9 do not have at least 3 complete days on both sides of their first unlock yet | Whether unlocking and interacting with achievements is indeed related to a user reducing their screen time, this helps us understand the relevance of this feature. |
-| ☐ _To complete_ | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+| User focus habits and consistency (BQ22) | `users/{uid}/focusSessions`, read directly from Firestore by the Spring Boot backend and aggregated by `BQ22Aggregator` | 44 focus sessions from 5 users | Number of completed focus sessions and how user engagement changes over time, including daily and weekly activity. This helps evaluate whether BreakLoop encourages users to build consistent focus habits. |
 
 </div>
 
@@ -115,7 +115,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 | Valentina Jiménez | Kotlin | Focus Mode (session progress bar) | Updated the session progress bar every 5 seconds instead of every second, while keeping the session timer updating every second. This reduces unnecessary UI recompositions without affecting timer accuracy. | Android Studio Layout Inspector (Recomposition Counts) | `FocusProgressBar` recompositions during a 60-second focus session | 58 recompositions, 1 skip | 11 recompositions, 47 skips (approximately 81% fewer recompositions) |
 | Hernán Ramírez | Flutter | Home header and sync indicator | Use context.select instead of context.watch, so widgets rebuild only when the value they show changes | Flutter DevTools (Performance → Track widget builds) | AppHeader rebuilds during 5 idle minutes | [pending] | [pending] |
 | Pablo Ramírez | Flutter | Friends list, My Profile, Friend Profile (pet and profile images) | Decode images at their display size (`memCacheWidth` / `cacheWidth` = size × devicePixelRatio) | Flutter DevTools (Inspector → Highlight Oversized Images) + `imageCache.currentSizeBytes` | Oversized images, image cache size | 7 images, 7.58 MB | 0 images, 6.34 MB (−16.4%) |
-| Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Laura Muñoz | Flutter | Focus Sessions (active session view) | Used the `child` parameter in the outer `ListenableBuilder` to preserve static content and separated the timer and progress bar into individual `ListenableBuilder`s, preventing unnecessary rebuilds of the main screen. | Flutter DevTools (Performance → Rebuild Stats) | `Scaffold` rebuilds during the same focus session interval | 43 rebuilds | 6 rebuilds (−86.0%) |
 
 </div>
 
@@ -491,10 +491,105 @@ Image cache size after the same scenario:
 
 The −16.4% is measured over the whole image cache, which also holds images that were not changed (logo, icons, navigation art). The saving grows linearly with the number of friends, because every pet thumbnail and friend photo saves ~200 KB–750 KB of decoded memory. A smaller cache also means fewer evictions, so images already seen are less likely to be decoded again when the user scrolls or navigates back.
 
-### 3.7 Laura Muñoz – ☐ _Optimization name_
-_Same structure as 3.2, with `dart` code blocks._
 
----
+### 3.7 Laura Muñoz – Reducing unnecessary widget rebuilds in Focus Sessions
+
+**Problem detected:** During an active Focus Session, the `FocusViewModel` notifies its listeners every second to update the remaining time and elapsed time. The main `ListenableBuilder` in `FocusScreen` listens to these notifications and rebuilds the entire screen, including the `Scaffold`, `Expanded`, and `ActiveFocusContent`. However, most of the content in the active session view does not change every second. Rebuilding these static widgets repeatedly creates unnecessary UI work.
+
+**Strategy and justification:** The optimization separates the static content from the elements that need frequent updates. The `child` parameter of `ListenableBuilder` is used to preserve the `ActiveFocusContent` widget instead of recreating it every time the outer listener is notified. Inside `ActiveFocusContent`, individual `ListenableBuilder`s listen to the timer and progress bar values. This allows these dynamic elements to update independently, while the rest of the screen avoids unnecessary rebuilds. The timer continues updating every second, preserving its accuracy.
+
+**Code before:**
+```dart
+@override
+Widget build(BuildContext context) {
+  return ListenableBuilder(
+    listenable: widget.viewModel,
+    builder: (context, _) {
+      final state = widget.viewModel.state;
+
+      return Scaffold(
+        backgroundColor: AppColors.snow,
+        body: Column(
+          children: [
+            Expanded(
+              child: state.isTimerRunning
+                  ? ActiveFocusContent(
+                      state: state,
+                      onStopFocus: widget.viewModel.cancelSession,
+                    )
+                  : FocusSetupContent(
+                      state: state,
+                      goalController: _goalController,
+                      customDurationController: _customDurationController,
+                      viewModel: widget.viewModel,
+                    ),
+            ),
+          ],
+        ),
+      );
+    },
+  );
+}
+```
+
+**Code after:**
+```dart
+@override
+Widget build(BuildContext context) {
+  return ListenableBuilder(
+    listenable: widget.viewModel,
+    child: ActiveFocusContent(
+      viewModel: widget.viewModel,
+      onStopFocus: widget.viewModel.cancelSession,
+    ),
+    builder: (context, activeContent) {
+      final state = widget.viewModel.state;
+
+      return Scaffold(
+        backgroundColor: AppColors.snow,
+        body: Column(
+          children: [
+            Expanded(
+              child: state.isTimerRunning
+                  ? activeContent!
+                  : FocusSetupContent(
+                      state: state,
+                      goalController: _goalController,
+                      customDurationController: _customDurationController,
+                      viewModel: widget.viewModel,
+                    ),
+            ),
+          ],
+        ),
+      );
+    },
+  );
+}
+```
+
+Inside `ActiveFocusContent`, separate `ListenableBuilder`s were also implemented for the timer and progress bar, allowing them to update independently from the static content.
+
+**Profiling evidence:**
+
+The optimization was evaluated using Flutter DevTools → Performance → Rebuild Stats, with **Count widget builds** enabled. The before and after measurements were collected during the same focus-session interval. The rebuild counts were compared to identify how often the main screen and its children were rebuilt.
+
+| Before | After |
+|:---:|:---:|
+| ![Before optimization](https://github.com/user-attachments/assets/98caf7bb-352d-41b4-abb7-18e582cf6149) | ![After optimization](https://github.com/user-attachments/assets/e0f37862-f4e3-429a-b5ba-bf5d53721c19) |
+
+**Results:**
+
+| Metric | Before | After | Change |
+|:---|---:|---:|---:|
+| `Scaffold` rebuilds | 43 | 6 | 86.0% fewer |
+| Outer `ListenableBuilder` rebuilds | 43 | 6 | 86.0% fewer |
+| `Expanded` rebuilds | 43 | 6 | 86.0% fewer |
+| `ActiveFocusContent` | 43 | Not repeatedly rebuilt | — |
+| Timer `ListenableBuilder` updates | Not separated | 6 | Dedicated listener |
+| Progress bar `ListenableBuilder` updates | Not separated | 6 | Dedicated listener |
+
+**Impact:** The optimization reduced the number of `Scaffold` rebuilds from 43 to 6 during the measured interval, an 86% reduction. By preserving `ActiveFocusContent` through the `child` parameter and separating the timer and progress bar listeners, the screen avoids rebuilding static content unnecessarily. The timer and progress bar continue to respond to session updates, improving UI rebuild efficiency without changing the focus session functionality.
+
 
 ## 4. New Views (Sprint 4)
 
@@ -513,7 +608,10 @@ _Same structure as 3.2, with `dart` code blocks._
 | Hernán Ramírez | Flutter | Achievements (Logros) | Grid of five badges, each one showing its progress (for example 3/7) or its unlock date. The medal images come from the backend and are cached on the device. If the catalog was loaded from the local copy, the screen shows an offline banner. If unlocks are waiting to upload, it shows a pending-sync note. Opened from the achievements card on Home. Developer tools are hidden behind a seven-tap gesture on the title and only work in debug or profile builds. |<img width="287" height="570" alt="WhatsApp Image 2026-11-28 at 4 12 17 AM" src="https://github.com/user-attachments/assets/ee75d846-891f-4704-8981-854673b813f1" /> <img width="287" height="570" alt="WhatsApp Image 2026-11-28 at 4 10 08 AM" src="https://github.com/user-attachments/assets/932740da-bdd1-4820-ac36-40cac6bdfb20" /> <img width="287" height="570" alt="WhatsApp Image 2026-11-28 at 4 10 08 AM (1)" src="https://github.com/user-attachments/assets/19d02cd0-c38a-45c8-bb7e-f500c7d2774b" /> <img width="437" height="897" alt="pendiente por sync" src="https://github.com/user-attachments/assets/02c2d0ab-4d62-44ee-8617-14d3bdf35f89" />|
 | Pablo Ramírez | Flutter | My Profile (view and edit) | Shows the user's photo, name, streak, friend code and pet with its mood. The same screen switches to edit mode to change the name and to take, choose or remove the photo. Opened from the Friends view. | <table><tr><td><img alt="My Profile" src="https://github.com/user-attachments/assets/179df7b2-850b-40f9-918e-8c1734f8f90c" width="180"/></td><td><img alt="Friend Profile" src="https://github.com/user-attachments/assets/e7474b77-f302-4872-b96c-a3502a7e6321" width="180"/></td></tr></table> |
 | Pablo Ramírez | Flutter | Friend Profile | Read-only profile of a friend with photo, name, streak and pet with its mood, and when it was last updated. Opened by tapping a friend in the Friends view. | <img alt="vista3" src="https://github.com/user-attachments/assets/e1069a2d-6500-4285-9e1d-308599d0a44b" width="180"/> |
-| Laura Muñoz | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+| Laura Muñoz | Flutter | Focus Sessions – Recovery and Completion | When a focus session is interrupted, users are presented with a recovery screen where they can choose to continue the previous session, start a new one, or abandon it. If they complete the Pomodoro, a separate completion screen summarizes their focus time and displays the XP earned. These views help users manage interruptions and recognize their progress after completing a focus session. | <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/a669e988-0ed4-47d1-b948-f21e5531185e" />
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/93a9a926-5551-4375-870a-f356af109a36" /> | 
+
+
 
 </div>
 
