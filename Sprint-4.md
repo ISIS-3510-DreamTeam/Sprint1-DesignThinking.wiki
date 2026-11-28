@@ -55,6 +55,7 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 | BQ12 – Acceptance by time and place | Type 4 | When and where each category of offline activity is accepted, which supports personalized recommendations and the partnership revenue model. |
 | BQ17 – Focus session success by duration and time block | Type 2 | Which session lengths and times of day lead to completed sessions, which helps users plan focus time that actually works for them. |
 | BQ18 – Personalized daily target for a 7-day streak | Type 2 | Which daily goal gives each user a realistic chance of keeping a streak, which makes reduction achievable instead of discouraging. |
+| BQ19 – Friend profile visits vs. streak length | Type 3 | Whether users who visit their friends' profiles at least 3 times a week keep longer streaks, which tests if the social feature supports the intended behavior change and should be kept or expanded. |
 | BQ20 – Friend profile load time by source | Type 1 | How much faster a friend's profile is shown from the memory cache or local storage than from the network. It shows that the social features stay fast and available without connection, which matters for an app users are meant to open briefly and often. |
 | BQ21 – Most acquired achievements | Type 3 | How many users unlock each achivement? This BQ reveals which milestones resonate most with users and successfully drive consistent habit formation, while identifying overly difficult or unappealing achievements that fail to sustain engagement. |
 | ☐ _Other Sprint 4 BQs_ | ☐ | ☐ _To complete_ |
@@ -73,6 +74,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 | Data | Where it is collected | Number of users / records | What it shows |
 |:---|:---|:---:|:---|
 | Friend profile load events (BQ20) | `users/{uid}/profileLoadEvents`, written by the Flutter app on each friend profile opening | 87 loads (42 memory, 9 disk, 36 network) (so far) | Memory median 0.15 ms (about 4,500× faster than the network), disk median 83 ms (about 8× faster), network median 675 ms. (so far)|
+| Friend profile visits (BQ19) | users/{uid}/profileViews, one document per visit with only viewedAt, written by the backend when the Kotlin app syncs its local queue | [N] visits from [N] users, plus 15 synthetic users test_user_bq19_* | [Average streak of each group: 3+ visits/week vs. fewer]. Synthetic data, so it does not answer the business question yet; the pipeline is the same for real data. |
 | ☐ _To complete_ | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 
 </div>
@@ -102,7 +104,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 
 | Member | Platform | View / Feature | Micro-optimization | Profiling tool | Metric | Before | After |
 |:---:|:---:|:---|:---|:---|:---|:---:|:---:|
-| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Sara González | Kotlin | Edit Profile (profile photo) | Downsampled decoding and JPEG compression before storing the photo | Android Studio Profiler (Memory) + Device Explorer + Logcat | Memory peak, stored file size, save time | [X MB], [X KB], [X ms] | [X MB], [X KB], [X ms] |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -111,19 +113,35 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 
 </div>
 
-### 3.2 Sara González – ☐ _Optimization name_
-**Problem detected:** ☐ _To complete_
+### 3.2 Sara González – Downsampled profile photo
+**Problem detected:** A photo picked from the gallery is usually 12 MP or more (about 4000 × 3000 px). Decoding it at full size takes about 48 MB of memory (4 bytes per pixel) just to show a 112 dp avatar, and storing it at quality 100 produces a file of several MB that later has to be uploaded to Storage and downloaded by every friend.
 
-**Strategy and justification:** ☐ _To complete_
+**Strategy and justification:** The photo is decoded in two passes. The first pass uses inJustDecodeBounds = true to read only the width and height without allocating the bitmap. With those values, inSampleSize is calculated as the largest power of two that keeps the longest side above 1024 px, so the second pass decodes an already reduced bitmap. Then the bitmap is scaled to a longest side of 512 px and compressed as JPEG with quality 80. The avatar never needs more than 512 px, and quality 80 is visually the same at that size. All of this runs on Dispatchers.IO, and the file is written first as .tmp and renamed to .jpg so a half-written photo is never used.
 
 **Code before:**
 ```kotlin
-// ☐ To complete
+val bitmap = context.contentResolver.openInputStream(uri)?.use {
+    BitmapFactory.decodeStream(it)          // full resolution in memory
+} ?: return@withContext null
+FileOutputStream(tmp).use { out ->
+    bitmap.compress(Bitmap.CompressFormat.JPEG, 100, out)
+}
 ```
 
 **Code after:**
 ```kotlin
-// ☐ To complete
+val options = BitmapFactory.Options()
+options.inJustDecodeBounds = true            // pass 1: only the size
+context.contentResolver.openInputStream(uri)?.use {
+    BitmapFactory.decodeStream(it, null, options)
+}
+options.inSampleSize = calculateSample(options.outWidth, options.outHeight, 1024)
+options.inJustDecodeBounds = false           // pass 2: reduced bitmap
+val bitmap = context.contentResolver.openInputStream(uri)?.use {
+    BitmapFactory.decodeStream(it, null, options)
+} ?: return null
+// scale to 512 px on the longest side, then
+bitmap.compress(Bitmap.CompressFormat.JPEG, 80, out)
 ```
 
 **Profiling evidence:**
@@ -132,7 +150,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 |:---:|:---:|
 | ☐ _Screenshot / log_ | ☐ _Screenshot / log_ |
 
-**Impact:** ☐ _To complete_
+**Impact:** The memory peak when saving a photo went from [X MB] to [X MB] ([X]% less), the stored file from [X] to [X] ([X] times smaller) and the save time from [X ms] to [X ms]. The smaller file also reduces the upload to Storage and the data each friend downloads to see the avatar.
 
 ### 3.3 Juan Felipe Camelo – ☐ _Optimization name_
 _Same structure as 3.2._
@@ -315,7 +333,7 @@ _Same structure as 3.2, with `dart` code blocks._
 
 | Member | Platform | View | Description | Screenshot |
 |:---:|:---:|:---|:---|:---:|
-| Sara González | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
+| Sara González | Kotlin | My Profile | Shows the user's photo (or initials), name, current streak, pet and latest badges. If a change has not reached the server yet, it shows "Saved on this phone. We'll sync it when you're back online." Opened from [entry point]. | [screenshot] | | Sara González | Kotlin | Edit Profile | Changes the name and the photo (system Photo Picker). The photo is compressed and saved on the device before anything is uploaded, and a progress indicator is shown while it is processed. | [screenshot] | | Sara González | Kotlin | Friend Profile | Read-only profile of a friend with photo, name, streak, pet level and badges. Offline it shows the last saved version with "You're offline. Showing what you saw X ago", or a dedicated empty state if the profile was never opened. Opened by tapping a friend in the Friends view. | [screenshots: online / offline stale / never loaded] |
 | Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 | Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
@@ -335,7 +353,7 @@ _Same structure as 3.2, with `dart` code blocks._
 
 | Member | Sprint 2 | Sprint 3 | Sprint 4 | Views |
 |:---:|:---|:---|:---|:---|
-| Sara González | Context-aware offline activities<br>Type 2 BQ: Screen-Time Reduction Progress (BQ3) | Flagged apps with daily limits (ONB-04)<br>Activity logs sync and timer recovery (V10)<br>Daily usage sync, including time on flagged apps<br>Friends MVP<br>Type 4 BQ: acceptance by time and place (BQ12) | ☐ _To complete_ | Progress & Statistics View<br>Flagged Apps View + daily limit sheet<br>Offline Activities View<br>Activity Detail View<br>Active activity banner<br>Friends View<br>☐ _Sprint 4 view_ |
+| Sara González | Context-aware offline activities<br>Type 2 BQ: Screen-Time Reduction Progress (BQ3) | Flagged apps with daily limits (ONB-04)<br>Activity logs sync and timer recovery (V10)<br>Daily usage sync, including time on flagged apps<br>Friends MVP<br>Type 4 BQ: acceptance by time and place (BQ12) | Profile: own profile with editable name and photo, friend profile with streak, pet level and badges<br>Offline sync of profile changes and friend visits<br>Type 3 BQ: friend profile visits vs. streak (BQ19) | Progress & Statistics View<br>Flagged Apps View + daily limit sheet<br>Offline Activities View<br>Activity Detail View<br>Active activity banner<br>Friends View<br>My Profile View<br>Edit Profile View<br>Friend Profile View<br>BQ19 section in the analytics dashboard |
 | Juan Felipe Camelo | Account Authentication<br>Daily Screen-Time Goal | Virtual pet: selection, mood and backend sync<br>Type 3 BQ: active virtual pet vs. focus session length (BQ8) | ☐ _To complete_ | Login<br>Sign-up<br>Recover Password<br>Home (V1) with pet card<br>Pet selection dialog<br>BQ8 section in the analytics dashboard<br>☐ _Sprint 4 view_ |
 | Valentina Jiménez | Backend / External Service Connection<br>Phone-checking Behavior Detection | ☐ _To complete_ | ☐ _To complete_ | Focus View<br>Detailed Statistics View<br>☐ _Sprint 4 view_ |
 | Hernán Ramírez | User Authentication<br>Smart Feature (Personalized Objectives) | Smart Feature with streak simulation (BQ18)<br>Virtual pet: selection, mood and backend sync | ☐ _To complete_ | Login<br>Sign-up<br>Recover Password<br>Home (goal and pet management)<br>☐ _Sprint 4 view_ |
@@ -350,7 +368,7 @@ _Same structure as 3.2, with `dart` code blocks._
 
 | Responsible | Platform | Business Question | Type | Rationale |
 |:---:|:---:|:---|:---:|:---|
-| Sara González | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
+| Sara González | Kotlin | Do users who visit their friends' profiles at least 3 times a week maintain longer streaks than users who don't? (BQ19) | Type 3 | Evaluates whether the social feature contributes to the intended behavior change, to decide if it should be kept or expanded. Each time a friend's profile is opened, the app stores the visit locally and a worker sends it to the backend, which saves only viewedAt in users/{uid}/profileViews (who was visited is never stored). The analytics service takes users with at least one friend, counts their visits in the last 7 days and splits them into two groups (3 or more vs. fewer). For each group it shows the number of users and the average and median streak from progress/current. Groups with fewer than 5 users are shown with a "Small sample" note, since this is an internal product analysis and only aggregates are displayed. The dashboard currently includes synthetic users test_user_bq19_*. |
 | Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 | Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 | Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ | ☐ _To complete_ |
@@ -363,7 +381,7 @@ _Same structure as 3.2, with `dart` code blocks._
 
 | BQ | Change | Reason |
 |---|---|---|
-| ☐ _To complete_ | ☐ _To complete_ | ☐ _To complete_ |
+| BQ19 (new) | Added a new Type 3 question: "Do users who visit their friends' profiles at least 3 times a week maintain longer streaks than users who don't?" | The Sprint 1 list had no question about the social features. Since Friends and profiles are now part of the gamification pillar, this question checks whether they support the behavior change. Type 2 already had many questions, so a feature-analysis question was preferred. |
 
 ---
 
@@ -372,7 +390,7 @@ _Sprint 2 and 3 strategies are described in [Sprint 3 (3. Eventual Connectivity)
 
 | Member | Platform | Functionalities | Implemented strategies | Justification |
 |:---|:---:|:---|:---|:---|
-| Sara González | Kotlin | ☐ | ☐ | ☐ |
+| Sara González | Kotlin | Own profile; Profile photo; Friend profile; Friend visits (BQ19) | Local-first own profile: name and photo path are saved in DataStore with pending = true and an updatedAt timestamp, and the photo file is stored on the device, so My Profile and Edit Profile work fully offline.<br>Deferred upload: MyProfileSyncWorker (CoroutineWorker, NetworkType.CONNECTED, unique work) uploads the photo to Firebase Storage and sends name and photo URL with PUT /api/users/me/profile. It is marked as synced only if updatedAt did not change during the upload, so an edit made meanwhile is not lost.<br>Friend profile: memory cache → network → Room. With network, both requests run in parallel and the result is saved; without network, or if the request fails, the last saved profile is shown with "You're offline. Showing what you saw X ago"; if it was never opened, a dedicated empty state with Retry is shown. A 404 shows its own state.<br>Friend visits: every visit is stored in Room (pending_profile_view_log) and ProfileViewSyncWorker (network constraint, APPEND_OR_REPLACE, exponential backoff from 30 s) sends them, keeping the original viewedAt. 401 and 5xx are retried; 400 is discarded. | The profile must open and be editable without connection, while Storage and the backend need the network. Changes and visits can wait, so they are queued and WorkManager sends them even if the app was closed. Each view explains its own offline situation instead of a generic error. Known limitation: if the server stores a visit but the response is lost, the retry counts it twice; using viewedAt as the document id would make it idempotent. |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ |
@@ -384,7 +402,7 @@ _Sprint 2 and 3 strategies are described in [Sprint 3 (4. Local Storage)](Sprint
 
 | Member | Platform | Functionalities | Information stored | Mechanisms used | Justification |
 |:---|:---:|:---|:---|:---|:---|
-| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Sara González | Kotlin | Own profile; Profile photo; Friend profile; Friend visits | DataStore Preferences: own profile in five keys that include the uid (profile_name_, profile_local_photo_, profile_remote_photo_, profile_pending_, profile_updated_at_), in the shared user_preferences file.<br>File: compressed photo avatar_<timestamp>.jpg in filesDir/profile, written as .tmp and renamed when complete; older photos are deleted.<br>Room: friend_profiles (uid, displayName, photoUrl, streak, petLevel, badgesJson, fetchedAt) with @Upsert, and pending_profile_view_log (viewedAt). | DataStore exposed as a Flow, internal storage files, Room entities and DAOs with suspend functions. | The own profile is a few small values always read together, so key-value storage is enough, and uid-based keys keep accounts on the same phone apart. The photo is binary, so it is a file and not a database value; filesDir is used instead of cacheDir because Android can clear the cache. Friend profiles and pending visits are records looked up by key, so Room fits them. |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ |
@@ -396,7 +414,7 @@ _Sprint 2 and 3 strategies are described in [Sprint 3 (5. Multi-threading and Co
 
 | Member | Platform | Functionalities | Concurrent or asynchronous operations | Background task management | Justification |
 |:---|:---:|:---|:---|:---|:---|
-| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ |
+| Sara González | Kotlin | Friend profile; Profile photo; Profile sync | Nested coroutines with I/O: the friend profile is loaded inside withContext(Dispatchers.IO), where a coroutineScope starts two async children (public profile and badges) that run in parallel, so the wait is the slowest request instead of the sum of both. If one fails, the scope cancels the other.<br>One coroutine on Main and one on I/O: when a photo is picked, viewModelScope.launch runs on Main to show the saving state, and the decoding, compression and file writing run on Dispatchers.IO inside the data source.<br>Visit logging: started in its own launch, so it never delays the profile.<br>Race conditions: "mark as synced" is a single atomic DataStore edit that checks updatedAt. | MyProfileSyncWorker and ProfileViewSyncWorker are CoroutineWorkers scheduled through WorkManagerSyncScheduler. Cancellation is not caught, so a cancelled coroutine stops instead of being treated as a network error. | Network, file and image work never run on the main thread. Parallel requests shorten the friend profile load, and work tied to viewModelScope is cancelled when the user leaves. |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ |
@@ -408,7 +426,7 @@ _Sprint 2 and 3 strategies are described in [Sprint 3 (6. Caching)](Sprint-3#6-c
 
 | Member | Platform | Functionalities | Cached information | Mechanisms used | Update / Invalidation | Justification |
 |:---|:---:|:---|:---|:---|:---|:---|
-| Sara González | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Sara González | Kotlin | Friend profile; Profile photos | Friend profiles in memory.<br>Profile photos, local and remote. | androidx.collection.LruCache with a capacity of 20 entries (counted by entries, not bytes) and a 5-minute time to live checked on each get. It is a Kotlin object, so it outlives the ViewModel and is shared by the whole app.<br>Coil for the own photo (local file) and friends' photos (Storage URL), requested at the avatar size. | An entry older than 5 minutes is removed and loaded again from the network. When the cache is full, the least recently used profile is evicted. Every new photo gets a new file name (avatar_<timestamp>.jpg locally and {uid}_{timestamp}.jpg in Storage), so Coil never shows an old cached image. | Opening the same friend several times is instant and does not call the backend. A profile is a few small values, so 20 entries cost very little memory, and 5 minutes matches the Friends list cache from Sprint 3. LRU keeps the friends the user visits most. Photos are loaded once and reused. |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ |
