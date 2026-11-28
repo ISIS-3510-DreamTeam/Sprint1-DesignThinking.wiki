@@ -38,6 +38,7 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 | Focus | Focus Mode / Pomodoro, soundscapes | 2, 3 | Structured focus sessions give users a concrete way to study or work without the phone, instead of only being told to use it less. |
 | Offline alternatives | Offline activities, activity timer, screen time avoided (BQ6) | 2, 3 | Boredom and unstructured time are replaced with real activities, and users see how much screen time each activity helped them avoid. |
 | Social motivation | My Profile, Friend Profile, pet and mood in the Friends list | 4 | Users can see a friend's streak and how their pet is doing, which turns progress into encouragement between friends instead of competition. The own profile gives each user an identity (name and photo) in their circle, and both profiles open without connection. |
+| Turning habits into milestones| Achievements and badges | 4 | Users can now unlock different badges corresponding to achievements acquired by interacting with the app's functionalities, providing tangible visual rewards that reinforce consistent behavior and long-term motivation.|
 | ☐ _Other Sprint 4 features_ | ☐ _To complete_ | 4 | ☐ _To complete_ |
 
 </div>
@@ -55,6 +56,7 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 | BQ17 – Focus session success by duration and time block | Type 2 | Which session lengths and times of day lead to completed sessions, which helps users plan focus time that actually works for them. |
 | BQ18 – Personalized daily target for a 7-day streak | Type 2 | Which daily goal gives each user a realistic chance of keeping a streak, which makes reduction achievable instead of discouraging. |
 | BQ20 – Friend profile load time by source | Type 1 | How much faster a friend's profile is shown from the memory cache or local storage than from the network. It shows that the social features stay fast and available without connection, which matters for an app users are meant to open briefly and often. |
+| BQ21 – Most acquired achievements | Type 3 | How many users unlock each achivement? This BQ reveals which milestones resonate most with users and successfully drive consistent habit formation, while identifying overly difficult or unappealing achievements that fail to sustain engagement. |
 | ☐ _Other Sprint 4 BQs_ | ☐ | ☐ _To complete_ |
 
 </div>
