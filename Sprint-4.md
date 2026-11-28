@@ -35,11 +35,10 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 | Intentional access to distracting apps | Flagged apps with daily limits | 3 | Users choose which apps distract them and set a daily limit for each one, so opening them becomes a conscious decision instead of an automatic habit. |
 | Personalization | Smart feature (personalized objectives), context-aware offline activities | 2, 3 | Goals are suggested from the user's own usage history, with a realistic chance of keeping a 7-day streak, and offline activities are matched to the time of day and place, so recommendations fit each student. |
 | Gamification and motivation | Virtual pet and mood, streaks, Friends | 3 | Progress has a visible consequence, so the pet is happy or sad depending on the XP earned today, and the streak grows with each day under the goal, which keeps users motivated over time. |
-| Focus | Focus Mode / Pomodoro, soundscapes | 2, 3 | Structured focus sessions give users a concrete way to study or work without the phone, instead of only being told to use it less. |
+| Focus | Focus Mode / Pomodoro, soundscapes | 2, 3, 4 | Structured focus sessions give users a concrete way to study or work without the phone. Session recovery allows users to resume an active focus session after leaving and reopening the application, preserving their progress instead of losing the session. |
 | Offline alternatives | Offline activities, activity timer, screen time avoided (BQ6) | 2, 3 | Boredom and unstructured time are replaced with real activities, and users see how much screen time each activity helped them avoid. |
 | Social motivation | My Profile, Friend Profile, pet and mood in the Friends list | 4 | Users can see a friend's streak and how their pet is doing, which turns progress into encouragement between friends instead of competition. The own profile gives each user an identity (name and photo) in their circle, and both profiles open without connection. |
 | Turning habits into milestones| Achievements and badges | 4 | Users can now unlock different badges corresponding to achievements acquired by interacting with the app's functionalities, providing tangible visual rewards that reinforce consistent behavior and long-term motivation.|
-| ☐ _Other Sprint 4 features_ | ☐ _To complete_ | 4 | ☐ _To complete_ |
 
 </div>
 
