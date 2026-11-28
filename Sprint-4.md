@@ -74,7 +74,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 | Data | Where it is collected | Number of users / records | What it shows |
 |:---|:---|:---:|:---|
 | Friend profile load events (BQ20) | `users/{uid}/profileLoadEvents`, written by the Flutter app on each friend profile opening | 87 loads (42 memory, 9 disk, 36 network) (so far) | Memory median 0.15 ms (about 4,500× faster than the network), disk median 83 ms (about 8× faster), network median 675 ms. (so far)|
-| Friend profile visits (BQ19) | users/{uid}/profileViews, one document per visit with only viewedAt, written by the backend when the Kotlin app syncs its local queue | [N] visits from [N] users, plus 15 synthetic users test_user_bq19_* | [Average streak of each group: 3+ visits/week vs. fewer]. Synthetic data, so it does not answer the business question yet; the pipeline is the same for real data. |
+| Friend profile visits (BQ19) | users/{uid}/profileViews, one document per visit with only viewedAt, written by the backend when the Kotlin app syncs its local queue | 15 synthetic users (test_user_bq19_01–15) plus the real visits logged by the Kotlin app during testing | Average and median streak for users with 3+ visits/week vs. fewer. Synthetic data, so it does not answer the business question yet; the pipeline is the same for real data. |
 | ☐ _To complete_ | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 
 </div>
