@@ -282,8 +282,52 @@ Session timer update interval	1 second	1 second	No change
 
 Impact: Reducing the progress bar update frequency decreased its recompositions from 58 to 11 during the 60-second test, an approximately 81% reduction. This avoids unnecessary UI work while preserving the timer's one-second updates and the user's ability to monitor the focus session. The optimization makes the Focus screen more efficient without changing its functionality or visual design.
 
-### 3.5 Hernán Ramírez – ☐ _Optimization name_
-_Same structure as 3.2, with `dart` code blocks._
+### 3.5 Hernán Ramírez – Rebuilding only when the shown value changes
+
+**Problem detected:** `AppHeader` and `SyncIndicator` watch the whole `GoalsViewModel` and `AchievementsViewModel`. `GoalsViewModel` calls `notifyListeners()` every minute, when its usage data refreshes, even if the streak did not change. As a result, the header rebuilds every minute with no visible change.
+
+**Strategy and justification:** `context.select` reads a single value and rebuilds the widget only when that value changes. The header only needs the streak, and the indicator only needs two values, so the rest of the notifications are ignored.
+
+**Code before:**
+```dart
+// AppHeader
+final goalsVm = context.watch<GoalsViewModel>();
+final streak = goalsVm.goal.currentStreak;
+
+// SyncIndicator
+final streakPending = context.watch<GoalsViewModel>().streakPendingSync;
+final pendingUnlocks = context.watch<AchievementsViewModel>().pendingUnlocks;
+```
+
+**Code after:**
+```dart
+// AppHeader
+final streak = context.select<GoalsViewModel, int>((vm) => vm.goal.currentStreak);
+
+// SyncIndicator
+final streakPending = context.select<GoalsViewModel, bool>((vm) => vm.streakPendingSync);
+final pendingUnlocks = context.select<AchievementsViewModel, int>((vm) => vm.pendingUnlocks);
+```
+
+**Profiling evidence:** Run the app in profile mode (`flutter run --profile`), open DevTools → Performance, enable "Track widget builds", stay on Home for 5 minutes without interacting, and count the rebuilds of `AppHeader` and `SyncIndicator`. Then repeat the same procedure with the change.
+
+| Metric | Before | After |
+|---|---|---|
+| `AppHeader` rebuilds in 3 idle minutes | 3| 1 |
+| `SyncIndicator` rebuilds in 3 idle minutes | 4 | 1 |
+
+**before**
+<img width="808" height="40" alt="WhatsApp Image 2026-11-28 at 4 30 47 AM" src="https://github.com/user-attachments/assets/e8355fea-9ef3-4670-bb06-01d43c1a025d" />
+<img width="1108" height="67" alt="WhatsApp Image 2026-11-28 at 4 29 15 AM" src="https://github.com/user-attachments/assets/27d1669c-a035-446a-bbb6-3e664e217ab4" />
+
+
+**after**
+<img width="810" height="42" alt="WhatsApp Image 2026-11-28 at 4 37 24 AM" src="https://github.com/user-attachments/assets/4713d1aa-0a42-4e17-ad6c-81d6a1be50bf" />
+<img width="798" height="32" alt="WhatsApp Image 2026-11-28 at 4 37 41 AM" src="https://github.com/user-attachments/assets/3bbba8ca-4b41-4d5d-b5e5-c1a6b670827b" />
+
+
+
+**Impact:** [pending: complete with the measured reduction in rebuilds.] The CPU saving is small, so the value of this change is in the number of unnecessary rebuilds avoided, not in the time saved per frame.
 
 ### 3.6 Pablo Ramírez – Decoding images at their display size
 
