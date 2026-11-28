@@ -84,7 +84,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 | Aspect | Initially proposed (Sprint 1) | Final implementation | Reason for the change |
 |:---|:---|:---|:---|
 | Challenges before opening distracting apps | Complete a challenge before accessing selected apps | ☐ _To complete_ | ☐ _To complete_ |
-| Personalized goals | Personalized screen-time goals | ☐ _To complete_ | ☐ _To complete_ |
+| Personalized goals | Personalized screen-time goals | A Monte Carlo simulation is used to estimate a user's probability of success when selecting a goal. | Rather than assigning a single, personalized objective, we evaluate the likelihood of success for each available goal based on the user's history. This gives users greater freedom to define what they want to strive for. |
 | Focus | Focus Mode and Pomodoro sessions | ☐ _To complete_ | ☐ _To complete_ |
 | Offline activities | Recommendations based on the user's interests | ☐ _To complete_ | ☐ _To complete_ |
 | Gamification | Virtual pet, points, streaks and achievements | ☐ _To complete_ | ☐ _To complete_ |
