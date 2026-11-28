@@ -108,7 +108,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Pablo Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Pablo Ramírez | Flutter | Friends list, My Profile, Friend Profile (pet and profile images) | Decode images at their display size (`memCacheWidth` / `cacheWidth` = size × devicePixelRatio) | Flutter DevTools (Inspector → Highlight Oversized Images) + `imageCache.currentSizeBytes` | Oversized images, image cache size | 7 images, 7.58 MB | 0 images, 6.34 MB (−16.4%) |
 | Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 
 </div>
@@ -161,7 +161,7 @@ _Same structure as 3.2._
 ### 3.5 Hernán Ramírez – ☐ _Optimization name_
 _Same structure as 3.2, with `dart` code blocks._
 
-### 3.6 Micro-optimization: decoding images at their display size
+### 3.6 Pablo Ramírez – Decoding images at their display size
 
 **Problem.** Flutter decodes a network image at its full resolution and keeps it in the in-memory `ImageCache`, even if it is shown much smaller. The pet images come from the backend at 256×256 px but are shown at 44–64 dp (≈116–168 px on a 2.625 DPR device), and profile photos are 512×512 px but shown at 96 dp (≈252 px). Every decoded image uses `width × height × 4` bytes, so each pet thumbnail used ~262 KB instead of ~54 KB.
 
@@ -382,6 +382,7 @@ _Same structure as 3.2, with `dart` code blocks._
 | BQ | Change | Reason |
 |---|---|---|
 | BQ19 (new) | Added a new Type 3 question: "Do users who visit their friends' profiles at least 3 times a week maintain longer streaks than users who don't?" | The Sprint 1 list had no question about the social features. Since Friends and profiles are now part of the gamification pillar, this question checks whether they support the behavior change. Type 2 already had many questions, so a feature-analysis question was preferred. |
+| BQ20 (new) | Added a new Type 1 question: "How much faster are a friend's profile details shown when they come from the memory cache or local storage than when they come from the network?" | The profile feature added a memory LRU cache and local storage, and no existing question measured whether they make a difference for the user. A Type 1 question checks it with real load times collected by the app. |
 
 ---
 
