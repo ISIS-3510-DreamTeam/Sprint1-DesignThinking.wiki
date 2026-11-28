@@ -143,8 +143,166 @@ _Same structure as 3.2._
 ### 3.5 Hernán Ramírez – ☐ _Optimization name_
 _Same structure as 3.2, with `dart` code blocks._
 
-### 3.6 Pablo Ramírez – ☐ _Optimization name_
-_Same structure as 3.2, with `dart` code blocks._
+### 3.6 Micro-optimization: decoding images at their display size
+
+**Problem.** Flutter decodes a network image at its full resolution and keeps it in the in-memory `ImageCache`, even if it is shown much smaller. The pet images come from the backend at 256×256 px but are shown at 44–64 dp (≈116–168 px on a 2.625 DPR device), and profile photos are 512×512 px but shown at 96 dp (≈252 px). Every decoded image uses `width × height × 4` bytes, so each pet thumbnail used ~262 KB instead of ~54 KB.
+
+**Strategy.** Decode each image at the size it is actually drawn, so `cacheSize = size (dp) × devicePixelRatio`, passed as `memCacheWidth` to `CachedNetworkImage` and as `cacheWidth` to `Image.memory`. The image is downscaled once while decoding, so the cache stores a smaller bitmap and there is less pixel data to upload and draw on every frame.
+
+**Profiling tool and scenario.** Flutter DevTools → Widget Inspector → **Highlight Oversized Images**, which inverts and flips every image decoded larger than needed and logs the extra memory it uses. We also read `PaintingBinding.instance.imageCache.currentSizeBytes` from the debug console. The same scenario was run before and after: hot restart (empty cache) → Friends list (5 pets) → My profile.
+
+<img width="600" src="https://github.com/user-attachments/assets/24eeec87-fab7-4c93-af1c-8d47eb651608" />
+
+#### Before
+
+`lib/src/features/pet/view/pet_thumbnail.dart`
+```dart
+@override
+Widget build(BuildContext context) {
+  return Container(
+    width: size,
+    height: size,
+    clipBehavior: Clip.antiAlias,
+    decoration: BoxDecoration(
+      color: AppColors.inputFill,
+      borderRadius: BorderRadius.circular(size * 0.23),
+      border: Border.all(color: AppColors.darkCoffee, width: 2),
+    ),
+    child: FutureBuilder<String?>(
+      future: _imageUrl(petId, petMood),
+      builder: (context, snapshot) {
+        final url = snapshot.data;
+        if (url == null) return _buildPaw();
+        return CachedNetworkImage(
+          imageUrl: url,
+          fit: BoxFit.contain,
+          // Pixel art, so it is scaled without blur
+          filterQuality: FilterQuality.none,
+          placeholder: (_, _) => _buildPaw(),
+          errorWidget: (_, _, _) => _buildPaw(),
+        );
+      },
+    ),
+  );
+}
+```
+
+`lib/src/features/profile/view/profile_avatar.dart`
+```dart
+final Widget content;
+if (localPhoto != null) {
+  content = Image.memory(localPhoto!, fit: BoxFit.cover);
+} else if (url != null) {
+  // Downloaded once and then read from the disk cache, also without connection
+  content = CachedNetworkImage(
+    imageUrl: url,
+    fit: BoxFit.cover,
+    placeholder: (_, _) => _initials(),
+    errorWidget: (_, _, _) => _initials(),
+  );
+}
+```
+
+All pet thumbnails and the profile photo were flagged as oversized (inverted colors):
+
+| Friends list | My profile |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/152707e2-2c4d-4729-a13a-3e2613910b7d" width="250"> | <img src="https://github.com/user-attachments/assets/b029e753-1082-4139-aa3f-a5b255a8e694" width="250"> |
+
+
+The console reports each pet decoded at 256×256 while drawn at 105×105, wasting ~283 KB per image:
+
+<img src="https://github.com/user-attachments/assets/19bbf537-789d-4d50-b5b2-e89363475d68" width="800">
+
+
+Image cache size after the scenario:
+
+<img src="https://github.com/user-attachments/assets/e83bfe03-32b3-49b9-8e6d-3318e966cecf" width="500">
+
+
+#### After
+
+Lines marked with `+` are the ones added.
+
+`lib/src/features/pet/view/pet_thumbnail.dart`
+```diff
+ @override
+ Widget build(BuildContext context) {
++  // Decode the image at the size it is shown, not at its full resolution
++  final cacheSize = (size * MediaQuery.devicePixelRatioOf(context)).round();
++
+   return Container(
+     width: size,
+     height: size,
+     clipBehavior: Clip.antiAlias,
+     decoration: BoxDecoration(
+       color: AppColors.inputFill,
+       borderRadius: BorderRadius.circular(size * 0.23),
+       border: Border.all(color: AppColors.darkCoffee, width: 2),
+     ),
+     child: FutureBuilder<String?>(
+       future: _imageUrl(petId, petMood),
+       builder: (context, snapshot) {
+         final url = snapshot.data;
+         if (url == null) return _buildPaw();
+         return CachedNetworkImage(
+           imageUrl: url,
+           fit: BoxFit.contain,
++          memCacheWidth: cacheSize,
+           // Pixel art, so it is scaled without blur
+           filterQuality: FilterQuality.none,
+           placeholder: (_, _) => _buildPaw(),
+           errorWidget: (_, _, _) => _buildPaw(),
+         );
+       },
+     ),
+   );
+ }
+```
+
+`lib/src/features/profile/view/profile_avatar.dart`
+```diff
++// Decode the image at the size it is shown, not at its full resolution
++final cacheSize = (size * MediaQuery.devicePixelRatioOf(context)).round();
++
+ final Widget content;
+ if (localPhoto != null) {
+-  content = Image.memory(localPhoto!, fit: BoxFit.cover);
++  content = Image.memory(localPhoto!, fit: BoxFit.cover, cacheWidth: cacheSize);
+ } else if (url != null) {
+   // Downloaded once and then read from the disk cache, also without connection
+   content = CachedNetworkImage(
+     imageUrl: url,
+     fit: BoxFit.cover,
++    memCacheWidth: cacheSize,
+     placeholder: (_, _) => _initials(),
+     errorWidget: (_, _, _) => _initials(),
+   );
+ }
+```
+
+No image is flagged anymore and no oversized warnings appear in the console:
+
+| Friends list | My profile |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/3f444da4-e047-45cd-a36c-281d026a41b8" width="250"> | <img src="https://github.com/user-attachments/assets/8ef98a77-ddfe-4d6e-87f3-fb1d1cc2e5d7" width="250"> |
+
+
+Image cache size after the same scenario:
+
+<img src="https://github.com/user-attachments/assets/ffa063a2-b97d-427c-a78b-827f1e45abe2" width="500">
+
+
+#### Results
+
+| Metric | Before | After |
+|---|---|---|
+| Images flagged as oversized | 7 (5 pets in Friends, pet and photo in profile) | 0 |
+| Decoded size of one pet thumbnail | 256×256 px ≈ 262 KB | 116×116 px ≈ 54 KB (−79%) |
+| `imageCache.currentSizeBytes` | 7,952,896 B (7.58 MB) | 6,646,272 B (6.34 MB) |
+| Memory saved | | 1,306,624 B ≈ 1.25 MB (−16.4%) |
+
+The −16.4% is measured over the whole image cache, which also holds images that were not changed (logo, icons, navigation art). The saving grows linearly with the number of friends, because every pet thumbnail and friend photo saves ~200 KB–750 KB of decoded memory. A smaller cache also means fewer evictions, so images already seen are less likely to be decoded again when the user scrolls or navigates back.
 
 ### 3.7 Laura Muñoz – ☐ _Optimization name_
 _Same structure as 3.2, with `dart` code blocks._
