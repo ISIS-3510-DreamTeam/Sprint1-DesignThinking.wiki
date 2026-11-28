@@ -104,7 +104,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 
 | Member | Platform | View / Feature | Micro-optimization | Profiling tool | Metric | Before | After |
 |:---:|:---:|:---|:---|:---|:---|:---:|:---:|
-| Sara González | Kotlin | Edit Profile (profile photo) | Downsampled decoding and JPEG compression before storing the photo | Android Studio Profiler (Memory) + Device Explorer + Logcat | Memory peak, stored file size, save time | [X MB], [X KB], [X ms] | [X MB], [X KB], [X ms] |
+| Sara González | Kotlin | Edit Profile (profile photo) | Downsampled decoding and JPEG compression before storing the photo | Android Studio Profiler (Memory) + Logcat | Native memory increase while saving, stored file size, save time | +120 MB, [X KB/MB], [X ms] | +10 MB, [X KB], [X ms] |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -146,11 +146,15 @@ bitmap.compress(Bitmap.CompressFormat.JPEG, 80, out)
 
 **Profiling evidence:**
 
+Native memory (where bitmap pixels are stored since Android 8) went from 56.6 MB to 177.1 MB while saving
+the photo before the optimization, and from 28.4 MB to 38.6 MB after it. Both sessions started from a
+different baseline, so the comparison uses the increase during the save, not the total.
+
 | Before | After |
 |:---:|:---:|
-| ☐ _Screenshot / log_ | ☐ _Screenshot / log_ |
+| <img width="600" alt="Screenshot 2026-11-28 at 1 23 12 AM" src="https://github.com/user-attachments/assets/cd9521aa-8c1c-48ab-9683-5c9b9c54cfde" /> | <img width="600" alt="Screenshot 2026-11-28 at 1 27 28 AM" src="https://github.com/user-attachments/assets/3ace744f-a087-4378-9847-20b842beff50" /> |
 
-**Impact:** The memory peak when saving a photo went from [X MB] to [X MB] ([X]% less), the stored file from [X] to [X] ([X] times smaller) and the save time from [X ms] to [X ms]. The smaller file also reduces the upload to Storage and the data each friend downloads to see the avatar.
+**Impact:** The native memory increase when saving a photo went from about 120 MB to about 10 MB (around 92% less). The smaller file also reduces the upload to Storage and the data each friend downloads to see the avatar.
 
 ### 3.3 Juan Felipe Camelo – ☐ _Optimization name_
 _Same structure as 3.2._
