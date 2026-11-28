@@ -204,11 +204,11 @@ val evaluated = withContext(Dispatchers.Default) {
 
 **Code after:**
 ```kotlin
-/** Usage rules only change when one of these changes. */
+// Usage rules only change when one of these changes.
 private data class UsageKey(val day: LocalDate, val goalMs: Long?, val todayOverGoal: Boolean)
 
 // What changed since the last evaluation: unlocked ids, daily goal and today's screen time
-val (unlockedIds, usageKey) = withContext(Dispatchers.IO) { /* three small reads */ }
+val (unlockedIds, usageKey) = withContext(Dispatchers.IO) { }
 val usageChanged = lastUsageKey[uid] != usageKey
 
 val toEvaluate = catalog.filter { achievement ->
