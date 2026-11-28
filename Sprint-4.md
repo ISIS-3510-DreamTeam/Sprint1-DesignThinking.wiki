@@ -104,7 +104,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 
 | Member | Platform | View / Feature | Micro-optimization | Profiling tool | Metric | Before | After |
 |:---:|:---:|:---|:---|:---|:---|:---:|:---:|
-| Sara González | Kotlin | Edit Profile (profile photo) | Downsampled decoding and JPEG compression before storing the photo | Android Studio Profiler (Memory) + Logcat | Native memory increase while saving, stored file size, save time | +120 MB, [X KB/MB], [X ms] | +10 MB, [X KB], [X ms] |
+| Sara González | Kotlin | Edit Profile (profile photo) | Downsampled decoding and JPEG compression before storing the photo | Android Studio Profiler (Memory) + Logcat | Decoded bitmap, native memory increase, stored file, save time | 3024 × 4032, 46 MB, +120 MB, 5,591 KB, 880 ms | 384 × 512, 0.75 MB, +10 MB, 32 KB, 325 ms |
 | Juan Felipe Camelo | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Hernán Ramírez | Flutter | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -154,7 +154,23 @@ different baseline, so the comparison uses the increase during the save, not the
 |:---:|:---:|
 | <img width="600" alt="Screenshot 2026-11-28 at 1 23 12 AM" src="https://github.com/user-attachments/assets/cd9521aa-8c1c-48ab-9683-5c9b9c54cfde" /> | <img width="600" alt="Screenshot 2026-11-28 at 1 27 28 AM" src="https://github.com/user-attachments/assets/3ace744f-a087-4378-9847-20b842beff50" /> |
 
-**Impact:** The native memory increase when saving a photo went from about 120 MB to about 10 MB (around 92% less). The smaller file also reduces the upload to Storage and the data each friend downloads to see the avatar.
+| Metric | Before | After | Change |
+|:---|:---:|:---:|:---:|
+| Decoded bitmap | 3024 × 4032 px | 384 × 512 px | — |
+| Bitmap memory (`bitmap.byteCount`) | 46 MB | 0.75 MB | about 61 times less |
+| Native memory increase while saving | ~120 MB | ~10 MB | about 92% less |
+| Stored file | 5,591 KB | 32 KB | about 175 times smaller |
+| Save time | 880 ms | 325 ms | 63% faster |
+
+Measured with the same 12 MP camera photo on a physical device. Native memory is where bitmap pixels are stored
+since Android 8; both sessions started from a different baseline, so the comparison uses the increase during the save.
+
+
+**Impact:** Decoding the photo at the size it is actually used cut the bitmap from 46 MB to 0.75 MB and the native memory
+spike from about 120 MB to about 10 MB, which removes the risk of an out-of-memory crash on low-end phones.
+The stored file went from 5,591 KB to 32 KB, so the upload to Storage and the download on each friend's phone
+are about 175 times smaller, and the save is 63% faster (880 ms to 325 ms), so the user waits less after
+picking a photo.
 
 ### 3.3 Juan Felipe Camelo – ☐ _Optimization name_
 _Same structure as 3.2._
@@ -337,7 +353,7 @@ _Same structure as 3.2, with `dart` code blocks._
 
 | Member | Platform | View | Description | Screenshot |
 |:---:|:---:|:---|:---|:---:|
-| Sara González | Kotlin | My Profile | Shows the user's photo (or initials), name, current streak, pet and latest badges. If a change has not reached the server yet, it shows "Saved on this phone. We'll sync it when you're back online." Opened from [entry point]. | [screenshot] | | Sara González | Kotlin | Edit Profile | Changes the name and the photo (system Photo Picker). The photo is compressed and saved on the device before anything is uploaded, and a progress indicator is shown while it is processed. | [screenshot] | | Sara González | Kotlin | Friend Profile | Read-only profile of a friend with photo, name, streak, pet level and badges. Offline it shows the last saved version with "You're offline. Showing what you saw X ago", or a dedicated empty state if the profile was never opened. Opened by tapping a friend in the Friends view. | [screenshots: online / offline stale / never loaded] |
+| Sara González | Kotlin | My Profile | Shows the user's photo (or initials), name, current streak, pet and latest badges. If a change has not reached the server yet, it shows "Saved on this phone. We'll sync it when you're back online." Opened from [entry point]. | [screenshot] | | Sara González | Kotlin | Edit Profile | Changes the name and the photo (system Photo Picker). The photo is compressed and saved on the device before anything is uploaded, and a progress indicator is shown while it is processed. | [screenshot] | | Sara González | Kotlin | Friend Profile | Read-only profile of a friend with photo, name, streak, pet level and badges. Offline it shows the last saved version with "You're offline. Showing what you saw X ago", or a dedicated empty state if the profile was never opened. Opened by tapping a friend in the Friends view. | HOLA <img width="415" height="929" alt="Screenshot 2026-11-28 at 1 52 23 AM" src="https://github.com/user-attachments/assets/883cb59c-0975-4361-a482-045ce585d76a" />|
 | Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 | Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
