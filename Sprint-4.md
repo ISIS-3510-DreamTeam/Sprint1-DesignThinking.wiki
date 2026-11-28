@@ -46,13 +46,14 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 
 | Value proposition pillar | Implemented features | Sprint | How it delivers the value |
 |:---|:---|:---:|:---|
-| Awareness of screen-time habits | Screen-Time Progress (BQ2), Detailed Statistics, Phone-checking behavior detection | 2, 3 | ☐ _To complete_ |
-| Intentional access to distracting apps | Flagged apps with daily limits | 3 | ☐ _To complete_ |
-| Personalization | Smart feature (personalized objectives), context-aware offline activities | 2, 3 | ☐ _To complete_ |
-| Gamification and motivation | Virtual pet and mood, streaks, Friends, profiles | 3, 4 | ☐ _To complete_ |
-| Focus | Focus Mode / Pomodoro, soundscapes | 2, 3 | ☐ _To complete_ |
-| Offline alternatives | Offline activities, activity timer, screen time avoided (BQ6) | 2, 3 | ☐ _To complete_ |
-| ☐ _Sprint 4 features_ | ☐ _To complete_ | 4 | ☐ _To complete_ |
+| Awareness of screen-time habits | Screen-Time Progress (BQ2), Detailed Statistics, Phone-checking behavior detection | 2, 3 | Users see their real daily usage, how it compares with their own baseline and when they pick up the phone impulsively, so they know what to change instead of guessing. |
+| Intentional access to distracting apps | Flagged apps with daily limits | 3 | Users choose which apps distract them and set a daily limit for each one, so opening them becomes a conscious decision instead of an automatic habit. |
+| Personalization | Smart feature (personalized objectives), context-aware offline activities | 2, 3 | Goals are suggested from the user's own usage history, with a realistic chance of keeping a 7-day streak, and offline activities are matched to the time of day and place, so recommendations fit each student. |
+| Gamification and motivation | Virtual pet and mood, streaks, Friends | 3 | Progress has a visible consequence, so the pet is happy or sad depending on the XP earned today, and the streak grows with each day under the goal, which keeps users motivated over time. |
+| Focus | Focus Mode / Pomodoro, soundscapes | 2, 3 | Structured focus sessions give users a concrete way to study or work without the phone, instead of only being told to use it less. |
+| Offline alternatives | Offline activities, activity timer, screen time avoided (BQ6) | 2, 3 | Boredom and unstructured time are replaced with real activities, and users see how much screen time each activity helped them avoid. |
+| Social motivation | My Profile, Friend Profile, pet and mood in the Friends list | 4 | Users can see a friend's streak and how their pet is doing, which turns progress into encouragement between friends instead of competition. The own profile gives each user an identity (name and photo) in their circle, and both profiles open without connection. |
+| ☐ _Other Sprint 4 features_ | ☐ _To complete_ | 4 | ☐ _To complete_ |
 
 </div>
 
@@ -62,13 +63,14 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 
 | BQ | Type | What it shows about the value proposition |
 |:---|:---:|:---|
-| BQ2 – Screen-time reduction progress | Type 2 | ☐ _To complete_ |
-| BQ6 – Screen time avoided with offline activities | Type 2 | ☐ _To complete_ |
-| BQ8 – Active virtual pet vs. focus session length | Type 3 | ☐ _To complete_ |
-| BQ12 – Acceptance by time and place | Type 4 | ☐ _To complete_ |
-| BQ17 – Focus session success by duration and time block | Type 2 | ☐ _To complete_ |
-| BQ18 – Personalized daily target for a 7-day streak | Type 2 | ☐ _To complete_ |
-| ☐ _Sprint 4 BQs_ | ☐ | ☐ _To complete_ |
+| BQ2 – Screen-time reduction progress | Type 2 | Whether the user's screen time is actually going down compared with their baseline, which is the core promise of the app. |
+| BQ6 – Screen time avoided with offline activities | Type 2 | How much screen time is replaced by offline activities, which validates offering practical alternatives instead of only limits. |
+| BQ8 – Active virtual pet vs. focus session length | Type 3 | Whether users with a pet complete longer focus sessions, which tests if the main gamification element supports the intended behavior. |
+| BQ12 – Acceptance by time and place | Type 4 | When and where each category of offline activity is accepted, which supports personalized recommendations and the partnership revenue model. |
+| BQ17 – Focus session success by duration and time block | Type 2 | Which session lengths and times of day lead to completed sessions, which helps users plan focus time that actually works for them. |
+| BQ18 – Personalized daily target for a 7-day streak | Type 2 | Which daily goal gives each user a realistic chance of keeping a streak, which makes reduction achievable instead of discouraging. |
+| BQ20 – Friend profile load time by source | Type 1 | How much faster a friend's profile is shown from the memory cache or local storage than from the network. It shows that the social features stay fast and available without connection, which matters for an app users are meant to open briefly and often. |
+| ☐ _Other Sprint 4 BQs_ | ☐ | ☐ _To complete_ |
 
 </div>
 
@@ -83,6 +85,7 @@ As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLo
 
 | Data | Where it is collected | Number of users / records | What it shows |
 |:---|:---|:---:|:---|
+| Friend profile load events (BQ20) | `users/{uid}/profileLoadEvents`, written by the Flutter app on each friend profile opening | 87 loads (42 memory, 9 disk, 36 network) (so far) | Memory median 0.15 ms (about 4,500× faster than the network), disk median 83 ms (about 8× faster), network median 675 ms. (so far)|
 | ☐ _To complete_ | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 
 </div>
@@ -191,7 +194,7 @@ _Same structure as 3.2, with `dart` code blocks._
 | Juan Felipe Camelo | Account Authentication<br>Daily Screen-Time Goal | Virtual pet: selection, mood and backend sync<br>Type 3 BQ: active virtual pet vs. focus session length (BQ8) | ☐ _To complete_ | Login<br>Sign-up<br>Recover Password<br>Home (V1) with pet card<br>Pet selection dialog<br>BQ8 section in the analytics dashboard<br>☐ _Sprint 4 view_ |
 | Valentina Jiménez | Backend / External Service Connection<br>Phone-checking Behavior Detection | ☐ _To complete_ | ☐ _To complete_ | Focus View<br>Detailed Statistics View<br>☐ _Sprint 4 view_ |
 | Hernán Ramírez | User Authentication<br>Smart Feature (Personalized Objectives) | Smart Feature with streak simulation (BQ18)<br>Virtual pet: selection, mood and backend sync | ☐ _To complete_ | Login<br>Sign-up<br>Recover Password<br>Home (goal and pet management)<br>☐ _Sprint 4 view_ |
-| Pablo Ramírez | Type 2 BQ: Screen-Time Reduction Progress (BQ2)<br>Context-aware offline activities | Activity logs sync and timer recovery<br>Type 2 BQ: screen time avoided with offline activities (BQ6)<br>Type 4 BQ: acceptance by time and place (BQ12)<br>Flagged apps with daily limits<br>Daily usage sync, including time on flagged apps<br>Friends | Profile: own profile with editable name and photo (camera or gallery), friend profile with streak and pet mood<br>Pet and mood shown in the Friends list<br>☐ _Sprint 4 BQ_ | Progress & Statistics View<br>Flagged Apps View + daily limit sheet<br>Offline Activities View<br>Activity Detail View<br>Active activity banner<br>Friends View<br>My Profile View<br>Friend Profile View |
+| Pablo Ramírez | Type 2 BQ: Screen-Time Reduction Progress (BQ2)<br>Context-aware offline activities | Activity logs sync and timer recovery<br>Type 2 BQ: screen time avoided with offline activities (BQ6)<br>Type 4 BQ: acceptance by time and place (BQ12)<br>Flagged apps with daily limits<br>Daily usage sync, including time on flagged apps<br>Friends | Profile: own profile with editable name and photo (camera, gallery or remove), friend profile with streak and pet mood<br>Pet and mood shown in the Friends list<br>Type 1 BQ: friend profile load time by source (BQ20) | Progress & Statistics View<br>Flagged Apps View + daily limit sheet<br>Offline Activities View<br>Activity Detail View<br>Active activity banner<br>Friends View<br>My Profile View<br>Friend Profile View<br>BQ20 section in the analytics dashboard |
 | Laura Muñoz | Phone-checking Behavior Detection<br>Backend / External Service Connection | Focus sessions success rate (BQ17)<br>Intentional vs. impulsive check-ins | ☐ _To complete_ | Detailed Statistics View<br>Focus View<br>☐ _Sprint 4 view_ |
 
 </div>
@@ -206,7 +209,7 @@ _Same structure as 3.2, with `dart` code blocks._
 | Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 | Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 | Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ | ☐ _To complete_ |
-| Pablo Ramírez | Flutter | How much faster is a friend's profile shown when it comes from the memory cache or local storage than when it comes from the network? (BQ20) | Type 1 | ☐ _To complete: telemetry per profile load (source: memory / disk / network, loadMs, timestamp) stored in `users/{uid}/profileLoadEvents` and shown in the analytics dashboard._ |
+| Pablo Ramírez | Flutter | How much faster are a friend's profile details (name, streak and pet) shown when they come from the memory cache or local storage than when they come from the network? (BQ20) | Type 1 | Measures whether the caching and local storage strategies of the profile feature make a real difference for the user. Each time a friend's profile is opened, the app logs the first source shown (memory LRU or SQLite) and, when online, the time until Firestore answered, in `users/{uid}/profileLoadEvents` (source, loadMs, timestamp). Logging the network time on every opening gives each load a baseline to compare with. The analytics service reads the events with a collection group query and shows, for each source, the number of loads, the median and average time, and how many times faster it is than the network. The median is used so one slow answer does not distort the result. Photos and pet images are loaded separately and are not included. |
 | Laura Muñoz | Flutter | ☐ _To complete_ | ☐ | ☐ _To complete_ |
 
 </div>
