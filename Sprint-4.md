@@ -233,7 +233,7 @@ The same scenario was recorded before and after the change on a Samsung Galaxy A
 
 | Before (Perfetto, query results) | After (Perfetto, query results) |
 |:---:|:---:|
-| [screenshot: Perfetto, AchievementsEvaluate duration and CPU time before] | [screenshot: Perfetto, AchievementsEvaluate duration and CPU time after] |
+| <img alt="o1" src="https://github.com/user-attachments/assets/79c67065-7dc4-480c-9169-d37d3de14ab6" /> <img alt="o2" src="https://github.com/user-attachments/assets/2dc8791d-b05a-4e9e-8d02-283599a47fc8" /> | <img alt="n1" src="https://github.com/user-attachments/assets/ca9232cd-5beb-479a-986a-6e299ece0ce6" /> <img alt="n2" src="https://github.com/user-attachments/assets/ad27e60f-f99f-4c62-8d7d-489347378e88" /> |
 
 | Evaluation | Before: duration | Before: CPU time | After: duration | After: CPU time |
 |:---:|:---:|:---:|:---:|:---:|
