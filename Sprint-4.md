@@ -1,25 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Sprint 4 – App Implementation and Definition</h1>
-<h2>1. Sprint 4 Overview</h2>
-<p>In this sprint we continued building functionalities and Business Questions in the app and the analytics dashboard, and we added micro-optimization strategies measured with profiling tools, together with the multi-threading, local storage, caching and eventual connectivity strategies of each feature.</p>
-<h3>1.1 Team and Platforms</h3>
-&lt;div align="center"&gt;
-
-Member | Platform
--- | --
-Sara González | Kotlin
-Juan Felipe Camelo | Kotlin
-Valentina Jiménez | Kotlin
-Hernán Ramírez | Flutter
-Pablo Ramírez | Flutter
-Laura Muñoz | Flutter
-
-
-<h2>10. Ethics Video</h2>
-<p><a href="https://claude.ai/chat/53d01d16-dd99-4261-8ab1-6be21d837d84">YouTube Link to the video</a></p></body></html><!--EndFragment-->
-</body>
-</html># Sprint 4 – App Implementation and Definition
+# Sprint 4 – App Implementation and Definition
  
 ## 1. Sprint 4 Overview
 In this sprint we continued building functionalities and Business Questions in the app and the analytics dashboard, and we added micro-optimization strategies measured with profiling tools, together with the multi-threading, local storage, caching and eventual connectivity strategies of each feature.
@@ -44,7 +23,7 @@ In this sprint we continued building functionalities and Business Questions in t
 ## 2. Value Proposition Delivery
 
 ### 2.1 Original Value Proposition
-As defined in [[Sprint 1 (1.4 Value Proposition)](https://claude.ai/chat/Sprint-1#14-value-proposition)](Sprint-1#14-value-proposition), BreakLoop helps university students reduce excessive screen time without requiring them to completely disconnect from their phones. It combines intentional access mechanisms, personalization, gamification and offline alternatives, so the app does not simply tell users to "use their phone less" but gives them motivation, intentionality and practical alternatives.
+As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition), BreakLoop helps university students reduce excessive screen time without requiring them to completely disconnect from their phones. It combines intentional access mechanisms, personalization, gamification and offline alternatives, so the app does not simply tell users to "use their phone less" but gives them motivation, intentionality and practical alternatives.
 
 ### 2.2 Implemented Features that Deliver It
 
@@ -86,7 +65,7 @@ As defined in [[Sprint 1 (1.4 Value Proposition)](https://claude.ai/chat/Sprint-
 </div>
 
 ### 2.4 Revenue Model
-As defined in [[Sprint 1 (1.3 Revenue Model)](https://claude.ai/chat/Sprint-1#13-revenue-model)](Sprint-1#13-revenue-model), BreakLoop follows a **freemium** model. The basic version includes usage tracking, Focus Mode, Pomodoro sessions, challenges and a selection of offline activities, and a premium subscription unlocks advanced personalization, detailed analytics, more challenges and pet customization. A second source of revenue comes from **partnerships** with organizations that offer offline activities, which can be prioritized in the recommendations according to the user's interests and context.
+As defined in [Sprint 1 (1.3 Revenue Model)](Sprint-1#13-revenue-model), BreakLoop follows a **freemium** model. The basic version includes usage tracking, Focus Mode, Pomodoro sessions, challenges and a selection of offline activities, and a premium subscription unlocks advanced personalization, detailed analytics, more challenges and pet customization. A second source of revenue comes from **partnerships** with organizations that offer offline activities, which can be prioritized in the recommendations according to the user's interests and context.
 
 ☐ _To complete: how the implemented features and BQs support this model (for example, BQ12 acceptance data for partners and the detailed statistics as premium content)._
 
@@ -539,7 +518,7 @@ _Same structure as 3.2, with `dart` code blocks._
 ---
 
 ## 6. Eventual Connectivity
-_Sprint 2 and 3 strategies are described in [[Sprint 3 (3. Eventual Connectivity)](https://claude.ai/chat/Sprint-3#3-eventual-connectivity)](Sprint-3#3-eventual-connectivity). This table lists the strategies added in Sprint 4._
+_Sprint 2 and 3 strategies are described in [Sprint 3 (3. Eventual Connectivity)](Sprint-3#3-eventual-connectivity). This table lists the strategies added in Sprint 4._
 
 | Member | Platform | Functionalities | Implemented strategies | Justification |
 |:---|:---:|:---|:---|:---|
@@ -551,7 +530,7 @@ _Sprint 2 and 3 strategies are described in [[Sprint 3 (3. Eventual Connectivity
 | Laura Muñoz | Flutter | ☐ | ☐ | ☐ |
 
 ## 7. Local Storage
-_Sprint 2 and 3 strategies are described in [[Sprint 3 (4. Local Storage)](https://claude.ai/chat/Sprint-3#4-local-storage)](Sprint-3#4-local-storage)._
+_Sprint 2 and 3 strategies are described in [Sprint 3 (4. Local Storage)](Sprint-3#4-local-storage)._
 
 | Member | Platform | Functionalities | Information stored | Mechanisms used | Justification |
 |:---|:---:|:---|:---|:---|:---|
@@ -563,7 +542,7 @@ _Sprint 2 and 3 strategies are described in [[Sprint 3 (4. Local Storage)](https
 | Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ |
 
 ## 8. Multi-threading and Concurrency
-_Sprint 2 and 3 strategies are described in [[Sprint 3 (5. Multi-threading and Concurrency)](https://claude.ai/chat/Sprint-3#5-multi-threading-and-concurrency)](Sprint-3#5-multi-threading-and-concurrency)._
+_Sprint 2 and 3 strategies are described in [Sprint 3 (5. Multi-threading and Concurrency)](Sprint-3#5-multi-threading-and-concurrency)._
 
 | Member | Platform | Functionalities | Concurrent or asynchronous operations | Background task management | Justification |
 |:---|:---:|:---|:---|:---|:---|
@@ -575,7 +554,7 @@ _Sprint 2 and 3 strategies are described in [[Sprint 3 (5. Multi-threading and C
 | Laura Muñoz | Flutter | ☐ | ☐ | ☐ | ☐ |
 
 ## 9. Caching
-_Sprint 2 and 3 strategies are described in [[Sprint 3 (6. Caching)](https://claude.ai/chat/Sprint-3#6-caching)](Sprint-3#6-caching)._
+_Sprint 2 and 3 strategies are described in [Sprint 3 (6. Caching)](Sprint-3#6-caching)._
 
 | Member | Platform | Functionalities | Cached information | Mechanisms used | Update / Invalidation | Justification |
 |:---|:---:|:---|:---|:---|:---|:---|
@@ -588,4 +567,4 @@ _Sprint 2 and 3 strategies are described in [[Sprint 3 (6. Caching)](https://cla
 
 ## 10. Ethics Video
 
-[[YouTube Link to the video](https://claude.ai/chat/53d01d16-dd99-4261-8ab1-6be21d837d84)]()
+[YouTube Link to the video]()
