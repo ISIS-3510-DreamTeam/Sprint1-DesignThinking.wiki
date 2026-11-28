@@ -159,8 +159,8 @@ _Same structure as 3.2, with `dart` code blocks._
 | Juan Felipe Camelo | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 | Valentina Jiménez | Kotlin | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 | Hernán Ramírez | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
-| Pablo Ramírez | Flutter | My Profile (view and edit) | Shows the user's photo, name, streak, friend code and pet with its mood. The same screen switches to edit mode to change the name and to take, choose or remove the photo. Opened from the Friends view. | ☐ |
-| Pablo Ramírez | Flutter | Friend Profile | Read-only profile of a friend with photo, name, streak and pet with its mood, and when it was last updated. Opened by tapping a friend in the Friends view. | ☐ |
+| Pablo Ramírez | Flutter | My Profile (view and edit) | Shows the user's photo, name, streak, friend code and pet with its mood. The same screen switches to edit mode to change the name and to take, choose or remove the photo. Opened from the Friends view. | <table><tr><td><img alt="My Profile" src="https://github.com/user-attachments/assets/179df7b2-850b-40f9-918e-8c1734f8f90c" width="180"/></td><td><img alt="Friend Profile" src="https://github.com/user-attachments/assets/e7474b77-f302-4872-b96c-a3502a7e6321" width="180"/></td></tr></table> |
+| Pablo Ramírez | Flutter | Friend Profile | Read-only profile of a friend with photo, name, streak and pet with its mood, and when it was last updated. Opened by tapping a friend in the Friends view. | <img alt="vista3" src="https://github.com/user-attachments/assets/e1069a2d-6500-4285-9e1d-308599d0a44b" width="180"/> |
 | Laura Muñoz | Flutter | ☐ _To complete_ | ☐ _To complete_ | ☐ |
 
 </div>
