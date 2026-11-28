@@ -49,6 +49,8 @@ As defined in [Sprint 1 (1.4 Value Proposition)](Sprint-1#14-value-proposition),
 | BQ | Type | What it shows about the value proposition |
 |:---|:---:|:---|
 | BQ2 – Screen-time reduction progress | Type 2 | Whether the user's screen time is actually going down compared with their baseline, which is the core promise of the app. |
+| BQ4 – Focus session effectiveness | Type 2 | Whether Focus Mode helps users maintain uninterrupted study or work sessions, showing how effectively the feature supports sustained concentration. |
+| BQ5 – Focus session recovery after reopening the application | Type 2 | How effectively BreakLoop recovers users' active focus sessions after they leave and reopen the application, ensuring that their progress is preserved and they can continue focusing without losing their session. |
 | BQ6 – Screen time avoided with offline activities | Type 2 | How much screen time is replaced by offline activities, which validates offering practical alternatives instead of only limits. |
 | BQ8 – Active virtual pet vs. focus session length | Type 3 | Whether users with a pet complete longer focus sessions, which tests if the main gamification element supports the intended behavior. |
 | BQ12 – Acceptance by time and place | Type 4 | When and where each category of offline activity is accepted, which supports personalized recommendations and the partnership revenue model. |
